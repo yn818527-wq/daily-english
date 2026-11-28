@@ -1459,5 +1459,25 @@
     "gloss": "收尾；结束；总结",
     "category": "职场"
   },
+  "plumb": {
+    "gloss": "铅垂的；垂直的（垂直度校正）",
+    "category": "钢结构"
+  },
+  "overhang": {
+    "gloss": "悬挑；挑檐；出挑部分",
+    "category": "建筑设计"
+  },
+  "purchase order": {
+    "gloss": "采购订单；订购单（PO）",
+    "category": "外贸"
+  },
+  "corporate gift": {
+    "gloss": "商务礼品；公司礼品",
+    "category": "客户接待"
+  },
+  "scope creep": {
+    "gloss": "范围蔓延；需求悄悄扩大",
+    "category": "职场"
+  },
   "_note": "人工补充字段：gloss=练习用的简短中文释义，category=场景分类。以 word 小写为键，脚本合并时会覆盖自动解析结果。新词如无对应条目，脚本自动从 meaning 截取。"
 }

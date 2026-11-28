@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28",
-  "total": 365,
+  "updated": "2026-11-29",
+  "total": 370,
   "words": [
     {
       "word": "truss",
@@ -7401,6 +7401,106 @@
       "gloss": "收尾；结束；总结",
       "category": "职场",
       "audio": "audio/wrap-up.mp3"
+    },
+    {
+      "word": "plumb",
+      "phonetic": "/plʌm/",
+      "meaning": "钢结构安装里判「垂直度」的核心词，中文「铅垂的、垂直的、正（不歪）」，最常见搭配是 out of plumb（歪了、不垂直）与 true to plumb（正、垂直达标）。作形容词或副词指「严格沿铅垂线」，作动词 plumb 是「用铅垂线测/使垂直」，名词 plumb line（铅垂线）、plumb bob（铅锤）、plumb rule（靠尺）。现场红线：钢柱 erection（吊装，第 6 期）就位后，先用 theodolite（经纬仪）、total station（全站仪）或 laser plumb（激光铅垂仪）复核 verticality，偏差写进 alignment（校正，第 2 期）与 tolerance（公差，第 3 期）记录，再用 shim（垫片，第 19 期）、turnbuckle（花篮螺栓，第 52 期）或 guy wire（缆风绳）微调，绝不能硬撬。校正链一句话：erection(6) → alignment(2) → plumb → tolerance(3) → torque（终拧扭矩，第 28 期）与 high-strength bolt（高强螺栓，第 64 期）收口 → as-built drawing（竣工图）与 survey（测量，第 35 期）留痕。与 level（水平的）成对，红线口诀：「Level checks the flat; plumb checks the upright.」——一根柱要同时过水平与铅垂两关，portal frame（门式刚架，第 8 期）、wind column（抗风柱，第 54 期）、column（柱，第 9 期）皆如此。一词三用很实用：plumber（水管工，词源正是「铅工」，古罗马用铅管）、plumbing（管道工程）、plumb the depths of（探究…的深处）、美式口语 plumb crazy（完全疯了，plumb 作副词「彻底」）。别与 plinth（基座，第 35 期）、plenum（静压箱，第 70 期）这两个形近词混。发音陷阱：词尾 b 不发音，读 /plʌm/，同 comb、climb、bomb、thumb 的 -mb，千万别读成 /plʌmb/。",
+      "collocation": "out of plumb / true to plumb（不垂直/垂直达标）、plumb line / plumb bob / plumb rule（铅垂线/铅锤/靠尺）、verticality / vertical alignment（垂直度/竖向校正）、theodolite / total station / laser plumb（经纬仪/全站仪/激光铅垂仪）、erection / alignment / tolerance（吊装/校正/公差，第 6、2、3 期）、shim / turnbuckle / guy wire / brace（垫片/花篮螺栓/缆风绳/支撑，第 19、52 期）、column / portal frame / wind column（柱/门式刚架/抗风柱，第 9、8、54 期）、level / horizontal / square（水平/方正）、torque / high-strength bolt（扭矩/高强螺栓，第 28、64 期）、as-built drawing / survey / deflection（竣工图/测量/挠度，第 35、16 期）、plumber / plumbing / plumb the depths（水管工/管道/深究，防混）。",
+      "examples": [
+        {
+          "en": "Before we torque the high-strength bolts, check that every column is true to plumb with the total station and record any verticality deviation in the as-built survey.",
+          "zh": "终拧高强螺栓前，先用全站仪复核每根钢柱是否铅垂直正，并把垂直度偏差记进竣工测量记录。",
+          "audio": "audio/ex/plumb-1.mp3"
+        }
+      ],
+      "mnemonic": "plumb 来自拉丁 plumbum（铅）——铅锤挂一根线，重力永远指向地心，所以 plumb 天生就是「绝对垂直」，词尾 b 不发音读 /plʌm/（同 comb、climb、bomb）。一句把安装链钉住：「Erection(6) sets it, shims(19) level it, the plumb line proves it, and the tolerance(3) sheet records it before the bolts(64) get torqued(28).」（吊装就位、垫片找平、铅垂线验正、公差表留痕，然后才终拧螺栓。）再记红线：「Level checks the flat; plumb checks the upright — a column must pass both before anyone signs the erection record.」（水平查平、铅垂查直，两关都过才签吊装记录。）一词三用一句话分：「The column is plumb (adj.), we plumb it with a bob (v.), and the plumber still carries the same Latin root.」串本期：「The plumb(本期) line keeps the column upright; the overhang(本期) is the part that deliberately leans out — both end up on the as-built survey(35).」",
+      "issue": 74,
+      "date": "2026-11-29",
+      "theme": "",
+      "gloss": "铅垂的；垂直的（垂直度校正）",
+      "category": "钢结构",
+      "audio": "audio/plumb.mp3"
+    },
+    {
+      "word": "overhang",
+      "phonetic": "/ˈoʊvərˌhæŋ/",
+      "meaning": "建筑与结构里指构件或体量水平伸出、下方没有支承的部分，中文「悬挑、出挑、挑檐、挑出长度」，常见 roof overhang（挑檐）、eave overhang（檐口出挑）、balcony overhang（阳台悬挑）、upper-floor overhang（上层外挑）。与 cantilever（悬臂，第 11 期）分工是红线：「A cantilever is the structural system; an overhang is how far it sticks out.」——cantilever 指一端固定一端自由的受力体系，overhang 只是几何描述（伸出多少），小挑檐靠 rafter（椽，第 41 期）或 purlin（檩条，第 2 期）挑出即可，不必是悬臂梁。出挑长度一动，四条线全跟着动：① 结构——负弯矩与 deflection（挠度，第 16 期）变大，要按 load combination（荷载组合，第 68 期）复核，配 stiffener（加劲肋，第 7 期）；② 排水——drip edge（滴水线）、gutter（天沟，第 35 期）、downspout（落水管，第 44 期）、flashing（泛水，第 41 期）都要挪到新的 fascia（封檐板，第 32 期）线；③ 遮阳——中东、东南亚靠深挑檐挡西晒，牵动 solar gain、daylighting（自然采光，第 56 期）、window-to-wall ratio（窗墙比）、louver（百叶，第 19 期）；④ 红线与净高——setback（退界，第 35 期）与地界不许出挑，soffit（檐底，第 24 期）标高影响 clear height（净高，第 53 期）。构词 over（越过）+ hang（挂着）=「挂出去、下面空着」，动词同形，过去式 overhung（不是 overhanged），形容词 overhanging。别与 projection（凸出物泛称）、awning（可收放遮阳篷）、canopy（入口雨篷，自带支柱，第 16 期）、portico（门廊，第 63 期）混。",
+      "collocation": "roof / eave overhang（挑檐/檐口出挑）、overhang length / projection / a 900 mm overhang（出挑长度/外挑/900 毫米挑檐）、cantilever / cantilevered slab（悬臂/悬挑板，第 11 期）、drip edge / gutter / downspout / flashing（滴水线/天沟/落水管/泛水，第 35、44、41 期）、soffit / fascia / eaves / rafter / purlin（檐底/封檐板/屋檐/椽/檩条，第 24、32、2 期）、deflection / negative moment / load combination / stiffener（挠度/负弯矩/荷载组合/加劲肋，第 16、68、7 期）、shading / solar gain / daylighting / louver / window-to-wall ratio（遮阳/得热/自然采光/百叶/窗墙比，第 56、19 期）、setback / boundary line / clear height（退界/地界/净高，第 35、53 期）、canopy / awning / portico（雨篷/遮阳篷/门廊，防混，第 16、63 期）、overhanging / overhung（悬垂的/过去式）。",
+      "examples": [
+        {
+          "en": "Increasing the roof overhang to 900 mm cuts the afternoon solar gain, but we must recheck the cantilever deflection and move the gutter and drip edge to the new fascia line.",
+          "zh": "把挑檐加到 900 毫米能压住西晒得热，但必须复核悬挑挠度，并把天沟与滴水线移到新的封檐板位置。",
+          "audio": "audio/ex/overhang-1.mp3"
+        }
+      ],
+      "mnemonic": "over（越过）+ hang（挂着）=「挂出去、下面没柱子顶着」，动词名词同形，过去式 overhung，别写 overhanged。一句分清四兄弟：「A canopy(16) stands on its own posts, an awning rolls up, a cantilever(11) is the structural system, and an overhang is simply how far the roof sticks out.」（雨篷自带柱、遮阳篷能收、悬臂是受力体系、出挑只是伸长多少。）再记四条红线：「Every extra 100 mm of overhang buys you shade(56) and costs you deflection(16), a new gutter(35) line, and a setback(35) check.」（每多挑 100 毫米换来遮阳，却要赔上挠度复核、天沟改线和退界核查。）串本期：「The plumb(本期) line proves the column is upright; the overhang is the one part we deliberately let lean out — both get measured in the as-built survey(35).」发音名词常读 /ˈoʊvərˌhæŋ/（重音在首）、动词可读 /ˌoʊvərˈhæŋ/（重音在末），hang 读 /hæŋ/ 同 hang、sang，别把它拆成 over + hang 两个词读散。",
+      "issue": 74,
+      "date": "2026-11-29",
+      "theme": "",
+      "gloss": "悬挑；挑檐；出挑部分",
+      "category": "建筑设计",
+      "audio": "audio/overhang.mp3"
+    },
+    {
+      "word": "purchase order",
+      "phonetic": "/ˈpɜːrtʃəs ˌɔːrdər/",
+      "meaning": "买方正式发给卖方、载明品名规格、数量、单价、交期、付款与交货条款的采购凭证，缩写 PO（逐字母念 P-O，不读成一个音节），中文「采购订单、订购单、订货单」。它是外贸链条上「买方第一次给出有约束力承诺」的那张纸，红线口诀：「A quotation is the seller's offer; a purchase order is the buyer's commitment.」——quotation（报价，第 1 期）、proforma invoice（形式发票，第 4 期）都还只是卖方单方文件，PO 一到才锁单排产。完整订单链：inquiry（询盘，第 8 期）→ quotation(1) → negotiation（谈判，第 11 期）/counteroffer（还盘，第 10 期）→ proforma invoice(4) → PO → sales contract → 收 deposit（定金，第 3 期）或开 L/C（信用证，第 8 期）/T/T（电汇，第 66 期）→ fabrication（生产，第 5 期）→ shipment（发运，第 6 期）→ commercial invoice（商业发票，第 64 期）→ 收款。PO number（订单号）之后要贯穿 commercial invoice(64)、packing list（装箱单，第 12 期）、B/L（提单，第 9 期）与 shipping mark（唛头，第 57 期），做到三单一致，一处不符就是 discrepancy（不符点，第 67 期）、银行拒付。红线：PO 上的 spec、Incoterms（贸易术语，第 25 期）、payment terms、delivery date、packing 要求必须与 PI 与合同逐字核对，任何改动要 PO amendment / revised PO 书面确认，否则就是 scope creep（本期）与 claim（索赔，第 13 期）的祸根；数量别与 MOQ（最小起订量，第 18 期）、partial shipment（分批装运，第 31 期）、FCL（整箱，第 38 期）打架。别与 sales order（卖方内部销售单）、order confirmation（卖方回签确认）、contract（完整合同，含 arbitration 第 21 期、force majeure 第 18 期、liquidated damages 第 45 期条款）混。",
+      "collocation": "purchase order / PO number / PO date（采购订单/订单号/订单日期）、raise / issue / place a PO（下采购订单）、PO amendment / revised PO / cancel a PO（订单更改/修订/取消）、quotation / proforma invoice / sales contract（报价/形式发票/销售合同，第 1、4 期）、inquiry / negotiation / counteroffer（询盘/谈判/还盘，第 8、11、10 期）、commercial invoice / packing list / B/L / shipping mark（商业发票/装箱单/提单/唛头，第 64、12、9、57 期）、three-document consistency / discrepancy（三单一致/不符点，第 67 期）、deposit / L/C / T/T / bank slip（定金/信用证/电汇/水单，第 3、8、66、70 期）、Incoterms / delivery date / partial shipment / MOQ（贸易术语/交期/分批装运/最小起订量，第 25、31、18 期）、spec / quantity / unit price / tolerance（规格/数量/单价/公差，第 3 期）、scope creep / variation order / claim（范围蔓延/变更令/索赔，本期/第 42、13 期）、fabrication / shipment（生产/发运，第 5、6 期）。",
+      "examples": [
+        {
+          "en": "Do not start fabrication until the purchase order is signed and its specs, Incoterms and delivery date match the proforma invoice line by line.",
+          "zh": "采购订单签署、且规格、贸易术语与交期和形式发票逐条核对一致之前，不要开料生产。",
+          "audio": "audio/ex/purchase-order-1.mp3"
+        }
+      ],
+      "mnemonic": "purchase（买）+ order（指令）=「买方下的正式买货指令」，缩写 PO 逐字母念、口语永不说成「po」。一句把订单链收口：「Inquiry(8) asks, quotation(1) offers, the PI(4) previews, the PO commits, the L/C(8) or T/T(66) pays, and the B/L(9) ships.」（询盘问、报价给、形式发票预告、订单定、信用证或电汇付、提单运。）再记红线：「Never produce against a verbal PO — the PO number is what ties the invoice(64), the packing list(12) and the shipping mark(57) together; one mismatch becomes a discrepancy(67).」（口头订单别排产，订单号是把发票、装箱单、唛头串起来的那根线，一处对不上就是不符点。）串本期：「A purchase order freezes the scope; everything the client adds after it is scope creep(本期) and needs a variation order(42).」发音 /ˈpɜːrtʃəs ˌɔːrdər/，purchase 两音节 PUR-chəs，别读成 /pərˈtʃeɪs/；order 重音在首 /ˈɔːrdər/，整词主重音落在 purchase。",
+      "issue": 74,
+      "date": "2026-11-29",
+      "theme": "",
+      "gloss": "采购订单；订购单（PO）",
+      "category": "外贸",
+      "audio": "audio/purchase-order.mp3"
+    },
+    {
+      "word": "corporate gift",
+      "phonetic": "/ˈkɔːrpərət ɡɪft/",
+      "meaning": "公司以法人名义在拜访、签约、节庆、竣工时赠予客户或合作方的礼品，中文「商务礼品、公司礼品、企业赠礼」。与 souvenir（纪念品，第 57 期）分工是红线：「A souvenir is a small keepsake the guest picks up; a corporate gift is a formal, logged and often branded present.」——纪念品是随手带走的小物（钢构模型、明信片），商务礼品要走流程：预算审批、compliance review（合规审查）、gift register（礼品台账）登记、附双语贺卡、当面递交。接待链条上的位置：meet and greet（迎候，第 72 期）/welcome kit（资料袋，第 52 期）开场 → factory tour（验厂，第 53 期）/banquet（宴会，第 9 期）中 → 签约或送别时正式赠 corporate gift → follow-up（跟进，第 5 期）里再提一句。三条红线必讲：① 合规——政府客户与国企、以及 FCPA/UK Bribery Act 下超额礼品即涉贿赂，须报备、走公司 anti-bribery policy，现金与 gift card（礼品卡，现金等价物）基本禁止；② 海关与物流——随行李带入境要申报，含电池、液体、木质包装需 ISPM 15（第 72 期）与检疫，随货发运要进 packing list(12) 与 commercial invoice(64) 并申报价值，即便写 no commercial value 也不能漏；③ 文化——中东避酒类与皮革争议品、配 halal 与 dietary requirement（饮食禁忌，第 60 期），印度避牛皮，中文语境避钟、伞、四件等忌讳，颜色包装随 protocol（礼宾，第 16 期）与 etiquette（礼仪，第 22 期）。选品原则一句话：「A good corporate gift is easy to carry and hard to refuse for the wrong reason.」——轻、小、有本地特色或公司 logo、别贵得让对方为难。别与 promotional item（促销赠品，trade fair 第 60 期 上大量派）、hospitality（款待服务，第 4 期）、souvenir(57) 混。",
+      "collocation": "corporate gift / business gift / company gift（商务/公司礼品）、souvenir / keepsake / promotional item（纪念品/小纪念/促销品，第 57、60 期）、welcome kit / name badge / place card（资料袋/胸牌/席卡，第 52、68、73 期）、meet and greet / factory tour / banquet / toast（迎候/验厂/宴会/祝酒，第 72、53、9、71 期）、compliance / anti-bribery policy / gift register / approval（合规/反贿赂政策/礼品台账/审批）、gift card / cash equivalent（礼品卡/现金等价物，红线）、customs declaration / packing list / commercial invoice / ISPM 15（报关/装箱单/商业发票/木质包装检疫，第 12、64、72 期）、halal / dietary requirement / protocol / etiquette（清真/饮食禁忌/礼宾/礼仪，第 60、16、22 期）、branded / logo / bilingual card / presentation（带 logo/双语贺卡/递交）、follow-up / after-sales service（跟进/售后，第 5、61 期）、trade fair（展会，第 60 期）。",
+      "examples": [
+        {
+          "en": "Check the client's gift policy and our gift register before presenting the branded steel model, and declare it on the commercial invoice if it ships with the first container.",
+          "zh": "赠送带 logo 的钢构模型前，先核对客户的收礼规定与我方礼品台账；若随首批货柜发运，还要在商业发票上申报。",
+          "audio": "audio/ex/corporate-gift-1.mp3"
+        }
+      ],
+      "mnemonic": "corporate 词根 corpus（身体→「法人、团体」）+ gift =「以公司名义、要入账、要合规」的礼，和随手塞的 souvenir(57) 不是一个量级。一句把接待链收口：「The welcome kit(52) opens the visit, the factory tour(53) builds trust, the banquet(9) and toast(71) warm it, and the corporate gift closes it — with a register entry, not just a handshake.」（资料袋开场、验厂建信任、宴会祝酒升温、商务礼品收尾，且要留台账、不止握手。）再记三条红线：「Policy, customs, culture — check the gift register, declare it on the invoice(64), and never bring alcohol to a halal table(60).」（合规、报关、文化三关。）串本期：「The purchase order(本期) is logged and approved; so is a corporate gift — both leave a paper trail.」发音 /ˈkɔːrpərət ɡɪft/，corporate 重音在首音节 KOR-pər-ət，词尾 -ate 弱读 /ət/（别读成 /eɪt/，对比动词 collaborate /kəˈlæbəreɪt/）；gift 的 g 是硬音 /ɡ/，别读成 /dʒ/。",
+      "issue": 74,
+      "date": "2026-11-29",
+      "theme": "",
+      "gloss": "商务礼品；公司礼品",
+      "category": "客户接待",
+      "audio": "audio/corporate-gift.mp3"
+    },
+    {
+      "word": "scope creep",
+      "phonetic": "/skoʊp kriːp/",
+      "meaning": "项目管理里指没走正式变更流程、也没调工期与费用，就一点点加进来的额外工作，中文「范围蔓延、范围潜变、需求悄悄扩大」，动词说 the scope creeps / creep in。红线口诀：「Scope creep is change without a variation order.」——variation order（变更令，第 42 期）是「加活＋加钱＋加工期」三件套书面确认，scope creep 是「活加了、钱和工期没加」，于是直接吃掉 gross margin（毛利率，第 45 期）/net margin（净利率，第 52 期）并砸 deadline（截止日，第 12 期）。与铁三角连线：scope 定 deliverable（可交付成果，第 55 期）、milestone（里程碑，第 23 期）盯节点、deadline(12) 卡死线，任一角动都要重算另外两角；合同链上还连着 BOQ（工程量清单，第 58 期）、method statement（施工方案，第 65 期）、specification（技术规范，第 10 期）、provisional sum（暂列金，第 59 期）、dayworks（计日工，第 50 期）、EOT（工期延长，第 44 期）、prolongation cost（工期费用，第 45 期）、claim(13) 与 liquidated damages（误期违约金，第 45 期）。常见诱因：客户一句「while you are at it」（顺手一起做了）、图纸未冻结就下单、PO（本期）之外的小改动、现场「just add one more door」。防身四步：① 书面 scope of work（SOW）＋冻结图纸＋签 PO；② 每个请求先判 inside / outside scope；③ outside 一律先走 variation order(42) 报价（含工期影响）再干；④ 记进 change log 与 minutes（会议纪要，第 64 期），用 heads-up（提前告知，第 68 期）通知全组。别与 scope change（中性、走流程的范围变更）、gold plating（团队主动过度镀金）、variation order(42)（正式变更单）混。",
+      "collocation": "scope creep / scope of work (SOW) / scope change（范围蔓延/工作范围/范围变更）、variation order / change order / change log（变更令/变更单/变更台账，第 42 期）、deliverable / milestone / deadline / iron triangle（交付成果/里程碑/截止日/铁三角，第 55、23、12 期）、BOQ / method statement / specification（工程量清单/施工方案/技术规范，第 58、65、10 期）、provisional sum / dayworks / contingency（暂列金/计日工/不可预见费，第 59、50 期）、EOT / prolongation cost / claim / liquidated damages（工期延长/工期费用/索赔/误期违约金，第 44、45、13 期）、gross margin / net margin / cost overrun（毛利率/净利率/成本超支，第 45、52 期）、purchase order / contract / freeze the design（采购订单/合同/冻结设计，本期）、「while you are at it」/「just one more」（口语诱因）、gold plating（过度镀金，防混）、action item / minutes / heads-up（行动项/纪要/提前告知，第 51、64、68 期）、inside / outside scope / written approval（范围内/外/书面批准）。",
+      "examples": [
+        {
+          "en": "Adding two extra roller doors \"while we are at it\" is classic scope creep — log it, price it in a variation order, and restate the delivery date before the workshop cuts any steel.",
+          "zh": "一句「顺手再加两樘卷帘门」就是典型的范围蔓延——先登记、走变更令报价、重报交期，再让车间下料。",
+          "audio": "audio/ex/scope-creep-1.mp3"
+        }
+      ],
+      "mnemonic": "scope（范围）+ creep（爬、悄悄移动，同 crawl；别只记「毛骨悚然」那个义）=「范围不声不响往外爬」，妙就妙在 creep 是慢的、没人一次性拍板，等发现时已经超了。一句把合同链收口：「A purchase order(本期) freezes the scope, a variation order(42) changes it with money and time, and scope creep changes it with neither.」（订单冻结范围、变更令连钱带工期一起改、范围蔓延两样都不给。）再记红线：「If it is not in the VO, it is not in the price — and it is definitely not in the schedule.」（没进变更令，就既不计价也不排期。）四步防身：「Freeze the design, check inside/outside, price the VO, log it in the minutes(64).」串本期：「The columns stay plumb(本期), the overhang(本期) stays within setback(35), the PO(本期) stays signed — and the scope stays inside it.」发音 /skoʊp kriːp/，scope 读 /skoʊp/（同 hope，别读成 /skɒp/），creep 长音 /kriːp/（同 keep、deep），过去式 crept /krept/，作「范围蔓延」时不可数，别加 -s。",
+      "issue": 74,
+      "date": "2026-11-29",
+      "theme": "",
+      "gloss": "范围蔓延；需求悄悄扩大",
+      "category": "职场",
+      "audio": "audio/scope-creep.mp3"
     }
   ]
 }
