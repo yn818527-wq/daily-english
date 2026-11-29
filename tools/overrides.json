@@ -1479,5 +1479,25 @@
     "gloss": "范围蔓延；需求悄悄扩大",
     "category": "职场"
   },
+  "cleat": {
+    "gloss": "檩托板；连接角钢；连接板",
+    "category": "钢结构"
+  },
+  "niche": {
+    "gloss": "壁龛；细分市场（利基）；一席之地",
+    "category": "建筑设计"
+  },
+  "lcl": {
+    "gloss": "拼箱货；拼箱（Less than Container Load）",
+    "category": "外贸"
+  },
+  "lobby": {
+    "gloss": "大堂；门厅（v. 游说）",
+    "category": "客户接待"
+  },
+  "contingency": {
+    "gloss": "应急预案；不可预见费；偶发事件",
+    "category": "职场"
+  },
   "_note": "人工补充字段：gloss=练习用的简短中文释义，category=场景分类。以 word 小写为键，脚本合并时会覆盖自动解析结果。新词如无对应条目，脚本自动从 meaning 截取。"
 }

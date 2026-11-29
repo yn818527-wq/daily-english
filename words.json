@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "total": 370,
+  "updated": "2026-11-30",
+  "total": 375,
   "words": [
     {
       "word": "truss",
@@ -7501,6 +7501,106 @@
       "gloss": "范围蔓延；需求悄悄扩大",
       "category": "职场",
       "audio": "audio/scope-creep.mp3"
+    },
+    {
+      "word": "cleat",
+      "phonetic": "/kliːt/",
+      "meaning": "钢结构里指焊在梁柱上、用来把檩条、墙梁或支撑「挂上去」的小块连接钢板或角钢，中文「檩托板、连接角钢、连接板、托板」，最常见 purlin cleat（檩托）、angle cleat（角钢连接件）、cleat plate（连接板）。它是 shop drawing（深化图，第 21 期）里最不起眼却最容易漏的零件：一根 purlin（檩条，第 2 期）靠它落到 rafter（斜梁，第 9 期）或门式刚架上，墙梁 girt（第 53 期）靠它挂到 column，sag rod（拉杆，第 52 期）与 tie rod（系杆，第 55 期）端头也常焊在 cleat 上。红线口诀：「A cleat carries no span; it only transfers the load into the member behind it.」——它不跨跨度、只把荷载传给背后的主构件，所以设计只算焊缝与螺栓、不算梁的弯曲；但漏一块 cleat，现场就得气割补焊，直接吃掉 erection（吊装，第 6 期）工期与 tolerance（公差，第 1 期）余量。和已学连接件分工要清楚：gusset（节点板，第 4 期）是桁架节点的大板、stiffener（加劲肋，第 7 期）防腹板局部屈曲、bracket（牛腿，第 61 期）是承重悬挑支架、base plate（柱脚板，第 22 期）落在基础顶面、shear stud（栓钉，第 65 期）管组合楼板抗剪，cleat 最小，只管「把次构件挂到主构件上」。做法分 bolted cleat（螺栓连接）与 welded cleat（焊接），加工前要在深化图里标清孔距、螺栓间距与焊脚尺寸，并考虑 galvanize（镀锌，第 2 期）后的锌层厚度。一词多义别混：船上的系缆桩、鞋底防滑钉（cleats）、木地板压条也叫 cleat，共通点是「凸出来、把东西卡住或挂住」；动词意为「用楔块固定」。",
+      "collocation": "purlin cleat / angle cleat / cleat plate / cleat connection（檩托/角钢连接件/连接板/连接板连接）、bolted / welded cleat（螺栓/焊接连接板）、shop drawing / fabrication（深化图/加工，第 21、5 期）、purlin / rafter / girt / column（檩条/斜梁/墙梁/柱，第 2、9、53 期）、sag rod / tie rod / bracing（拉杆/系杆/支撑，第 52、55 期）、weld size / bolt gauge / hole spacing（焊脚/螺栓间距/孔距）、gusset / stiffener / bracket / base plate / shear stud（节点板/加劲肋/牛腿/柱脚板/栓钉，防混，第 4、7、61、22、65 期）、galvanize / coating / tolerance / erection（镀锌/涂装/公差/吊装，第 2、1、6 期）、cleats（鞋钉/系缆桩，另义）。",
+      "examples": [
+        {
+          "en": "Every purlin cleat must be shown on the shop drawing with its bolt holes and weld size, or the erection crew will be cutting and welding them on site.",
+          "zh": "每块檩托板都必须在深化图上标出螺栓孔与焊脚尺寸，否则安装班组只能到现场现割现焊。",
+          "audio": "audio/ex/cleat-1.mp3"
+        }
+      ],
+      "mnemonic": "cleat 读作「可立它」——一块小角钢让檩条「立」在梁上；它和「小块、楔子」同源，所以船上系缆桩、鞋底防滑钉、钢构檩托板都叫 cleat，共通点是「凸出来把东西卡住」。一句把零件链钉住：「The cleat hangs the purlin(2) on the rafter(9), the gusset(4) ties the truss, the stiffener(7) holds the web, and the bracket(61) carries the crane beam — small parts, big loads.」再记红线：「A cleat is drawn in the shop drawing(21), not invented on site; every missing one becomes a weld, a delay and a tolerance(1) problem.」发音 /kliːt/，ea 读长音 /iː/ 同 clean，别读成 /klet/（对比 cleft /kleft/）。",
+      "issue": 75,
+      "date": "2026-11-30",
+      "theme": "",
+      "gloss": "檩托板；连接角钢；连接板",
+      "category": "钢结构",
+      "audio": "audio/cleat.mp3"
+    },
+    {
+      "word": "niche",
+      "phonetic": "/niːʃ/",
+      "meaning": "建筑里指墙面凹进去、不占室内面积的小空间，中文「壁龛、凹龛、壁槽」，常见 wall niche / recessed niche，用来放标识、展陈、消防器材或做灯槽；商业与职场里指竞争激烈市场里被特意挑出来、专门服务的一小块，中文「细分市场、利基市场、定位、一席之地」，常见 niche market、niche product、find your niche、carve out a niche。一词两场景正是记忆关键：「A niche is a small hollow in a wall, and a niche market is a small hollow in the market nobody else has filled.」——墙上凹一块是壁龛，市场上没人占的凹角就是你的利基。对做海外模块化安置房与产品库的人尤其受用：与其和全场打价格战，不如切一个 niche——偏远矿区营地、援外学校、灾后快装住房，配 module（模块，第 64 期）、turnkey（交钥匙，第 29 期）与 amenity（配套，第 64 期）做深，报价里自然有话语权。建筑侧红线：壁龛会切掉墙体有效厚度，承重墙不能随便开，牵动 load-bearing（第 58 期）、fire rating（耐火等级，第 27 期）与 insulation（保温，第 11 期）；在 lobby（本期）／vestibule（门斗，第 72 期）的入口序列里，recessed niche 常用来放公司标识与 wayfinding（导视，第 68 期）牌。别与 alcove（较大的凹室）、recess（泛称凹进）、reveal（洞口侧壁，第 43 期）、cavity（空腔）混。发音两种都可：/niːʃ/（近法语，推荐）或 /nɪtʃ/，别读成 /naɪtʃ/。",
+      "collocation": "wall niche / recessed niche / display niche（壁龛/内凹壁龛/展示龛）、niche market / niche product / niche strategy（利基市场/细分产品/利基策略）、find / carve out / fill a niche（找到/开辟/填补定位）、target a niche / niche down（聚焦细分）、lobby / vestibule / atrium / reception（大堂/门斗/中庭/接待，本期/第 72、20、14 期）、signage / wayfinding / branding（标识/导视/品牌，第 68 期）、load-bearing / fire rating / insulation / reveal（承重/耐火/保温/洞口侧壁，防混）、module / turnkey / amenity / prefabricate（模块/交钥匙/配套/预制，第 64、29、14 期）、alcove / recess / cavity（凹室/凹进/空腔，防混）。",
+      "examples": [
+        {
+          "en": "We recessed a niche in the lobby wall for the reception signage, and we are carving out a niche market in modular housing for remote mining camps instead of competing on price.",
+          "zh": "我们在大堂墙面做了内凹壁龛放接待标识，同时不去打价格战，而是在偏远矿区营地的模块化住房里开辟一个细分市场。",
+          "audio": "audio/ex/niche-1.mp3"
+        }
+      ],
+      "mnemonic": "niche 源自法语 nicher（筑巢），本义「墙上凹进去能安个小窝的地方」→ 壁龛；市场里那个没人占、刚好能安身的小角落 → 利基／细分定位。一个词把本期两条线串起来：「The niche in the lobby(本期) wall holds our sign; our niche market holds our margin.」（大堂壁龛放标识，利基市场放利润。）再记取舍：「Do not chase the whole market — find the niche, own the module(64), and price the turnkey(29) scope, not the steel tonnage.」发音优先 /niːʃ/（尾音轻，像「尼—什」），别读成 /naɪtʃ/ 或「尼切」；作定语直接说 a niche market，不说 niched。",
+      "issue": 75,
+      "date": "2026-11-30",
+      "theme": "",
+      "gloss": "壁龛；细分市场（利基）；一席之地",
+      "category": "建筑设计",
+      "audio": "audio/niche.mp3"
+    },
+    {
+      "word": "LCL",
+      "phonetic": "/ˌel siː ˈel/",
+      "meaning": "Less than Container Load 的缩写，中文「拼箱货、拼箱、散货拼箱」，指一批货不够装满一个整箱，由货代把多家货主的货拼进同一个集装箱出运；逐字母念 L-C-L，不读成一个词。它与已学 FCL（Full Container Load，整箱，第 38 期）是一对红线：「FCL is one shipper, one container; LCL is many shippers, one container.」——整箱一货主一箱、拼箱多货主一箱。完整链条：booking note（订舱单，第 39 期）→ 货送 CFS（集装箱货运站，第 37 期）→ consolidation（集拼，第 33 期）→ 装柜 → B/L（提单，第 9 期）／manifest（舱单，第 73 期）→ customs clearance（清关，第 7 期）→ 目的港 CFS 拆箱 → 凭 delivery order（提货单，第 71 期）提货。因为多了进出 CFS 两道装卸，LCL 单方成本常高于 FCL，但小批量补货、样品、备件走 LCL 才划算；风险也在这里：搬运次数多，dunnage（衬垫，第 61 期）、pallet（托盘，第 72 期）、shipping mark（唛头，第 57 期）必须做足，且要留足 CFS 截关与拆箱时间，否则容易赶不上船期，牵动 demurrage（滞期费，第 30 期）、detention（滞箱费，第 34 期）与 ETA（预计到港，第 55 期）。红线口诀：「LCL saves you a container, not a schedule.」——省的是箱、不是时间。数量与单据要跟 MOQ（第 16 期）、partial shipment（分批装运，第 63 期）、packing list（装箱单，第 12 期）、commercial invoice（商业发票，第 64 期）对齐，唛头与箱件数一旦对不上就是 discrepancy（不符点，第 67 期）。别与欧陆常用的 groupage（拼箱说法）、consolidation（集拼这个动作）以及航运旧义混。",
+      "collocation": "LCL shipment / LCL cargo / LCL charge（拼箱货/拼箱货物/拼箱费）、FCL / FCL vs LCL（整箱/整箱与拼箱对比，第 38 期）、CFS / container freight station（集装箱货运站，第 37 期）、consolidation / consolidate / groupage（集拼/拼箱，第 33 期）、booking note / B/L / manifest / delivery order（订舱单/提单/舱单/提货单，第 39、9、73、71 期）、dunnage / pallet / shipping mark / packing list（衬垫/托盘/唛头/装箱单，第 61、72、57、12 期）、customs clearance / VGM / demurrage / detention / ETA（清关/核实总重/滞期费/滞箱费/预计到港，第 7、69、30、34、55 期）、MOQ / partial shipment / commercial invoice / discrepancy（最小起订量/分批装运/商业发票/不符点，第 16、63、64、67 期）、spare parts / sample / top-up order（备件/样品/补单，典型 LCL 场景）。",
+      "examples": [
+        {
+          "en": "The eight-cubic-metre spare-parts order is too small for FCL, so we will ship it as LCL through the CFS and allow two extra days for consolidation and deconsolidation.",
+          "zh": "这批 8 立方的备件不够装整箱，我们走拼箱经货运站出运，并给集拼与拆箱多留两天。",
+          "audio": "audio/ex/lcl-1.mp3"
+        }
+      ],
+      "mnemonic": "LCL = Less than Container Load，「少于一个整箱」→ 拼箱；和 FCL(38) 只差一个字母，一个 Less 一个 Full，天生一对。一句把拼箱链收口：「LCL(本期) goes to the CFS(37), gets consolidated(33) with other shippers' cargo, sails on one B/L(9), and is split again at destination before the D/O(71) releases it.」再记红线：「LCL saves you a container, not a schedule — the two CFS handovers are exactly where delay, demurrage(30) and a discrepancy(67) creep in.」串本期：「A few cleats(本期) and a pallet(72) of spare parts are the classic LCL order; the whole container of modules(64) is FCL(38).」发音逐字母 /ˌel siː ˈel/，重音落在最后一个 L，别连读成「勒克尔」。",
+      "issue": 75,
+      "date": "2026-11-30",
+      "theme": "",
+      "gloss": "拼箱货；拼箱（Less than Container Load）",
+      "category": "外贸",
+      "audio": "audio/lcl.mp3"
+    },
+    {
+      "word": "lobby",
+      "phonetic": "/ˈlɒbi/",
+      "meaning": "酒店、办公楼、展厅入口处的公共大厅，中文「大堂、门厅、前厅」，是客户接待动线上真正的「第一米」：代表团下车 → lobby 迎候 → reception（接待台，第 14 期）登记 → 递 welcome kit（资料袋，第 52 期）→ escort（陪同，第 30 期）引导 → factory tour（验厂，第 53 期）／showroom（展厅，第 48 期）→ banquet（宴会，第 9 期）。红线口诀：「The meeting starts in the lobby, not in the meeting room.」——会议其实从大堂就开始了，meet and greet（迎候，第 72 期）、small talk（寒暄，第 21 期）、business card（名片，第 66 期）都发生在这里，rapport（默契，第 18 期）往往在落座前就定了调。建筑序列上它是入口空间的中段：canopy（雨篷，第 16 期）→ vestibule（门斗，第 72 期，挡风沙与空调外泄）→ lobby（大堂，人流集散）→ atrium（中庭，第 20 期）→ reception(14)；大堂里常做 recessed niche（本期壁龛）放标识，配 wayfinding（第 68 期）导视、name badge（胸牌，第 68 期）发放台与 place card（席卡，第 73 期）签到处。工程侧要点：大堂往往是大跨无柱空间，牵动 span（跨度，第 8 期）、clear height（净高，第 53 期）、fire rating(27)、egress（疏散，第 69 期）与 circulation（动线，第 18 期），玻璃立面还连着 facade（第 5 期）与 curtain wall（幕墙，第 24 期）。一词双义别漏：动词 lobby 意为「游说、疏通」（在议会门厅里拉住议员说服，词源正是「门厅、走廊」），名词 lobbyist、lobbying；接待里可借这个双关记：「You greet in the lobby, and you lobby for the order.」别与 foyer（偏住宅／剧场的小门厅）、reception（接待台这个点）、hall（泛称大厅）、atrium(20)（带采光的通高中庭）混。发音英 /ˈlɒbi/、美 /ˈlɑːbi/，重音在首。",
+      "collocation": "hotel lobby / office lobby / lobby reception（酒店大堂/办公楼大堂/大堂接待）、meet in the lobby / wait in the lobby（在大堂碰头/等候）、meet and greet / welcome kit / name badge / escort（迎候/资料袋/胸牌/陪同，第 72、52、68、30 期）、reception / business card / small talk / rapport / icebreaker（接待/名片/寒暄/默契/破冰，第 14、66、21、18、59 期）、canopy / vestibule / atrium / circulation / egress（雨篷/门斗/中庭/动线/疏散，第 16、72、20、18、69 期）、wayfinding / signage / niche / place card（导视/标识/壁龛/席卡，第 68 期、本期、第 73 期）、factory tour / showroom / site visit / banquet（验厂/展厅/现场考察/宴会，第 53、48、8、9 期）、lobby for / lobbyist / lobbying（游说，另义）、foyer / hall（防混）。",
+      "examples": [
+        {
+          "en": "Our driver will meet the delegation in the hotel lobby at nine, hand over the welcome kits and name badges, and escort them to the showroom before the factory tour.",
+          "zh": "司机九点在酒店大堂接代表团，递交资料袋与胸牌，然后陪同去展厅，再开始验厂。",
+          "audio": "audio/ex/lobby-1.mp3"
+        }
+      ],
+      "mnemonic": "lobby 本义是「门厅、走廊」，动词「游说」正是从「在门厅里拉住人说话」长出来的——接待与商务天生在这个词里合一：「You greet them in the lobby, then you lobby them for the order.」（大堂里迎候，顺带把订单聊下来。）一句记住入口序列：「Canopy(16) shelters the door, vestibule(72) blocks the dust, lobby(本期) gathers the guests, atrium(20) lifts the space, reception(14) signs them in.」再记红线：「The meeting starts in the lobby — small talk(21), business cards(66) and name badges(68) all happen before anyone sits down.」发音英 /ˈlɒbi/ 美 /ˈlɑːbi/，重音在首音节，别读成 /ləˈbi/。",
+      "issue": 75,
+      "date": "2026-11-30",
+      "theme": "",
+      "gloss": "大堂；门厅（v. 游说）",
+      "category": "客户接待",
+      "audio": "audio/lobby.mp3"
+    },
+    {
+      "word": "contingency",
+      "phonetic": "/kənˈtɪndʒənsi/",
+      "meaning": "指「为万一发生的事预先留好的余地」，工程与商务里有两个高频义：① 应急预案、应变措施（contingency plan），② 报价或预算里预留的不可预见费／预备金（contingency sum / contingency allowance，常按合同价 3%~10% 计），中文「应急预案、应变方案；不可预见费、预备费；偶发事件、可能发生的情况」。红线口诀：「A contingency is money and a plan for what you cannot yet name.」——说不清会不会发生、但一定会发生点什么，所以既留钱也留方案。与已学近亲分工要清楚：provisional sum（暂列金，第 59 期）是「已知道要做、但还没定价」的暂估款，contingency(本期) 是「不知道会不会发生」的风险预备，dayworks（计日工，第 50 期）是「按实际工料结算」的计价方式，retention（保留金，第 33 期）是「扣住尾款逼你修缺陷」，variation order（变更令，第 42 期）是「已经发生了、走书面加钱加工期」。合同链上一句话：「Scope creep(74) eats the contingency; a variation order(42) replaces it.」——范围蔓延会悄悄吃掉不可预见费，正式变更令才把它补回来；再往外连 EOT（工期延长，第 44 期）、prolongation cost（第 45 期）、claim（索赔，第 13 期）、liquidated damages（误期违约金，第 45 期）、force majeure（不可抗力，第 18 期）、performance bond（履约保函，第 43 期）。现场常见的 contingency plan：赶不上船期改走 LCL(本期) 或 partial shipment(63)、暴雨顺延调整 shift（排班，第 71 期）、镀锌返工、吊装遇地基问题。形容词 contingent（视…而定的，contingent on），复数 contingencies；contingency 可数，别当不可数用错。别与 emergency（已发生的紧急状况）、reserve（泛称储备）、buffer（缓冲余量，近 bandwidth 第 48 期）混。发音 /kənˈtɪndʒənsi/，重音在第二音节 tin，g 读 /dʒ/ 同 gentle。",
+      "collocation": "contingency plan / contingency allowance / contingency sum（应急预案/不可预见费/预备金）、contingency reserve / contingency budget / 5% contingency（应急储备/应急预算/5% 不可预见费）、provisional sum / dayworks / retention / variation order（暂列金/计日工/保留金/变更令，第 59、50、33、42 期）、scope creep / claim / EOT / prolongation cost / liquidated damages（范围蔓延/索赔/工期延长/拖期费/误期违约金，第 74、13、44、45 期）、force majeure / performance bond / delay（不可抗力/履约保函/延误，第 18、43 期）、contingent on / contingencies（视…而定/偶发事项）、risk register / mitigation / fallback plan（风险台账/缓解/备选方案）、emergency / reserve / buffer（防混，第 48 期）、LCL / partial shipment / shift（拼箱/分批装运/排班，本期/第 63、71 期）。",
+      "examples": [
+        {
+          "en": "We kept a five percent contingency allowance in the quotation and a fallback plan to split the shipment into LCL if the steel misses the vessel, so one delay will not become a claim.",
+          "zh": "报价里留了 5% 不可预见费，还备了钢材赶不上船期就拆成拼箱发运的预案，于是一次延误不会演变成索赔。",
+          "audio": "audio/ex/contingency-1.mp3"
+        }
+      ],
+      "mnemonic": "con-（一起）+ tang/tig（碰，同源 contact、tangent、contingent）+ -ency →「万一碰上什么事」→ 既留一笔钱（contingency sum）又留一套方案（contingency plan）。一句把四兄弟分清楚：「A provisional sum(59) is work you know about but cannot price; a contingency(本期) is risk you cannot even name; dayworks(50) is how you bill the unknown; a variation order(42) is what you sign once it becomes real.」再记红线：「Scope creep(74) eats the contingency silently — log it, price the VO(42), and restate the EOT(44) before the money is gone.」串本期：「The cleats(本期) are drawn, the niche(本期) is recessed, the LCL(本期) is booked, the guests are met in the lobby(本期) — and the contingency(本期) is what keeps all five promises when something slips.」发音 /kənˈtɪndʒənsi/ 重音在 tin，别读成 /ˈkɒntɪndʒənsi/；可数，写 two contingencies 合法。",
+      "issue": 75,
+      "date": "2026-11-30",
+      "theme": "",
+      "gloss": "应急预案；不可预见费；偶发事件",
+      "category": "职场",
+      "audio": "audio/contingency.mp3"
     }
   ]
 }
