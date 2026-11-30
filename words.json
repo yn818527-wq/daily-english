@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30",
-  "total": 375,
+  "updated": "2026-12-01",
+  "total": 380,
   "words": [
     {
       "word": "truss",
@@ -7601,6 +7601,106 @@
       "gloss": "应急预案；不可预见费；偶发事件",
       "category": "职场",
       "audio": "audio/contingency.mp3"
+    },
+    {
+      "word": "moment connection",
+      "phonetic": "/ˈmoʊmənt kəˈnekʃn/",
+      "meaning": "钢结构里指「把梁端与柱翼缘焊死或用端板加高强螺栓锁死、能传递弯矩、不让梁端转动」的节点，中文「刚接、抗弯连接、刚性节点、弯矩连接」，英文也叫 rigid connection / moment-resisting connection，与之对举的是 shear connection（铰接／抗剪连接，也叫 simple / pinned connection），只传剪力、允许梁端轻微转动。红线口诀：「A moment connection resists rotation; a shear connection releases it.」——刚接扛的是「转角」，铰接放的是「转角」。门式刚架 portal frame（第 8 期）的檐口与柱脚、多高层抗侧力框架、悬挑 cantilever（第 11 期）根部都靠 moment connection 传弯矩；判据不是焊得多，而是有没有把梁翼缘的拉压力可靠送进柱，因此常配 stiffener（加劲肋，第 7 期）补柱腹板、continuity plate 补柱翼缘、doubler plate 补节点域，焊缝 weld（第 7 期）要做 NDT（无损检测，第 48 期）并写进 ITP（检验试验计划，第 49 期）。深化时它必须在 shop drawing（深化图，第 21 期）里单独出节点大样，标清 end plate 厚度、high-strength bolt（高强螺栓，第 64 期）等级与 torque（终拧扭矩，第 28 期）、weld size（焊脚）以及 erection（吊装，第 6 期）顺序与临时支撑；method statement（施工方案，第 65 期）要写清先拧后焊还是先焊后拧。和已学连接件分工别混：cleat（檩托板，第 75 期）只把次构件挂到主构件、gusset（节点板，第 4 期）管桁架斜腹杆、bracket（牛腿，第 61 期）承吊车梁、base plate（柱脚板，第 22 期）把柱脚力送进基础、shear stud（栓钉，第 65 期）管组合楼板抗剪——moment connection 是「受力体系级的分类」，不是一块小零件。设计侧要按 load combination（荷载组合，第 68 期）验 ULS 与 SLS、控 deflection（挠度，第 16 期），抗震区还看 ductility 延性与 moment frame 构造。别与 connection（泛称连接）、joint（泛称接头）、splice（拼接，第 18 期，把两根构件接长）混。发音重音：moment 在首 /ˈmoʊmənt/，connection 在第二音节 /kəˈnekʃn/，别把词尾读成三个音节。",
+      "collocation": "moment connection / moment-resisting frame（刚接/抗弯框架）、rigid / fixed connection（刚性/固接）、shear / simple / pinned connection（铰接/简支/销接，对举）、end plate / flush end plate / extended end plate（端板/平齐端板/外伸端板）、high-strength bolt / torque / pretension（高强螺栓/终拧扭矩/预拉力，第 64、28 期）、stiffener / continuity plate / doubler plate / panel zone（加劲肋/横向加劲板/节点域补强板/节点域，第 7 期）、weld size / full-penetration weld / NDT / ITP（焊脚/全熔透焊/无损检测/检验试验计划，第 7、48、49 期）、portal frame / eaves haunch / wind column（门式刚架/檐口加腋/抗风柱，第 8、51、54 期）、load combination / deflection / ULS / SLS / ductility（荷载组合/挠度/承载能力极限状态/正常使用极限状态/延性，第 68、16 期）、shop drawing / method statement / erection / tolerance（深化图/施工方案/吊装/公差，第 21、65、6、1 期）、base plate / anchor bolt / gusset / cleat / bracket（柱脚板/地脚螺栓/节点板/檩托板/牛腿，防混，第 22、6、4、75、61 期）、splice / connection / joint（拼接/连接/接头，防混，第 18 期）。",
+      "examples": [
+        {
+          "en": "Mark every moment connection on the shop drawing with its end plate, stiffeners and full-penetration welds, and list the NDT hold points in the ITP before fabrication starts.",
+          "zh": "在深化图上把每一处刚接节点的端板、加劲肋与全熔透焊缝都标出来，并在开料前把无损检测待检点列进检验试验计划。",
+          "audio": "audio/ex/moment-connection-1.mp3"
+        }
+      ],
+      "mnemonic": "moment 在这里不是「片刻」，是力学里的「弯矩」——弯矩要被顶住，所以 moment connection 就是「抗弯刚接」。一句把连接家族钉住：「A cleat(75) hangs a purlin, a gusset(4) ties a truss, a bracket(61) carries a crane beam, and a moment connection(本期) makes the beam and column act as one.」再记红线对举：「Moment resists rotation; shear releases it — decide it on the shop drawing(21), prove it with NDT(48), and never let the erection(6) crew invent it on site.」串本期：「The moment connection(本期) is drawn, the vapour barrier(本期) is sealed, the PSI(本期) is booked — all three are invisible until they fail.」发音 /ˈmoʊmənt kəˈnekʃn/，重音落在 mo- 与 -nec-，别把 connection 读成三个以上音节。",
+      "issue": 76,
+      "date": "2026-12-01",
+      "theme": "",
+      "gloss": "刚接；抗弯连接（梁柱节点）",
+      "category": "钢结构",
+      "audio": "audio/moment-connection.mp3"
+    },
+    {
+      "word": "vapour barrier",
+      "phonetic": "/ˈveɪpər ˈbæriər/",
+      "meaning": "建筑围护里指「铺在保温层一侧、阻止室内水蒸气渗进保温层并在里面结露」的连续薄膜或涂层，中文「隔汽层、隔汽膜、防潮隔汽层、蒸汽阻隔层」，美式拼 vapor barrier，也叫 vapour retarder / vapour control layer（VCL，隔汽控制层）。红线口诀：「Insulation keeps the heat in; a vapour barrier keeps the moisture out of the insulation.」——保温管热、隔汽管湿，两者从来不是一回事，装反或漏贴，水蒸气在 sandwich panel（夹芯板，第 26 期）或 insulation（保温，第 11 期）内部冷凝，夏天发霉、冬天掉保温性能，还把 cladding（围护板，第 9 期）的钉头锈出来。位置口诀：「Always on the warm side of the insulation.」——寒冷地区贴在室内侧（采暖侧），湿热地区（中东、东南亚空调房）反而要贴在外侧或做双向可呼吸的 VCL，方向由项目湿热计算定，不能照抄国内图集，这是海外项目最容易踩的坑。施工红线是「连续、搭接、封洞」：搭接 100~150 mm 用胶带粘严，每一处管线穿洞、每一颗自攻钉、每一道 seam（接缝，第 28 期）都要补 sealant（密封胶，第 21 期）或专用胶带，和 flashing（泛水，第 41 期）、weep hole（泄水孔，第 40 期）一起构成「挡得住、排得掉」的围护逻辑；同时配 ventilation（通风，第 12 期）与 drainage（排水，第 17 期）兜底。与已学防潮家族分工要清：damp proof course（防潮层 DPC，第 44 期）挡的是墙体里往上爬的液态毛细水，rising damp（返潮，第 46 期）是它失效的结果；vapour barrier(本期) 挡的是气态水蒸气，不挡液态水；waterproof membrane 才管液态水；air barrier 管空气渗漏（对流带湿），三者常被混成一张膜但机理不同。别与 thermal bridge（热桥，冷桥）、U-value（传热系数）、condensation（结露）、breather membrane（透汽防水膜，坡屋面用，故意让水汽出去）混。发音英 /ˈveɪpə/、美 /ˈveɪpər/，barrier /ˈbæriər/ 重音在首，别读成 /bæˈriər/。",
+      "collocation": "vapour barrier / vapour retarder / vapour control layer（隔汽层/隔汽延缓层/隔汽控制层，VCL）、vapor barrier（美式拼法）、on the warm side of the insulation（贴在保温层暖侧）、lap joint / seal the laps / tape the penetrations（搭接/封搭接/封穿洞）、insulation / sandwich panel / cladding / build-up（保温/夹芯板/围护板/构造层次，第 11、26、9 期）、condensation / interstitial condensation / dew point（结露/内部结露/露点）、thermal bridge / U-value / R-value / airtightness（热桥/传热系数/热阻/气密性）、damp proof course / rising damp / waterproof membrane / air barrier（防潮层/返潮/防水层/隔气层，防混，第 44、46 期）、sealant / seam / flashing / weep hole / ventilation（密封胶/接缝/泛水/泄水孔/通风，第 21、28、41、40、12 期）、breather membrane / hygrothermal / vapour-permeable（透汽膜/湿热/可透汽）、puncture / continuity / tape（穿刺/连续性/胶带）、reflected ceiling plan（天花反射图，配合定位）。",
+      "examples": [
+        {
+          "en": "In this hot and humid climate the vapour barrier must go on the outside of the insulation, with every lap taped and every pipe penetration sealed, or condensation will form inside the sandwich panels.",
+          "zh": "在湿热气候下隔汽层必须贴在保温层外侧，所有搭接用胶带封严、每处穿管补密封，否则夹芯板内部会结露。",
+          "audio": "audio/ex/vapour-barrier-1.mp3"
+        }
+      ],
+      "mnemonic": "vapour 是「蒸汽」、barrier 是「拦住」——拦的不是水，是气态的水。一句分清防潮四兄弟：「DPC(44) stops liquid water rising up the wall; a vapour barrier(本期) stops moisture travelling as a gas; a waterproof membrane stops liquid water; an air barrier stops the air that carries it.」再记位置与施工：「Warm side, continuous, taped — a vapour barrier is only as good as its worst puncture.」（暖侧、连续、封洞，隔汽层的水平取决于最烂的那个洞。）串本期：「The moment connection(本期) is a line on the shop drawing(21); the vapour barrier(本期) is a line on the build-up detail — both are invisible, both are checked at the ITP(49) hold point.」发音 /ˈveɪpər ˈbæriər/，英美只差词尾 r 与拼法 vapour 与 vapor，重音都在首音节。",
+      "issue": 76,
+      "date": "2026-12-01",
+      "theme": "",
+      "gloss": "隔汽层；防潮隔汽膜",
+      "category": "建筑设计",
+      "audio": "audio/vapour-barrier.mp3"
+    },
+    {
+      "word": "pre-shipment inspection",
+      "phonetic": "/ˌpriː ˈʃɪpmənt ɪnˈspekʃn/",
+      "meaning": "货物装船或装柜前，由第三方检验机构（SGS、BV、Intertek、CCIC 等）或买方代表按合同与信用证要求，对品质、数量、包装、唛头、单证做的一次正式查验，出具 clean report of findings 或 inspection certificate，缩写 PSI，中文「装运前检验、出货前验货、装船前检验」。它是很多非洲、中东、南美国家进口管制下的强制环节（如 PVoC、SONCAP、SASO、COC 符合性评定），也是外贸收款的红线：「A clean PSI report is often a payment document under the L/C.」——信用证 letter of credit（第 8 期）议付单据里若要求 inspection certificate，报告不干净或日期晚于 bill of lading（提单，第 9 期）就是 discrepancy（不符点，第 67 期），银行有权拒付。完整链条：purchase order（采购订单，第 74 期）→ fabrication（生产，第 5 期）→ mill certificate（材质证明书，第 67 期）核钢号、NDT（第 48 期）核焊缝、ITP（第 49 期）签待检点 → 工厂自检与 punch list（整改清单，第 22 期）、snag list（第 37 期）销项 → 预约 PSI → 现场核对 shipping mark（唛头，第 57 期）、packing list（装箱单，第 12 期）、commercial invoice（商业发票，第 64 期）、数量与 dunnage（衬垫，第 61 期）、pallet（托盘，第 72 期）加固 → 出报告 → stuffing 装柜、FCL（整箱，第 38 期）、报 VGM（第 69 期）→ B/L → customs clearance（清关，第 7 期）→ 议付。红线三件事：检验要在封柜前做（装完柜再验等于拆柜）、报告上的品名数量必须与信用证及三单逐字一致、别把 PSI 与 FAT（factory acceptance test，出厂验收，针对设备性能）或 destination inspection（目的港复验）混；一旦验出缺陷，改单重验会牵动 ETD、demurrage（滞期费，第 30 期）与 claim（索赔，第 13 期）。别与 quality control（卖方内部质控）、survey（测量，第 35 期，工程义）、inspection 泛称混。发音 pre- 读 /ˌpriː/，shipment /ˈʃɪpmənt/，inspection /ɪnˈspekʃn/ 重音在 -spec-，逐词念清三个词，别连成一团。",
+      "collocation": "pre-shipment inspection / PSI / inspection certificate（装运前检验/PSI/检验证书）、clean report of findings / certificate of inspection（清洁检验报告/检验证书）、third-party inspection / SGS / BV / Intertek / CCIC（第三方检验/各检验机构）、PVoC / SONCAP / SASO / COC（符合性评定，进口管制）、book / arrange / pass the PSI（预约/安排/通过装运前检验）、shipping mark / packing list / commercial invoice / certificate of origin（唛头/装箱单/商业发票/原产地证，第 57、12、64、26 期）、letter of credit / discrepancy / documents / negotiate（信用证/不符点/单据/议付，第 8、67 期）、mill certificate / NDT / ITP / punch list / snag list（材质证明书/无损检测/检验试验计划/整改清单，第 67、48、49、22、37 期）、dunnage / pallet / stuffing / FCL / VGM / bill of lading（衬垫/托盘/装箱/整箱/核实总重/提单，第 61、72、38、69、9 期）、customs clearance / ETD / demurrage / claim（清关/预计离港/滞期费/索赔，第 7、30、13 期）、factory acceptance test / destination inspection（出厂验收/目的港复验，防混）、quantity / packing / workmanship（数量/包装/做工，三大查验项）。",
+      "examples": [
+        {
+          "en": "Book the pre-shipment inspection before we seal the container, and make sure the inspection certificate matches the letter of credit word for word so the bank finds no discrepancy.",
+          "zh": "务必在封柜前预约装运前检验，并确认检验证书与信用证逐字一致，免得银行挑出不符点。",
+          "audio": "audio/ex/pre-shipment-inspection-1.mp3"
+        }
+      ],
+      "mnemonic": "pre-（前）+ shipment（发运，第 6 期）+ inspection（查验）=「发货前那一刻的官方拍照」。一句把单据链收口：「The PSI(本期) happens after the ITP(49) hold points and before the B/L(9) — it is the last chance to fix a snag list(37) without opening the container.」再记红线：「A clean PSI report is not a courtesy; under an L/C(8) it is a payment document — one wrong date becomes a discrepancy(67) and the bank walks away.」串本期：「The moment connection(本期) passes NDT(48), the vapour barrier(本期) passes the ITP(49) hold point, and the whole lot passes the PSI(本期) before the FCL(38) is sealed.」发音拆三段 /ˌpriː/ + /ˈʃɪpmənt/ + /ɪnˈspekʃn/，重音在 ship- 与 -spec-，缩写 PSI 要逐字母念 P-S-I，别读成一个词。",
+      "issue": 76,
+      "date": "2026-12-01",
+      "theme": "",
+      "gloss": "装运前检验；出货前验货（PSI）",
+      "category": "外贸",
+      "audio": "audio/pre-shipment-inspection.mp3"
+    },
+    {
+      "word": "elevator pitch",
+      "phonetic": "/ˈelɪveɪtər pɪtʃ/",
+      "meaning": "指「用搭一趟电梯的 30~60 秒，把你是谁、解决什么问题、凭什么信你、想要什么讲清楚」的极简推介，中文「电梯演讲、30 秒简介、一句话推介、极简路演」，动词常说 give / deliver / rehearse an elevator pitch。名字来自「万一在电梯里偶遇关键人物，只有一层楼的时间」——它不是把公司宣传册背一遍，而是换取下一次见面的门票。红线口诀：「An elevator pitch earns the next meeting, not the order.」——目标是拿到 factory tour（验厂，第 53 期）、proposal（方案建议书，第 24 期）或一次正式演示，不是当场签单。结构四步最稳：一是 who we serve（客户是谁，如偏远矿区营地、援外学校），二是 what we solve（痛点，如 lead time 交期第 1 期太长、模块化快装），三是 proof（一句可信证据，如覆盖多少个国家、turnkey 交钥匙第 29 期、after-sales service 售后第 61 期），四是 one ask（明确请求，如「给我 20 分钟看图纸」）。接待场景里它接在 meet and greet（迎候，第 72 期）、lobby（大堂，第 75 期）、business card（名片，第 66 期）、icebreaker（破冰，第 59 期）与 small talk（寒暄，第 21 期）之后，在 rapport（默契，第 18 期）刚建立时顺势抛出；获客场景里它服务于 trade fair（展会，第 60 期）、referral（转介绍，第 62 期）与 cold email 之后的第一次通话，配合 brochure（宣传册，第 25 期）、showroom（展厅，第 48 期）与 company profile 做后手。与已学沟通词分工：takeaway（要点，第 60 期）是散会时复述结论，minutes（会议纪要，第 64 期）是书面记录，buy-in（认同支持，第 57 期）是你要的结果，elevator pitch(本期) 是开场那一分钟的输入。别与 presentation（正式演示，有幻灯片）、company profile（公司概况文件）、sales script（话术脚本）、tagline 与 slogan（广告语）混。发音 elevator /ˈelɪveɪtər/ 重音在首，pitch /pɪtʃ/ 短促，别读成 /pɪtʃi/；pitch 另有「投掷、球场、沥青、音高」多义，共通点是「定个调、扔出去」。",
+      "collocation": "elevator pitch / 30-second pitch / one-minute pitch（电梯演讲/30 秒推介/一分钟推介）、give / deliver / rehearse / refine a pitch（做/演练/打磨推介）、who we serve / what we solve / proof / one ask（四步结构）、earn the next meeting / open the door（争取下次会面/打开门）、trade fair / referral / cold email / lead（展会/转介绍/开发信/线索，第 60、62 期）、business card / icebreaker / small talk / rapport / meet and greet（名片/破冰/寒暄/默契/迎候，第 66、59、21、18、72 期）、lobby / showroom / factory tour / site visit（大堂/展厅/验厂/现场考察，第 75、48、53、8 期）、brochure / company profile / proposal / quotation（宣传册/公司简介/方案建议书/报价，第 25、24、1 期）、module / turnkey / after-sales service / lead time（模块/交钥匙/售后/交期，第 64、29、61、1 期）、buy-in / consensus / takeaway / minutes（认同/共识/要点/纪要，第 57、29、60、64 期）、presentation / slogan / tagline / sales script（正式演示/广告语/话术，防混）、pitch an idea / pitch for the order（提想法/争取订单，动词用法）。",
+      "examples": [
+        {
+          "en": "At the trade fair I gave a thirty-second elevator pitch on our modular housing for remote mining camps, and it earned us a factory tour with the delegation instead of another brochure.",
+          "zh": "展会上我用 30 秒电梯演讲讲了面向偏远矿区营地的模块化住房，换来的不是又一本宣传册，而是代表团的一次验厂。",
+          "audio": "audio/ex/elevator-pitch-1.mp3"
+        }
+      ],
+      "mnemonic": "elevator 给的是「时间上限」，pitch 给的是「定调并扔出去」——30 秒里把「为谁、解什么、凭什么、要什么」四句话扔准。一句记住目标：「An elevator pitch does not close the order; it earns the next meeting — the factory tour(53) and the proposal(24) do the closing.」再记结构：「Who we serve, what we solve, one proof, one ask — and then stop talking; rapport(18) needs silence to grow.」串本期：「In the lobby(75) after the meet and greet(72), the elevator pitch(本期) turns a business card(66) into a site visit(8), while the PSI(本期) report turns a container into a payment.」发音 /ˈelɪveɪtər pɪtʃ/，pitch 短促收住；pitch 作动词还有「争取」义（pitch for the order），正好和 lobby(75) 的动词「游说」凑成一对。",
+      "issue": 76,
+      "date": "2026-12-01",
+      "theme": "",
+      "gloss": "电梯演讲；30 秒简介",
+      "category": "客户接待",
+      "audio": "audio/elevator-pitch.mp3"
+    },
+    {
+      "word": "work-life balance",
+      "phonetic": "/ˌwɜːrk laɪf ˈbæləns/",
+      "meaning": "指「工作投入与个人生活、休息、家庭之间保持可持续分配」的状态与制度安排，中文「工作与生活的平衡、工作生活平衡、作息平衡」，常搭配 achieve / maintain / improve / struggle with work-life balance，更自然说 a healthy work-life balance 或 good balance。对赶工的海外工程项目尤其不是口号而是排班问题：「Work-life balance is a rota design problem, not a slogan.」——连着加班赶 shipment（发运，第 6 期）与 erection（吊装，第 6 期）节点，第三个 shift（轮班，第 71 期）看似提产能，实则把人推到 fatigue（疲劳，第 71 期，一词双义正好串）、burnout（倦怠，第 19 期），随后 morale（士气，第 40 期）下滑、attrition（自然减员，第 43 期）与 turnover（流失率，第 42 期）抬头，最后 headcount（编制，第 44 期）补不上、succession plan（继任计划，第 46 期）被提前触发。管理侧四个抓手最实用：overtime（加班，第 6 期）设上限与调休、rota 提前两周公示、jet lag（时差，第 38 期）与 commute（通勤，第 17 期）摊进出差 itinerary（行程，第 1 期）、per diem（日补，第 69 期）与 reimbursement（报销，第 16 期）别让员工垫钱还熬夜。与 autonomy（自主权，第 46 期）、flexible hours、remote work、wellness 是同一族但别混：work-life balance 讲「时间总量分配」，flexible hours 讲「几点干」，remote work 讲「在哪干」，wellness 讲「身心健康项目」，bandwidth（精力余量，第 48 期）讲「此刻还有没有余量接活」。一词多义提醒：balance 还是「余额、天平、结算」，所以商务里 a balanced schedule 与 bank balance、balance sheet 同源，别见到 balance 只翻「平衡」。别与 work-life integration（工作生活融合，刻意不划线）、job satisfaction（工作满意度）、quality of life（生活质量，更宏观）混。发音 work /wɜːrk/ 与 life /laɪf/ 连读时别吞掉 life，balance /ˈbæləns/ 重音在首，三词重音落在 work 与 bal-，整体读成 /ˌwɜːrk laɪf ˈbæləns/。",
+      "collocation": "work-life balance / healthy / poor work-life balance（工作生活平衡/良好/失衡）、achieve / maintain / improve / protect a balance（达成/保持/改善/守住平衡）、strike a balance between A and B（在两者间取平衡）、work-life integration / flexible hours / remote work / wellness（工作生活融合/弹性工时/远程/身心健康，防混）、shift / rota / overtime / rest day / on-call（轮班/排班表/加班/休息日/待命，第 71、6 期）、fatigue / burnout / stress / morale（疲劳/倦怠/压力/士气，第 71、19、40 期）、attrition / turnover / headcount / succession plan / retention（减员/流失率/编制/继任计划/保留，第 43、42、44、46、33 期）、workload / priority / bandwidth / autonomy / delegate（负荷/优先级/精力余量/自主权/授权，第 3、26、48、46、14 期）、jet lag / commute / itinerary / per diem / reimbursement（时差/通勤/行程/日补/报销，第 38、17、1、69、16 期）、quality of life / job satisfaction / well-being（生活质量/工作满意度/幸福感）、bank balance / balance sheet / balanced（余额/资产负债表/均衡的，另义）、family time / burnout prevention / rota published two weeks ahead（家庭时间/倦怠预防/提前两周排班）。",
+      "examples": [
+        {
+          "en": "Adding a third shift would clear the shipment backlog faster, but it would wreck work-life balance and push the crew from fatigue into burnout before the erection deadline.",
+          "zh": "加第三个班次能更快清掉发运积压，却会毁掉作息平衡，让班组在吊装截止日前从疲劳滑向倦怠。",
+          "audio": "audio/ex/work-life-balance-1.mp3"
+        }
+      ],
+      "mnemonic": "balance 本义「天平」——一头是工期、一头是人，哪头长期压到底，另一头就会翘起来（正是 fatigue 71、burnout 19、attrition 43 的连锁）。一句把人力线收口：「Overtime(6) buys a week; a broken work-life balance(本期) costs you a shift(71), then a headcount(44), then a succession plan(46).」再记红线：「Work-life balance is a rota design problem, not a slogan — publish the shift(71) two weeks ahead, cap the overtime(6), and protect morale(40) before the EOT(44) claim arrives.」串本期：「The moment connection(本期) is drawn, the vapour barrier(本期) sealed, the PSI(本期) booked, the elevator pitch(本期) delivered — and work-life balance(本期) is what keeps the same team available for the next project.」发音 /ˌwɜːrk laɪf ˈbæləns/，三词别连成一团，balance 重音在首；记住 balance 也是「余额」，所以「平衡」和「结余」本来就是一个词。",
+      "issue": 76,
+      "date": "2026-12-01",
+      "theme": "",
+      "gloss": "工作与生活的平衡；作息平衡",
+      "category": "职场",
+      "audio": "audio/work-life-balance.mp3"
     }
   ]
 }

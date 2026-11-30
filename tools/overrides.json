@@ -1499,5 +1499,25 @@
     "gloss": "应急预案；不可预见费；偶发事件",
     "category": "职场"
   },
+  "moment connection": {
+    "gloss": "刚接；抗弯连接（梁柱节点）",
+    "category": "钢结构"
+  },
+  "vapour barrier": {
+    "gloss": "隔汽层；防潮隔汽膜",
+    "category": "建筑设计"
+  },
+  "pre-shipment inspection": {
+    "gloss": "装运前检验；出货前验货（PSI）",
+    "category": "外贸"
+  },
+  "elevator pitch": {
+    "gloss": "电梯演讲；30 秒简介",
+    "category": "客户接待"
+  },
+  "work-life balance": {
+    "gloss": "工作与生活的平衡；作息平衡",
+    "category": "职场"
+  },
   "_note": "人工补充字段：gloss=练习用的简短中文释义，category=场景分类。以 word 小写为键，脚本合并时会覆盖自动解析结果。新词如无对应条目，脚本自动从 meaning 截取。"
 }
