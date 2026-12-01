@@ -1519,5 +1519,25 @@
     "gloss": "工作与生活的平衡；作息平衡",
     "category": "职场"
   },
+  "surface preparation": {
+    "gloss": "表面处理；涂装前除锈预处理",
+    "category": "钢结构"
+  },
+  "reflected ceiling plan": {
+    "gloss": "天花反射图；顶棚镜像平面图（RCP）",
+    "category": "建筑设计"
+  },
+  "cargo insurance": {
+    "gloss": "货物运输保险；货运险",
+    "category": "外贸"
+  },
+  "thank-you note": {
+    "gloss": "感谢信；致谢便函",
+    "category": "客户接待"
+  },
+  "daily stand-up": {
+    "gloss": "每日站会；晨会",
+    "category": "职场"
+  },
   "_note": "人工补充字段：gloss=练习用的简短中文释义，category=场景分类。以 word 小写为键，脚本合并时会覆盖自动解析结果。新词如无对应条目，脚本自动从 meaning 截取。"
 }

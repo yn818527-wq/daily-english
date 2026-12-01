@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01",
-  "total": 380,
+  "updated": "2026-12-02",
+  "total": 385,
   "words": [
     {
       "word": "truss",
@@ -7701,6 +7701,106 @@
       "gloss": "工作与生活的平衡；作息平衡",
       "category": "职场",
       "audio": "audio/work-life-balance.mp3"
+    },
+    {
+      "word": "surface preparation",
+      "phonetic": "/ˈsɜːrfɪs ˌprepəˈreɪʃn/",
+      "meaning": "钢结构防腐里指「上漆之前把钢材表面的锈、氧化皮、油污、盐分与灰尘彻底清掉，并打出一定粗糙度，让底漆咬得住」的一整套工序，中文「表面处理、涂装前处理、除锈预处理、基材预处理」，工程上也说 surface prep / blast cleaning / abrasive blasting。它是整个 coating（涂装，第 28 期）体系里最不起眼却最要命的一环，行业红线：「A coating system fails at the surface, not in the can.」——油漆再贵，底子没弄干净也白搭，绝大多数起泡、返锈、片状剥落追根到底都是表面处理欠账。三条硬指标必须写进 specification（技术规格书，第 10 期）与 ITP（检验试验计划，第 49 期）：一是清洁度等级，按 ISO 8501-1 喷砂到 Sa 2.5（近白级，最常用）或 Sa 3，手工工具 St 2 / St 3 只用于小件与修补；二是 anchor profile（锚纹深度、表面粗糙度），通常 40~70 μm，太浅挂不住 primer（底漆，第 61 期）、太深波峰露底先返锈，用 replica tape 或粗糙度仪实测；三是环境与污染物，钢材表面温度须高于 dew point（露点）至少 3 ℃、相对湿度一般控在 85% 以下，沿海与海运件还要测 soluble salts（可溶盐），盐分夹在漆膜下吸潮必起泡。完整工艺链：fabrication（制作，第 1 期）→ 焊缝 weld（第 7 期）清渣打磨、锐边倒圆 → 除油 → 喷砂 → 除尘测盐 → 4 小时内上 primer（第 61 期，防返锈）→ 中间漆 → 面漆，每层干膜厚度 DFT 用测厚仪抽验，和 mill certificate（材质证明书，第 67 期）、NDT（无损检测，第 48 期）报告一起进报验资料。与已学防腐家族分工要清：galvanize（热浸镀锌，第 2 期）是「给钢材加一层锌」，surface preparation(本期) 是「把底子弄干净再上漆」，镀锌件若再涂还得做 sweep blast 与 etch primer；corrosion（腐蚀，第 13 期）是结果，coating(28) / primer(61) / varnish(35) / fireproofing(72) 是手段；fireproofing（防火保护，第 72 期）的附着力同样吃这层底子，膨胀型防火涂料起皮往往也是表面处理没做到位。别与 sanding（打磨找平）、cleaning（泛称清洁）、painting（泛称刷漆）混。发音 surface /ˈsɜːrfɪs/ 重音在首，preparation /ˌprepəˈreɪʃn/ 重音在 -ra-，别读成 /ˌpriːpə-/。",
+      "collocation": "surface preparation / surface prep / blast cleaning / abrasive blasting（表面处理/预处理/喷砂清理/磨料喷射）、ISO 8501-1 / Sa 2.5 / Sa 3 / St 2 / St 3（清洁度等级）、anchor profile / surface roughness / replica tape（锚纹深度/粗糙度/拓片胶带）、soluble salts / dew point / relative humidity / steel temperature（可溶盐/露点/相对湿度/钢材温度）、degreasing / edge grinding / remove weld spatter（除油/磨边倒圆/清焊渣）、primer / intermediate coat / topcoat / DFT（底漆/中间漆/面漆/干膜厚度，第 61、28 期）、coating / galvanize / fireproofing / corrosion / varnish（涂装/热浸镀锌/防火保护/腐蚀/清漆，第 28、2、72、13、35 期）、specification / ITP / hold point / method statement（技术规格书/检验试验计划/待检点/施工方案，第 10、49、65 期）、mill certificate / NDT / weld / fabrication（材质证明书/无损检测/焊缝/制作，第 67、48、7、1 期）、shop primer / sweep blast / etch primer / touch-up（车间底漆/轻扫喷砂/磷化底漆/修补）、blast media / steel grit / dust removal（磨料/钢砂/除尘）。",
+      "examples": [
+        {
+          "en": "Hold the surface preparation at Sa 2.5 with a 40 to 70 micron anchor profile, and check the steel temperature against the dew point before the primer goes on.",
+          "zh": "表面处理按 Sa 2.5 验收、锚纹深度控制在 40 至 70 微米，并在涂底漆前核对钢材温度与露点。",
+          "audio": "audio/ex/surface-preparation-1.mp3"
+        }
+      ],
+      "mnemonic": "prepare 是「准备」——涂装里最贵的从来不是漆，是「把底子准备好」。一句把质量链钉住：「Mill certificate(67) proves the steel, surface preparation(本期) proves the surface, primer(61) sticks, coating(28) protects, and fireproofing(72) buys you minutes when it burns.」再记红线：「Paint does not fail in the can — it fails on a rusty, salty, damp surface; blast to Sa 2.5, measure the anchor profile, and beat the dew point by three degrees.」串本期：「The surface preparation(本期) is signed off at the ITP(49) hold point, the reflected ceiling plan(本期) at the coordination meeting, and the cargo insurance(本期) before the B/L(9) — three signatures nobody notices until something goes wrong.」发音 /ˈsɜːrfɪs ˌprepəˈreɪʃn/，重音在 sur- 与 -ra-，别把 preparation 读成 /ˌpriːpə-/。",
+      "issue": 77,
+      "date": "2026-12-02",
+      "theme": "",
+      "gloss": "表面处理；涂装前除锈预处理",
+      "category": "钢结构",
+      "audio": "audio/surface-preparation.mp3"
+    },
+    {
+      "word": "reflected ceiling plan",
+      "phonetic": "/rɪˈflektɪd ˈsiːlɪŋ plæn/",
+      "meaning": "建筑与机电施工图里指「站在房间里把地板当成一面镜子，抬头从镜子里看到的顶棚——灯具、风口、喷淋、烟感、检修口、吊顶分格与标高——全部按镜像投影画在一张平面上」的图纸，中文「天花反射图、天花平面图、顶棚反射图、镜像天花图」，缩写 RCP，也叫 ceiling plan / reflected ceiling layout。名字里的 reflected（反射的）正是理解钥匙：「You are looking at the ceiling in a mirror on the floor.」——所以它的方位与 floor plan（平面图，第 28 期）左右一致、不是把天花板翻过来画，这样才能直接和墙体、grid line（轴网，第 26 期）对位。图纸家族到此凑齐一句口诀：「Master plan(51) 管片区、site plan(58) 管这块地、floor plan(28) 管这一层、section(11) 管竖着切、elevation(2) 管这张脸、shop drawing(21) 管怎么造、RCP(本期) 管抬起头看见的那一面。」它也是建筑、结构、机电三方最容易打架的一张图：suspended ceiling（吊顶，第 66 期）要压低标高，plenum（回风静压箱，第 70 期）要抢空间，clear height（净高，第 53 期）是业主红线，fire rating（耐火等级，第 27 期）决定喷淋与烟感布置，egress（疏散，第 69 期）与 wayfinding（导视，第 68 期）要吊牌和应急灯，skylight（天窗，第 13 期）与 daylighting（自然采光，第 56 期）要开洞，而 beam（梁，第 29 期）、truss（桁架，第 1 期）与 purlin（檩条，第 2 期）偏偏挡在中间。会审三条红线：一是每处阀门、风机盘管、接线盒上方必须对应一个 access panel（检修口，第 71 期），否则吊顶一封就得拆；二是所有灯具、风口、喷淋的定位要与结构梁、檩条及 sag rod（拉杆，第 52 期）错开，吊点不得打在翼缘上；三是把吊顶标高、板缝起排、材料与 fire rating 一次标清并写进 shop drawing(21) 与 specification(10)，避免现场「边装边让」变成 variation order（变更令，第 42 期）与返工。别与 ceiling plan（泛称天花图）、lighting plan（只管灯具）、coordination drawing（综合管线图，管梁下管线走向）、as-built drawing（竣工图，第 50 期，记录实际建成）混。发音 reflected /rɪˈflektɪd/ 重音在 -flect-，ceiling /ˈsiːlɪŋ/ 里的 ei 读长音 /iː/，别读成 /ˈseɪlɪŋ/（那是 sealing 密封），plan /plæn/ 短促收住。",
+      "collocation": "reflected ceiling plan / RCP / ceiling plan / ceiling layout（天花反射图/RCP/天花图/顶棚布置）、reflected / mirror view / look up（反射的/镜像视图/抬头看）、suspended ceiling / ceiling grid / ceiling tile / suspension rod（吊顶/吊顶龙骨/吊顶板/吊杆，第 66 期）、plenum / clear height / soffit / bulkhead（回风夹层/净高/底面/跌级，第 70、53、24 期）、lighting fixture / diffuser / sprinkler head / smoke detector / access panel（灯具/风口/喷淋头/烟感/检修口，第 71 期）、ceiling height / setting out / grid line / dimension（吊顶标高/放线/轴网/尺寸，第 26 期）、egress / exit sign / emergency light / wayfinding（疏散/出口标志/应急灯/导视，第 69、68 期）、fire rating / fireproofing / intumescent coating（耐火等级/防火保护/膨胀型防火涂料，第 27、72 期）、master plan / site plan / floor plan / section / elevation / shop drawing（总图/场地平面/平面/剖面/立面/深化图，第 51、58、28、11、2、21 期）、coordination meeting / clash / variation order / as-built drawing（综合会审/碰撞/变更令/竣工图，第 42、50 期）、specification / submittal / sign-off（技术规格书/报审件/签认，第 10 期）。",
+      "examples": [
+        {
+          "en": "Before we close the suspended ceiling, walk the reflected ceiling plan against the structural beams and make sure every valve above it has an access panel directly below.",
+          "zh": "封吊顶之前，拿天花反射图与结构梁逐一对位，并确认上方每个阀门正下方都有检修口。",
+          "audio": "audio/ex/reflected-ceiling-plan-1.mp3"
+        }
+      ],
+      "mnemonic": "reflected 就是「照镜子」——把地板当镜子，抬头看见的全画上去，所以方向和 floor plan(28) 一致而不是翻过来。一句记住图纸家族：「Site plan(58) says where the building sits, floor plan(28) says where the walls go, and the RCP(本期) says what you see when you look up.」再记会审红线：「Every access panel(71) needs a valve above it, every light needs a beam-free spot, and every ceiling you drop costs clear height(53) — settle all three on the RCP, not on a ladder.」串本期：「The RCP(本期) is where the plenum(70), the sprinklers and the beams(29) fight it out; the surface preparation(本期) is where the primer(61) and the rust fight it out — both are won before anyone starts work.」发音 /rɪˈflektɪd ˈsiːlɪŋ plæn/，重音在 -flect- 与 ceil-，缩写 RCP 逐字母念 R-C-P。",
+      "issue": 77,
+      "date": "2026-12-02",
+      "theme": "",
+      "gloss": "天花反射图；顶棚镜像平面图（RCP）",
+      "category": "建筑设计",
+      "audio": "audio/reflected-ceiling-plan.mp3"
+    },
+    {
+      "word": "cargo insurance",
+      "phonetic": "/ˈkɑːrɡoʊ ɪnˈʃʊrəns/",
+      "meaning": "指「针对货物在海运、空运或陆运途中因海难、火灾、水湿、碰损、盗窃等造成的损失，由保险公司按保单赔付」的险种，中文「货物运输保险、货运险、海运货物险」，常见文件是 insurance policy（保险单）或 insurance certificate（保险凭证），条款通行 ICC（Institute Cargo Clauses，协会货物条款）A / B / C 三档。它是外贸单据链里最容易被想当然的一环，红线口诀：「CIF only buys you minimum cover — check the clauses.」——按 Incoterms（贸易术语，第 25 期），CIF（第 23 期）与 CIP 下卖方只是「代办」保险且通常只投最低档 ICC(C)，而货物风险在装运港越过船舷（或交承运人）时就已转移给买方；也就是说，出险时是买方拿着保单去索赔，若条款太窄、免赔额太高或保险金额不足，吃亏的是买方自己。所以审 L/C（信用证，第 8 期）与 commercial invoice（商业发票，第 64 期）时要一并核对：保单币种与金额（一般按 CIF 价加成 10%，即 110%）、险别是否写明 ICC(A) / all risks、保险责任起止是否仓库到仓库 warehouse to warehouse、免赔额 deductible / excess 谁承担、赔付地点与检验人 surveyor，以及保单日期不得晚于 bill of lading（提单，第 9 期）——晚了就是 discrepancy（不符点，第 67 期），银行可能拒付。完整链条：quotation（报价，第 1 期）或 proforma invoice（形式发票，第 4 期）注明贸易术语 → purchase order（采购订单，第 74 期）→ booking note（订舱单，第 39 期）→ dunnage（衬垫，第 61 期）与 pallet（托盘，第 72 期）加固、FCL（整箱，第 38 期）装箱、报 VGM（第 69 期）→ pre-shipment inspection（装运前检验，第 76 期）→ 投保出单 → B/L(9) → customs clearance（清关，第 7 期）→ 到港若货损，凭保单、B/L、packing list（装箱单，第 12 期）与检验报告向保险人 claim（索赔，第 13 期）。别与 freight（运费，第 5 期，付给承运人）、demurrage（滞期费，第 30 期）、force majeure（不可抗力，第 18 期，是免责事由不是赔付）、performance bond（履约保函，第 43 期，保的是履约不是货）混；也别把它当作 seller 的善意——它是可转让的索赔凭据。发音 cargo /ˈkɑːrɡoʊ/ 重音在首，insurance /ɪnˈʃʊrəns/ 重音在 -sur-，别读成 /ˈɪnʃərəns/。",
+      "collocation": "cargo insurance / marine cargo insurance / goods in transit insurance（货物险/海运货物险/在途货险）、insurance policy / insurance certificate / cover note（保险单/保险凭证/暂保单）、Institute Cargo Clauses / ICC A / ICC B / ICC C / all risks / with average（协会货物条款 A/B/C 档/一切险/水渍险）、insured value / 110% of CIF value / sum insured / currency（保险金额/CIF 价加成 10%/保额/币种）、warehouse to warehouse / inception / termination of cover（仓至仓/起保/终止）、deductible / excess / franchise / surveyor / claim（免赔额/免赔/相对免赔/检验人/索赔，第 13 期）、endorse / assign the policy / insurable interest（背书/转让保单/可保利益）、CIF / CIP / Incoterms / FOB / risk transfer（贸易术语与风险转移，第 23、25、21 期）、letter of credit / discrepancy / documents / negotiate（信用证/不符点/单据/议付，第 8、67 期）、bill of lading / commercial invoice / packing list / certificate of origin（提单/商业发票/装箱单/原产地证，第 9、64、12、26 期）、pre-shipment inspection / FCL / VGM / dunnage / pallet（装运前检验/整箱/核实总重/衬垫/托盘，第 76、38、69、61、72 期）、general average / particular average / salvage / subrogation（共同海损/单独海损/救助/代位求偿）、force majeure / act of God / exclusion（不可抗力/天灾/除外责任，第 18 期）。",
+      "examples": [
+        {
+          "en": "Under CIF the seller only has to arrange minimum cover, so please ask for an ICC (A) policy at 110 percent of the invoice value, dated no later than the bill of lading, or the bank will raise a discrepancy.",
+          "zh": "CIF 条件下卖方只须代办最低险，因此请要求按发票金额 110% 投保 ICC(A",
+          "audio": "audio/ex/cargo-insurance-1.mp3"
+        }
+      ],
+      "mnemonic": "cargo 是「货」、insurance 是「万一」——货在海上漂着的那几周，靠一张纸替你兜底。一句把术语陷阱钉住：「CIF(23) is not 'insured all the way' — the seller buys the policy, the buyer carries the risk, so read the ICC clause before you read the price.」再记审单四查：「110% of invoice value, ICC (A), warehouse to warehouse, dated on or before the B/L(9) — miss one and the L/C(8) gives you a discrepancy(67).」串本期：「The surface preparation(本期) protects the steel for twenty years, the RCP(本期) protects the ceiling from a clash, and cargo insurance(本期) protects the whole lot for the twenty days at sea — the thank-you note(本期) then protects the relationship for the next order.」发音 /ˈkɑːrɡoʊ ɪnˈʃʊrəns/，重音在 car- 与 -sur-，ICC 逐字母念 I-C-C。",
+      "issue": 77,
+      "date": "2026-12-02",
+      "theme": "",
+      "gloss": "货物运输保险；货运险",
+      "category": "外贸",
+      "audio": "audio/cargo-insurance.mp3"
+    },
+    {
+      "word": "thank-you note",
+      "phonetic": "/ˈθæŋk juː noʊt/",
+      "meaning": "指「会面、验厂、宴请或收到礼物之后，在 24 小时内发出的一封简短致谢」，中文「感谢信、致谢便函、感谢短笺、会后致谢邮件」，动词常说 send / write / drop a thank-you note，正式一点叫 letter of appreciation。它看着像礼节，其实是外贸跟进里性价比最高的一步，红线口诀：「The thank-you note is the follow-up that costs nothing.」——follow-up（跟进，第 5 期）通常要带 proposal（方案建议书，第 24 期）或 quotation（报价，第 1 期），而致谢信不带任何索取，只做三件事：确认见面、复述一件对方说过的具体事、给出一个轻量的下一步。四步模板最稳：一是 specific thanks（谢具体的事，别写 Thank you for your time，要写 Thank you for walking us through the coating line），二是 one detail（提一个会上聊到的细节，如他们关心的 lead time（交期，第 1 期）或 halal 餐饮 dietary requirement（第 60 期），证明你真在听），三是 one next step（把 minutes（会议纪要，第 64 期）或 action item（行动项，第 51 期）里的负责人与日期复述一遍），四是 no ask（不催单、不报价、不附大附件）。接待动线上它接在 factory tour（验厂，第 53 期）、showroom（展厅，第 48 期）、banquet（宴会，第 9 期）、toast（祝酒，第 71 期）、corporate gift（商务礼品，第 74 期）与 meet and greet（迎候，第 72 期）之后，和 elevator pitch（电梯演讲，第 76 期）刚好一前一后：电梯演讲争取下一次见面，致谢信把这一次见面钉成 rapport（默契，第 18 期）。写法上三个坑：别群发模板（收件人能一眼看出）、别抄送一堆人（客户高层只收主送）、别把 brochure（宣传册，第 25 期）和报价一股脑塞进附件；手写卡片在欧美与日本客户处比邮件更重，中东、非洲客户则更看重随后一次电话或 WhatsApp 问候，配合 RSVP（第 65 期）与 courtesy（礼节，第 2 期）同一套 etiquette（礼仪，第 22 期）。别与 minutes(64，给全组的书面记录)、follow-up(5，带事项的跟进)、referral（转介绍，第 62 期，求的是引荐）、cover letter（求职信）、acknowledgement of receipt（回执，只确认收到）混。发音 thank /θæŋk/ 的 th 是咬舌清音 /θ/、别读成 /s/，note /noʊt/ 是双元音，别读成 /nɒt/（那是 not）。",
+      "collocation": "thank-you note / thank-you email / thank-you card / letter of appreciation（感谢信/致谢邮件/感谢卡/感谢函）、send / write / drop a note / handwrite（发/写/随手发一封/手写）、within 24 hours / the next morning / follow up（24 小时内/次日上午/跟进，第 5 期）、specific thanks / mention one detail / restate the next step / no ask（具体致谢/提一个细节/复述下一步/不带请求）、factory tour / showroom / site visit / banquet / toast（验厂/展厅/现场考察/宴会/祝酒，第 53、48、8、9、71 期）、business card / welcome kit / corporate gift / souvenir / RSVP（名片/欢迎袋/商务礼品/纪念品/敬请回复，第 66、52、74、57、65 期）、elevator pitch / rapport / small talk / icebreaker / courtesy / etiquette（电梯演讲/默契/寒暄/破冰/礼节/礼仪，第 76、18、21、59、2、22 期）、minutes / action item / takeaway / wrap up / deliverable（会议纪要/行动项/要点/收尾/交付物，第 64、51、60、73、55 期）、proposal / quotation / brochure / delegation / itinerary（方案建议书/报价/宣传册/代表团/行程，第 24、1、25、29、1 期）、referral / trade fair / hospitality / reception（转介绍/展会/待客之道/前台接待，第 62、60、3、14 期）、acknowledgement of receipt / cover letter（回执/求职信，防混）、cc / attachment / personalise（抄送/附件/私人化）。",
+      "examples": [
+        {
+          "en": "Send a short thank-you note within twenty-four hours of the factory tour, mention the coating line they asked about, and restate who owns the action items — but do not attach the quotation yet.",
+          "zh": "验厂后 24 小时内发一封简短致谢信，提一句他们问过的涂装线，复述各行动项的负责人——但先别把报价附上去。",
+          "audio": "audio/ex/thank-you-note-1.mp3"
+        }
+      ],
+      "mnemonic": "note 是「便笺」不是「合同」——越短越像人话，越具体越显真诚。一句把接待闭环收口：「The business card(66) opens the door, the elevator pitch(76) earns the meeting, and the thank-you note(本期) keeps the rapport(18) alive until the follow-up(5) arrives.」再记四步与红线：「One specific thanks, one detail only you two know, one next step from the minutes(64), and no ask — a template sent to ten people is worse than no note at all.」串本期：「The cargo insurance(本期) covers the container, the thank-you note(本期) covers the client, and the daily stand-up(本期) covers the week — three small documents that keep a project from drifting.」发音 /ˈθæŋk juː noʊt/，th 咬舌 /θ/，note 读 /noʊt/ 别读成 not。",
+      "issue": 77,
+      "date": "2026-12-02",
+      "theme": "",
+      "gloss": "感谢信；致谢便函",
+      "category": "客户接待",
+      "audio": "audio/thank-you-note.mp3"
+    },
+    {
+      "word": "daily stand-up",
+      "phonetic": "/ˈdeɪli ˈstænd ʌp/",
+      "meaning": "指「团队每天固定时间站着开的 10~15 分钟短会，每人只讲三句话：昨天做完了什么、今天要做什么、有什么卡住了」，中文「每日站会、晨会、站会、每日例会」，也叫 daily scrum / stand-up meeting / morning huddle，动词说 hold / run / join a stand-up。名字里的 stand-up 是字面意思——站着开，就是为了不让人坐下来展开讨论，红线口诀：「A stand-up surfaces blockers; it does not solve them.」——站会的产出不是答案，而是把 bottleneck（瓶颈，第 67 期）暴露出来并当场指派 owner，技术问题留到会后在 one-on-one（一对一，第 50 期）或专题会解决，否则 15 分钟必然拖成一小时。三问之外再加一条纪律：「Status to the team, problems to the owner.」——进度对全组说，阻碍只对能解决的人深挖。对跨时区海外项目尤其有用：总部、现场 erection（吊装，第 6 期）班组与国内 fabrication（制作，第 1 期）车间往往差 5~8 小时，找 overlapping hours（重叠工作时段）轮值、或改用异步 async stand-up（书面三条 + 一条 blocker），比硬凑一个所有人都要熬夜的时间更可持续，也直接关联 shift（轮班，第 71 期）、overtime（加班，第 6 期）与 work-life balance（作息平衡，第 76 期）。会议家族到此闭环：「Kickoff(36) 定目标 → agenda(4) 定议题 → daily stand-up(本期) 每天清障碍 → minutes(64) 定书面记录 → action item(51) 定谁在何时做什么 → takeaway(60) 散会复述 → wrap up(73) 收口 → follow-up(5) 追到底。」与已学近义词分工：briefing（简报，第 15 期）是自上而下交底、progress meeting（进度会）通常每周且看 milestone（里程碑，第 23 期）、escalation（升级上报，第 35 期）是站会里发现压不动的 blocker 之后才走的通道、heads-up（提前告知，第 68 期）是事前一对一提醒。别与 status report（书面周报）、town hall（全员大会）、one-on-one(50，只两人且谈人不论事) 混。一词多义提醒：stand-up 还指「单口喜剧」与「站起来的」，共通点是「站着、短、一个人说」，所以 a stand-up meeting 千万别理解成「大家都起立鼓掌的会」。发音 daily /ˈdeɪli/ 两音节，stand-up /ˈstænd ʌp/ 两词都重读、中间别加 /t/ 连读成 /stændʌp/ 一个词，作名词常写作 stand-up，作动词短语才写 stand up。",
+      "collocation": "daily stand-up / stand-up meeting / daily scrum / morning huddle / daily huddle（每日站会/站会/每日 Scrum/晨会）、hold / run / join / skip a stand-up（开/主持/参加/缺席站会）、yesterday / today / blockers（三问：昨天/今天/阻碍）、15 minutes / timebox / stand up / keep it short（15 分钟/时间盒/站着开/保持简短）、surface / flag / unblock / assign an owner（暴露/标记/清障/指派负责人）、bottleneck / escalation / dependency / workaround（瓶颈/升级上报/依赖项/临时绕行，第 67、35 期）、overlapping hours / time zone / async stand-up / rotate the time（重叠时段/时区/异步站会/轮换时间）、kickoff / agenda / briefing / minutes / action item（启动会/议程/简报/会议纪要/行动项，第 36、4、15、64、51 期）、takeaway / wrap up / follow-up / heads-up（要点/收尾/跟进/提前告知，第 60、73、5、68 期）、milestone / deliverable / KPI / priority / workload（里程碑/交付物/关键绩效指标/优先级/负荷，第 23、55、56、26、3 期）、shift / overtime / reschedule / bring forward / jet lag（轮班/加班/改期/提前/时差，第 71、6、66、70、38 期）、work-life balance / shift handover / site diary（作息平衡/交接班/施工日志，第 76 期）、status report / town hall / one-on-one / progress meeting（周报/全员会/一对一/进度会，防混）。",
+      "examples": [
+        {
+          "en": "Keep the daily stand-up to fifteen minutes — report the three blockers, name an owner for each, and take the coating dispute offline instead of solving it in front of the whole crew.",
+          "zh": "每日站会控制在 15 分钟：报出三个阻碍、各指派一名负责人，涂装争议挪到会后单聊，别当着全组的现场解决。",
+          "audio": "audio/ex/daily-stand-up-1.mp3"
+        }
+      ],
+      "mnemonic": "stand up 是「站着」——站着就聊不长，聊不长才逼你只说三句。一句把会议线收口：「Kickoff(36) sets the goal, the daily stand-up(本期) clears the blockers every morning, the minutes(64) record the decision, and the action item(51) names who does what by when.」再记红线：「A stand-up is a blocker hunt, not a problem-solving session — status to the team, problems to the owner, and escalation(35) only when the owner cannot move it.」串本期：「The surface preparation(本期) is checked at the ITP(49) hold point, the RCP(本期) at the coordination meeting, the cargo insurance(本期) before shipment(6), the thank-you note(本期) after the visit — and the daily stand-up(本期) is where all five get chased until they are done.」发音 /ˈdeɪli ˈstænd ʌp/，stand 与 up 都重读，别连成一个词。",
+      "issue": 77,
+      "date": "2026-12-02",
+      "theme": "",
+      "gloss": "每日站会；晨会",
+      "category": "职场",
+      "audio": "audio/daily-stand-up.mp3"
     }
   ]
 }
