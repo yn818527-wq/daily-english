@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02",
-  "total": 385,
+  "updated": "2026-12-03",
+  "total": 390,
   "words": [
     {
       "word": "truss",
@@ -7801,6 +7801,106 @@
       "gloss": "每日站会；晨会",
       "category": "职场",
       "audio": "audio/daily-stand-up.mp3"
+    },
+    {
+      "word": "fillet weld",
+      "phonetic": "/ˈfɪlɪt weld/",
+      "meaning": "钢结构里指「在两个相互垂直或成夹角的构件交接处，沿交线堆出一条近似三角形截面的焊缝」，中文「角焊缝、填角焊、贴角焊」，与 butt weld / groove weld（对接焊缝、坡口焊）相对。它是门式刚架、梁柱节点里数量最多的一种焊缝：cleat（檩托板，第 75 期）、gusset（节点板，第 4 期）、stiffener（加劲肋，第 7 期）、bracket（牛腿，第 61 期）、base plate（柱底板，第 22 期）上的连接板，几乎全靠角焊缝把力从一个板件传到另一个板件。三个尺寸词必须分清：leg size（焊脚尺寸，三角形两条直角边）、throat thickness / effective throat（有效喉厚，从根部到焊趾连线的内切高，约为焊脚的 0.7 倍，才是算承载力的有效截面）、weld length（焊缝长度）；图纸上常标 6 mm continuous 或 6 mm intermittent，漏标「连续焊还是间断焊」是 shop drawing（深化图，第 21 期）最常见的返工点。受力红线：「A fillet weld carries shear beautifully and moment badly.」——角焊缝擅长传剪力、不擅长扛弯矩，需要抗弯的 moment connection（刚接，第 76 期）要用全熔透坡口焊 CJP 或端板加螺栓，别指望一圈角焊缝。质量链：WPS（焊接工艺规程）与焊工资格 → 外观检查（焊脚尺寸、咬边 undercut、气孔、飞溅）→ NDT（无损检测，第 48 期）里角焊缝表面与近表面缺陷用 MT 磁粉 / PT 渗透，超声 UT 主要用于对接焊 → 全部写进 ITP（检验试验计划，第 49 期）的 hold point。与 weld（焊接，第 7 期，泛称）、seam（接缝，第 23 期，多指压型板锁边缝）、splice（拼接，第 17 期，构件接长）、high-strength bolt（高强螺栓，第 64 期，现场连接）分工要清。别与 fillet（鱼片、里脊）混——工程里它取「填角、圆角」义，也指构件内角的圆角过渡。发音 fillet /ˈfɪlɪt/ 重音在首、词尾 -et 读 /ɪt/ 而非 /eɪ/（法语借词，别读成 /fɪˈleɪ/），weld /weld/ 短促收住。",
+      "collocation": "fillet weld / fillet welding / corner weld（角焊缝/角焊/角接焊）、butt weld / groove weld / CJP / PJP（对接焊/坡口焊/全熔透/部分熔透，对举）、leg size / throat thickness / effective throat / weld length（焊脚尺寸/有效喉厚/有效截面/焊缝长度）、continuous weld / intermittent weld / staggered weld（连续焊/间断焊/交错焊）、weld size symbol / welding symbol / shop drawing（焊缝尺寸标注/焊接符号/深化图，第 21 期）、WPS / PQR / welder qualification / weld map（焊接工艺规程/工艺评定/焊工资格/焊缝布置图）、undercut / overlap / porosity / spatter / slag（咬边/焊瘤/气孔/飞溅/焊渣）、MT / PT / UT / NDT / visual inspection（磁粉/渗透/超声/无损检测/外观检查，第 48 期）、moment connection / shear connection / end plate / cleat / gusset（刚接/铰接/端板/檩托板/节点板，第 76、75、4 期）、stiffener / bracket / base plate / shear stud（加劲肋/牛腿/柱底板/栓钉，第 7、61、22、65 期）、ITP / hold point / specification / mill certificate（检验试验计划/待检点/技术规格书/材质证明书，第 49、10、67 期）、surface preparation / primer / coating（表面处理/底漆/涂装，第 77、61、28 期）。",
+      "examples": [
+        {
+          "en": "Specify a 6 mm continuous fillet weld on both sides of the cleat, and check the effective throat, not just the leg size, before you sign off the shop drawing.",
+          "zh": "檩托板两侧标注 6 毫米连续角焊缝，签深化图之前核的是有效喉厚，不只是焊脚尺寸。",
+          "audio": "audio/ex/fillet-weld-1.mp3"
+        }
+      ],
+      "mnemonic": "fillet 是「把直角填成小三角」——两条腿 leg 夹一条喉 throat，算承载力只认喉不认腿。一句把受力红线钉住：「A fillet weld(本期) carries shear; a moment connection(76) carries rotation — never ask a 6 mm fillet to do a CJP weld's job.」再记质量链：「WPS sets it, the shop drawing(21) dimensions it, MT and PT(48) prove it, and the ITP(49) signs it.」串本期：「The fillet weld(本期) is inspected at the hold point, the catwalk(本期) is walked after erection(6), the bonded warehouse(本期) holds the crates duty-deferred until the B/L(9) is cleared, the no-show(本期) leaves one empty seat at the banquet(9), and the shift handover(本期) keeps the night crew from re-welding the same joint.」发音 /ˈfɪlɪt weld/，fillet 词尾读 /ɪt/，别读成 /fɪˈleɪ/。",
+      "issue": 78,
+      "date": "2026-12-03",
+      "theme": "",
+      "gloss": "角焊缝；填角焊",
+      "category": "钢结构",
+      "audio": "audio/fillet-weld.mp3"
+    },
+    {
+      "word": "catwalk",
+      "phonetic": "/ˈkætwɔːk/",
+      "meaning": "工业厂房与钢结构建筑里指「架在屋架下弦、吊顶上方或设备层里，供检修人员通行的一条窄钢格栅走道」，中文「检修马道、检修走道、屋面马道、维护通道」，也叫 access walkway / service walkway / maintenance platform。它是「看不见但验收必查」的一类构件：灯具、风口、喷淋、风机盘管、桥架、阀门都在头顶，人得有一条安全路线走过去拧阀门、换滤芯、查 access panel（检修口，第 71 期），于是 catwalk 必须与 reflected ceiling plan（天花反射图，第 77 期）、plenum（回风静压箱，第 70 期）、suspended ceiling（吊顶，第 66 期）一起综合：走道标高要避开 beam（梁，第 29 期）、truss 下弦 chord（弦杆，第 18 期）、purlin（檩条，第 2 期）与 sag rod（拉杆，第 52 期），净空不够就得抬吊点或降走道，直接吃 clear height（净高，第 53 期）。设计三条红线：一是荷载，检修马道按 maintenance live load（检修活荷载，与 live load 第 66 期同源）单独取值，不能只按屋面 dead load（恒载，第 28 期）算；二是防护，临边必须配 handrail（扶手，第 25 期）与 balustrade（栏杆，第 73 期）加 toe board（踢脚板）防工具坠落，高处作业还要挂 lifeline；三是吊点，马道吊杆不得打在梁翼缘或檩条跨中，必须回到结构构件上并写进 shop drawing(21) 与 method statement（施工方案，第 65 期）。与 crane beam（吊车梁，第 59 期，跑吊车）、mezzanine（夹层，第 15 期，可堆货的完整楼面）、staircase（楼梯，第 7 期）、ramp（坡道，第 21 期）分工：catwalk 只服务检修、宽度常 600 至 900 mm、不作疏散 egress（第 69 期）。别与 runway（T 台、跑道）、gangway（登船舷梯、临时通道）、footbridge（人行天桥）混。一词多义：时装秀的「T 台」也叫 catwalk，共通点是「又窄又长、只够一个人走」。发音 /ˈkætwɔːk/ 两音节重音在首，-walk 读 /wɔːk/，别拆成 cat 加 walk 两个重读词。",
+      "collocation": "catwalk / access walkway / service walkway / maintenance platform / catwalk grating（检修马道/检修走道/检修平台/钢格栅马道）、steel grating / checker plate / toe board / kick plate（钢格栅/花纹钢板/踢脚板/挡脚板）、handrail / balustrade / guardrail / lifeline / fall arrest（扶手/栏杆/护栏/生命线/防坠，第 25、73 期）、suspended ceiling / plenum / access panel / reflected ceiling plan（吊顶/回风夹层/检修口/天花反射图，第 66、70、71、77 期）、beam / truss bottom chord / purlin / sag rod / hanger rod（梁/桁架下弦/檩条/拉杆/吊杆，第 29、18、2、52 期）、maintenance live load / dead load / load combination / deflection（检修活荷载/恒载/荷载组合/挠度，第 66、28、68、4 期）、clear height / headroom / coordination / clash（净高/净空/综合会审/碰撞，第 53 期）、shop drawing / method statement / ITP / specification（深化图/施工方案/检验试验计划/技术规格书，第 21、65、49、10 期）、crane beam / mezzanine / staircase / ramp / egress（吊车梁/夹层/楼梯/坡道/疏散，第 59、15、7、21、69 期）、fireproofing / coating / galvanize / surface preparation（防火保护/涂装/热浸镀锌/表面处理，第 72、28、2、77 期）、gangway / footbridge / runway（舷梯/天桥/跑道，防混）。",
+      "examples": [
+        {
+          "en": "Run the catwalk below the truss bottom chord, keep 900 mm clear headroom over the grating, and add a toe board on both sides before the ceiling is closed.",
+          "zh": "检修马道走桁架下弦下方，格栅上方留足 900 毫米净空，封吊顶前两侧补踢脚板。",
+          "audio": "audio/ex/catwalk-1.mp3"
+        }
+      ],
+      "mnemonic": "cat 加 walk——「猫走的道」，又窄又高只容一只猫，所以只管检修不管疏散。一句把空间账钉住：「Every catwalk(本期) you hang steals clear height(53), every plenum(70) you keep steals it back, and the RCP(77) is where the two fight it out.」再记三条红线：「Design it for a maintenance live load(66), guard it with a handrail(25) and a toe board, and hang it from the structure — never from a purlin(2) mid-span.」串本期：「The fillet weld(本期) holds the cleat(75), the cleat holds the purlin(2), and the catwalk(本期) hangs below all of them — a chain nobody photographs until the ceiling is closed.」发音 /ˈkætwɔːk/，重音在 cat，别读成两个词。",
+      "issue": 78,
+      "date": "2026-12-03",
+      "theme": "",
+      "gloss": "检修马道；屋面走道",
+      "category": "建筑设计",
+      "audio": "audio/catwalk.mp3"
+    },
+    {
+      "word": "bonded warehouse",
+      "phonetic": "/ˈbɒndɪd ˈweəhaʊs/",
+      "meaning": "指「经海关批准设立、存放尚未办结进口手续、暂未缴纳关税与进口环节税的货物，货在库期间税款挂账，出库才按实际流向完税或复运出境」的监管仓库，中文「保税仓库、保税仓、海关监管仓」，也叫 customs bonded warehouse / bonded store / bonded shed。理解钥匙在 bonded（被「担保绑定」的）：货主以一份 bond（海关担保）向海关承诺「不缴税先放着，绝不在境内偷偷卖掉」，所以红线口诀：「Bonded means duty-deferred, not duty-free.」——保税不等于免税，只是把纳税时点从「到港」推到「出库进入国内市场」；若复出口 re-export（转口到第三国）则可全免，这正是海外工程项目最常用的用法。三个典型场景：一是大型项目设备、钢构件与机电散件分批到港，先入 bonded warehouse 等 customs clearance（清关，第 7 期）与工地 erection（吊装，第 6 期）节奏，避免货一落地就压一大笔 tariff（关税，第 24 期）与进口增值税；二是 FCL（整箱，第 38 期）或 LCL（拼箱，第 75 期）到港后单证不齐、HS code（海关编码，第 22 期）归类待裁、或 B/L（提单，第 9 期）电放未到，用保税仓暂存躲开 demurrage（滞期费，第 30 期）与 detention（滞箱费，第 34 期）；三是转口贸易与 consolidation（拼箱集运，第 33 期），在保税仓内分拣、贴 shipping mark（唛头，第 57 期）、换 pallet（托盘，第 72 期）、重出 manifest（舱单，第 73 期）再发往第三国。单据链：booking note（订舱单，第 39 期）→ B/L(9) → 入库取得 bonded warehouse warrant（保税仓单）→ 凭 delivery order（提货单，第 71 期）与完税或复出口单据 → customs clearance(7) → 提货，期间 VGM（核实总重，第 69 期）、packing list（装箱单，第 12 期）、certificate of origin（原产地证，第 26 期）随货归档。与 CFS（集装箱货运站，第 37 期，拼装箱作业区）、free trade zone（自贸区，范围更大且可加工）、transshipment（转运，第 32 期，中途换船）分工要清；也别把 bonded 理解成「有保险」——cargo insurance（货物险，第 77 期）保的是货损，bond 保的是税款。发音 bonded /ˈbɒndɪd/ 重音在首、-ed 读 /ɪd/，warehouse /ˈweəhaʊs/ 作名词重音在首（作动词另读 /ˌweəˈhaʊz/），两词都别读成 /weərˈhaʊs/。",
+      "collocation": "bonded warehouse / customs bonded warehouse / bonded store / bonded shed / bonded area（保税仓库/海关保税仓/保税库/保税区）、bond / customs bond / duty-deferred / duty-free / duty drawback（海关担保/递延纳税/免税/退税，红线对举）、duty / tariff / import VAT / HS code / customs declaration（关税/税率/进口增值税/海关编码/报关单，第 24、22 期）、customs clearance / entry / release / re-export / transit（清关/申报/放行/复出口/转口，第 7、32 期）、demurrage / detention / laytime / free time / storage（滞期费/滞箱费/装卸期/免费期/堆存，第 30、34、41 期）、FCL / LCL / CFS / consolidation / transshipment（整箱/拼箱/货运站/集拼/转运，第 38、75、37、33、32 期）、B/L / delivery order / manifest / shipping mark / packing list / certificate of origin（提单/提货单/舱单/唛头/装箱单/原产地证，第 9、71、73、57、12、26 期）、warehouse warrant / stock release / inventory / in-bond / ex-bond（仓单/出库单/库存/保税状态下/保税出库）、VGM / dunnage / pallet / pre-shipment inspection（核实总重/衬垫/托盘/装运前检验，第 69、61、72、76 期）、cargo insurance / claim / force majeure（货物险/索赔/不可抗力，第 77、13、18 期）、free trade zone / bonded zone / customs supervision（自贸区/保税区/海关监管，防混）。",
+      "examples": [
+        {
+          "en": "Hold the two containers in a bonded warehouse until the HS code ruling is confirmed — we re-export most of the parts to a third country, so there is no reason to pay the import duty now.",
+          "zh": "把这两个柜先放进保税仓，等海关编码归类裁定确认——大部分部件要复出口到第三国，现在没必要缴进口关税。",
+          "audio": "audio/ex/bonded-warehouse-1.mp3"
+        }
+      ],
+      "mnemonic": "bonded 是「拿担保把税款绑住」——不是不缴，是晚缴；卖到国内才缴，复运出境就免。一句把红线钉住：「Bonded(本期) defers the duty, it does not delete it — duty-free is a status, duty-deferred is a timing.」再记用法三连：「Staging for a phased erection(6), parking while the B/L(9) catches up and demurrage(30) ticks, and re-export(32) without ever paying the tariff(24).」串本期：「The fillet weld(本期) is signed off at the ITP(49) hold point, the catwalk(本期) before the ceiling closes, and the bonded warehouse(本期) before the B/L(9) is cleared — three places where waiting is cheaper than rushing.」发音 /ˈbɒndɪd ˈweəhaʊs/，两词重音都在首，名词 warehouse 别读成 /weərˈhaʊs/。",
+      "issue": 78,
+      "date": "2026-12-03",
+      "theme": "",
+      "gloss": "保税仓库；保税仓",
+      "category": "外贸",
+      "audio": "audio/bonded-warehouse.mp3"
+    },
+    {
+      "word": "no-show",
+      "phonetic": "/ˈnoʊ ʃoʊ/",
+      "meaning": "指「已确认的会面、航班、酒店、餐位或活动，当事人未到场且未提前告知取消」，中文「爽约、放鸽子、未到场、缺席未报」，既可指人（a no-show）也可指这件事（the no-show rate），动词常说 no-show / not show up / fail to turn up。它是客户接待与活动组织里最现实的一个词，红线口诀：「A no-show costs the seat, not the relationship.」——空出来的座位、订好的 catering（茶歇团膳，第 27 期）、印好的 place card（席卡，第 73 期）与 name badge（姓名牌，第 68 期）都是沉没成本，但真正决定关系的是你事后怎么处理：不追责、不冷脸，24 小时内一封轻量的 thank-you note（致谢信，第 77 期）或一句「Hope everything is fine — happy to reschedule」反而把 rapport（默契，第 18 期）攒下来。全链条与已学接待词严丝合缝：appointment（预约，第 26 期）→ itinerary（行程，第 1 期）→ RSVP（敬请回复，第 65 期，本就是为压 no-show 而生）→ reminder 与 heads-up（提前告知，第 68 期）→ meet and greet（迎候，第 72 期）→ 若人没来 → reschedule（改期，第 66 期）或 bring forward（提前，第 70 期）、postpone（顺延，第 72 期）→ 席位与 seating arrangement（座次，第 67 期）临场调整 → 按 dietary requirement（饮食禁忌，第 60 期）备的餐与 corporate gift（商务礼品，第 74 期）改送或留存。行业做法：高价值会面用 deposit（定金，第 3 期）或预授权压 no-show、酒店与航司按 no-show policy 收费、会议用 no-show rate 反推 RSVP 提醒节奏；跨时区海外客户尤其要给 24 小时与 2 小时两次 reminder，把 jet lag（时差，第 38 期）与航班延误导致的「非恶意缺席」提前兜住。别与 cancellation（提前取消，有告知）、absence（泛指缺席，未必有约）、late arrival（迟到，人还是来了）、walk-in（未预约直接上门，正好相反）、attrition（自然减员，第 43 期，是人员流失不是会议缺席）混。发音 /ˈnoʊ ʃoʊ/ 两词都重读、都是双元音 /oʊ/，作名词常写带连字符的 no-show，作动词短语才写 show up，别读成 /nɒ ʃɒ/。",
+      "collocation": "no-show / no-show rate / no-show policy / no-show fee / no-show guest（爽约/爽约率/爽约条款/爽约费/未到宾客）、not show up / fail to turn up / skip（未到场/没露面/缺席）、RSVP / reminder / follow-up / heads-up / confirm attendance（敬请回复/提醒/跟进/提前告知/确认出席，第 65、5、68 期）、appointment / itinerary / agenda / site visit / factory tour（预约/行程/议程/现场考察/验厂，第 26、1、4、8、53 期）、reschedule / postpone / bring forward / cancel / call off（改期/顺延/提前/取消，第 66、72、70 期）、meet and greet / escort / reception / welcome kit / pick-up（迎候/陪同/接待/欢迎袋/接机，第 72、30、14、52、4 期）、seating arrangement / place card / name badge / job title / business card（座次/席卡/姓名牌/职务/名片，第 67、73、68、70、66 期）、banquet / toast / catering / refreshment / dietary requirement（宴会/祝酒/餐饮/茶点/饮食禁忌，第 9、71、27、69、60 期）、corporate gift / souvenir / thank-you note / rapport / courtesy / etiquette（商务礼品/纪念品/致谢信/默契/礼节/礼仪，第 74、57、77、18、2、22 期）、deposit / prepayment / guarantee / charge（定金/预付款/担保/收费，第 3 期）、jet lag / flight delay / time zone / force majeure（时差/航班延误/时区/不可抗力，第 38、18 期）、cancellation / absence / late arrival / walk-in / attrition（取消/缺席/迟到/直接上门/人员流失，防混，第 43 期）。",
+      "examples": [
+        {
+          "en": "Two delegates were no-shows after the flight was diverted, so we reshuffled the seating arrangement and sent a short thank-you note offering to reschedule the factory tour.",
+          "zh": "航班备降后两位代表未能到场，我们重排了座次，并补发一封简短致谢信，提出把验厂改期。",
+          "audio": "audio/ex/no-show-1.mp3"
+        }
+      ],
+      "mnemonic": "no 加 show——「没有出现」，比 absence 多一层「本来约好了」。一句把接待闭环收口：「RSVP(65) tries to prevent the no-show(本期), a heads-up(68) softens it, and the thank-you note(77) makes sure it does not cost the rapport(18).」再记红线：「Charge the seat if you must, never the person — a no-show is a logistics problem, not a courtesy(2) failure.」串本期：「The bonded warehouse(本期) holds the crates, the no-show(本期) empties one chair at the banquet(9), and the shift handover(本期) makes sure the night crew still files that place card(73) away — small gaps, all logged.」发音 /ˈnoʊ ʃoʊ/，两词都重读双元音 /oʊ/，名词写 no-show。",
+      "issue": 78,
+      "date": "2026-12-03",
+      "theme": "",
+      "gloss": "爽约；预约未到",
+      "category": "客户接待",
+      "audio": "audio/no-show.mp3"
+    },
+    {
+      "word": "shift handover",
+      "phonetic": "/ʃɪft ˈhændəʊvə(r)/",
+      "meaning": "指「轮班作业中，上一班把未完工作、设备状态、风险与待办逐项移交给下一班并双方确认的短会与书面记录」，中文「交接班、班组交接、交班」，也叫 shift changeover / handover meeting / shift turnover，动词说 hand over / do a handover / take over。它是赶工期里最容易被压缩、却最不该省的一环，红线口诀：「A handover transfers ownership, not just information.」——只丢一句「没啥事」不叫交接，必须点名「哪台焊机、哪条 weld（焊缝，第 7 期）、哪个 hold point（待检点，第 49 期）由谁接着盯」，否则白班夜班各干各的，同一条 fillet weld(本期) 被重复焊、同一张 ITP(49) 待检点被跳过、或 surface preparation（表面处理，第 77 期）过了 4 小时复锈窗口没人上 primer（底漆，第 61 期）。标准交接四件套：一是 status（进度，对上 milestone 里程碑，第 23 期 与 daily stand-up 每日站会，第 77 期 的三问），二是 open items 与 blockers（未完项与阻碍，接 action item 行动项，第 51 期 的 owner 加 due date），三是 HSE 与 permits（安全与作业票：catwalk 本期 高处作业、erection 第 6 期 吊装、hot work 动火），四是 sign-off（双方签字进 site diary 施工日志或 shift log，与 minutes 会议纪要，第 64 期 同为书面凭据）。与已学近义词分工要清：handover（移交、交付，第 12 期）在项目语境是「把整个工程交给业主」的一次性大动作，shift handover(本期) 是「每天两次、把班次交给同事」的循环小动作；briefing（简报，第 15 期）自上而下交底、daily stand-up(77) 对全组清 blocker、wrap up（收尾，第 73 期）是散会收口、escalation（升级上报，第 35 期）是压不动才走的通道。人力线上它连着 shift（轮班，第 71 期）、overtime（加班，第 6 期）、morale（士气，第 40 期）、fatigue（疲劳，第 71 期）与 work-life balance（作息平衡，第 76 期）——红线「A second shift adds capacity; a bad handover takes it back」。跨时区海外项目可改用 async handover（书面四条加一张现场照片加一段语音），与 async stand-up(77) 同思路。别与 delegation（代表团，第 29 期；授权，第 14 期）、takeover（收购接管）、variation order（变更令，第 42 期）混。发音 shift /ʃɪft/ 短促，handover /ˈhændəʊvə(r)/ 重音在首、三音节，别读成 /hændˈoʊvər/。",
+      "collocation": "shift handover / shift changeover / handover meeting / shift turnover / change of shift（交接班/换班/交接会/班次移交）、hand over / take over / sign off / log（交出/接手/签认/记入日志）、day shift / night shift / rotating shift / overtime / rota（白班/夜班/轮班/加班/排班表，第 71、6 期）、status / open items / blockers / owner / due date（进度/未完项/阻碍/负责人/截止日，第 51 期）、action item / minutes / daily stand-up / wrap up / follow-up（行动项/会议纪要/每日站会/收尾/跟进，第 51、64、77、73、5 期）、site diary / shift log / handover note / checklist / permit to work（施工日志/班次记录/交接便条/检查表/作业票）、HSE / hot work permit / working at height / fall arrest / lifeline（安全/动火票/高处作业/防坠/生命线，本期 catwalk）、hold point / ITP / NDT / WPS / surface preparation / primer / weld（待检点/检验试验计划/无损检测/焊接工艺/表面处理/底漆/焊缝，第 49、48、77、61、7 期）、milestone / deliverable / KPI / workload / headcount（里程碑/交付物/关键绩效指标/负荷/人员编制，第 23、55、56、3、44 期）、fatigue / morale / burnout / attrition / work-life balance（疲劳/士气/倦怠/流失/作息平衡，第 71、40、19、43、76 期）、briefing / escalation / reschedule / bring forward / async handover（简报/升级上报/改期/提前/异步交接，第 15、35、66、70 期）、handover(12，工程移交) / delegation / takeover / variation order（移交/代表团授权/接管/变更令，防混，第 12、29、14、42 期）。",
+      "examples": [
+        {
+          "en": "Do a proper shift handover before the night crew starts — name the open hold points, log the welds still awaiting MT, and get both supervisors to sign the site diary.",
+          "zh": "夜班开工前把交接班做实：点明未闭合的待检点、登记还等磁粉探伤的焊缝，并让两位工长在施工日志上双签。",
+          "audio": "audio/ex/shift-handover-1.mp3"
+        }
+      ],
+      "mnemonic": "hand 加 over——「把手里的东西递过去」，递的不是纸条，是责任。一句把红线钉住：「A shift handover(本期) does not say nothing happened; it says this weld(7), this hold point(49), this permit — yours now, signed by both of us.」再记与 handover(12) 的分工：「Handover(12) gives the finished plant to the client once; a shift handover(本期) gives the unfinished shift to a colleague twice a day.」串本期：「The fillet weld(本期) is logged at the ITP(49) hold point, the catwalk(本期) is cleared for the night inspection, the bonded warehouse(本期) waits on the B/L(9), the no-show(本期) leaves a place card(73) to be filed — and the shift handover(本期) is the one document that makes sure none of the four is forgotten by morning.」发音 /ʃɪft ˈhændəʊvə(r)/，重音在 hand-，别读成 /hændˈoʊvər/。",
+      "issue": 78,
+      "date": "2026-12-03",
+      "theme": "",
+      "gloss": "交接班；班组交接",
+      "category": "职场",
+      "audio": "audio/shift-handover.mp3"
     }
   ]
 }

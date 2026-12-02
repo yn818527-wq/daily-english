@@ -1539,5 +1539,25 @@
     "gloss": "每日站会；晨会",
     "category": "职场"
   },
-  "_note": "人工补充字段：gloss=练习用的简短中文释义，category=场景分类。以 word 小写为键，脚本合并时会覆盖自动解析结果。新词如无对应条目，脚本自动从 meaning 截取。"
+  "_note": "人工补充字段：gloss=练习用的简短中文释义，category=场景分类。以 word 小写为键，脚本合并时会覆盖自动解析结果。新词如无对应条目，脚本自动从 meaning 截取。",
+  "fillet weld": {
+    "gloss": "角焊缝；填角焊",
+    "category": "钢结构"
+  },
+  "catwalk": {
+    "gloss": "检修马道；屋面走道",
+    "category": "建筑设计"
+  },
+  "bonded warehouse": {
+    "gloss": "保税仓库；保税仓",
+    "category": "外贸"
+  },
+  "no-show": {
+    "gloss": "爽约；预约未到",
+    "category": "客户接待"
+  },
+  "shift handover": {
+    "gloss": "交接班；班组交接",
+    "category": "职场"
+  }
 }
