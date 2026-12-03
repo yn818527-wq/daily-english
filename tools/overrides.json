@@ -1559,5 +1559,25 @@
   "shift handover": {
     "gloss": "交接班；班组交接",
     "category": "职场"
+  },
+  "trial assembly": {
+    "gloss": "预拼装；厂内试拼装",
+    "category": "钢结构"
+  },
+  "revision": {
+    "gloss": "图纸修订；升版版本号",
+    "category": "建筑设计"
+  },
+  "telex release": {
+    "gloss": "电放；电放提单",
+    "category": "外贸"
+  },
+  "farewell": {
+    "gloss": "送别；告别宴",
+    "category": "客户接待"
+  },
+  "out of office": {
+    "gloss": "不在办公室；外出自动回复",
+    "category": "职场"
   }
 }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03",
-  "total": 390,
+  "updated": "2026-12-04",
+  "total": 395,
   "words": [
     {
       "word": "truss",
@@ -7901,6 +7901,106 @@
       "gloss": "交接班；班组交接",
       "category": "职场",
       "audio": "audio/shift-handover.mp3"
+    },
+    {
+      "word": "trial assembly",
+      "phonetic": "/ˈtraɪəl əˈsembli/",
+      "meaning": "指「钢构件出厂、发运之前，在工厂胎架或拼装平台上按安装顺序把相邻构件临时组对一遍，核对接口尺寸、螺栓孔对位、整体挠度与标高，确认现场能装得上再拆开打捆发运」的工序，中文「预拼装、厂内试拼装、试组装」，也叫 pre-assembly / trial erection / shop assembly / fit-up check。它是海外钢结构项目最省不得的一道保险：国内工厂焊完、喷完、装完柜，运到非洲或东南亚工地才发现 bolt hole（螺栓孔）错 3 mm、high-strength bolt（高强螺栓，第 64 期）穿不进、camber（预拱度）被运输压平、或两段 girder（主梁）的 splice（拼接，第 17 期）端面顶死，现场既没有胎架也没有校正设备，改一件要等一个月船期。所以红线口诀：「Trial assembly catches on the shop floor what the site cannot fix in the air.」——能在车间地面发现的问题，绝不能留到吊装空中去解决。预拼装核的是四件事：一是 fit-up 与接口（端面间隙 root gap、坡口 groove、错边 mismatch），二是 geometry（轴线 grid line、span 跨度、bay 柱距、elevation 标高、plumb 垂直度、alignment 直线度），三是 bolt hole alignment 与 high-strength bolt 的通孔率（常用试孔器与冲钉 drift pin），四是 overall dimension 与 tolerance（公差，第 3 期）的累计误差，分段大构件还要复核 camber 与 deflection（挠度，第 4 期）。做法上分「单件试拼」与「整榀/整跨试拼」，门式刚架常把一榀 portal frame 立起来拼，桁架与空间结构按 chord（弦杆，第 18 期）、web（腹杆）分单元试拼；结果出一份 pre-assembly checklist / trial assembly report，附实测尺寸、照片、超差项与整改记录，随 shipment（发运）资料与 mill certificate（材质证明书，第 67 期）、packing list（装箱单，第 12 期）一起归档，也是 ITP（检验试验计划，第 49 期）里业主常设的 hold point（待检点）。与已学词分工要清：mock-up（实体样板，第 62 期）是「做给业主看效果、定封样」的一块样板，trial assembly 是「做给自己看能不能装上」的一次功能验证；sample（样品，第 11 期）是材料小样；erection（吊装，第 6 期）是现场真装；fabrication（加工制作，第 2 期）是车间里把构件做出来，trial assembly 是做完之后、发运之前的那道检查。别与 commissioning（调试，第 17 期，指设备系统试运行）、prototype（样机/首件）、test fit（试装，泛称）混。发音 trial /ˈtraɪəl/ 两音节，assembly /əˈsembli/ 重音在第二音节 -sem-、词尾 -ly 读 /li/，别把重音挪到首音节。",
+      "collocation": "trial assembly / pre-assembly / shop assembly / trial erection / fit-up check（预拼装/厂内预拼/试拼装/试吊装/组对检查）、assembly jig / assembly platform / fitting bed / trestle（拼装胎架/拼装平台/胎模/支架）、bolt hole alignment / drift pin / reaming / hole tolerance（螺栓孔对位/冲钉/扩孔/孔公差）、high-strength bolt / splice plate / end plate / moment connection（高强螺栓/拼接板/端板/刚接，第 64、76 期）、root gap / groove / mismatch / fit-up（根部间隙/坡口/错边/组对）、grid line / span / bay / elevation / plumb / alignment / camber / deflection（轴线/跨度/柱距/标高/垂直度/直线度/预拱度/挠度）、overall dimension / tolerance / cumulative error / dimensional survey（外形尺寸/公差/累计误差/尺寸测量）、pre-assembly checklist / trial assembly report / dimensional report / NCR（预拼装检查表/试拼报告/尺寸报告/不符合项报告）、ITP / hold point / witness point / sign-off / mill certificate（检验试验计划/待检点/见证点/签认/材质证明书，第 49、67 期）、shipment / packing list / shipping mark / dunnage / pallet / FCL（发运/装箱单/唛头/衬垫/托盘/整箱，第 12、57、61、72、38 期）、mock-up / sample / prototype / erection / fabrication / commissioning（实体样板/样品/首件/吊装/制作/调试，防混）。",
+      "examples": [
+        {
+          "en": "Book the ITP hold point for the trial assembly of the first portal frame — check bolt hole alignment and camber on the shop floor, and do not release the shipment until the dimensional report is signed off.",
+          "zh": "第一榀门式刚架的预拼装要报 ITP 待检点：在车间地面核螺栓孔对位与预拱度，尺寸报告签认之前不许放行发运。",
+          "audio": "audio/ex/trial-assembly-1.mp3"
+        }
+      ],
+      "mnemonic": "trial 是「试」，assembly 是「拼」——「先假装装一遍」。一句把红线钉住：「A trial assembly(本期) buys a day in the shop so you never buy a month on site.」再记与样板分工：「A mock-up(62) shows the client what it looks like; a trial assembly(本期) proves to yourselves that it fits.」串本期：「The revision(本期) tells the shop which drawing to build from, the trial assembly(本期) proves it fits, the telex release(本期) lets the consignee take delivery without waiting for paper, the farewell(本期) closes the visit, and the out of office(本期) closes the week.」发音 /ˈtraɪəl əˈsembli/，assembly 重音在 -sem-。",
+      "issue": 79,
+      "date": "2026-12-04",
+      "theme": "",
+      "gloss": "预拼装；厂内试拼装",
+      "category": "钢结构",
+      "audio": "audio/trial-assembly.mp3"
+    },
+    {
+      "word": "revision",
+      "phonetic": "/rɪˈvɪʒn/",
+      "meaning": "指「图纸、技术文件、规格书在发出后因修改而重新发布的版本，以及这一版本身」，中文「修订版、升版、改版、版本号」，图纸标题栏里写作 Rev. A / Rev. B / Rev. 0 / Rev. 1，动词 revise，发图动作 issue / re-issue for construction。它是海外工程最容易被低估、代价却最高的一个词，红线口诀：「Never build from a superseded revision.」——现场一旦拿着作废的旧版 Rev. B 下料，而工厂已按 Rev. C 改了 bolt hole 位置或构件长度，整批构件可能全部报废，返工与船期损失远超一次发图管理。一套规范的升版控制有五个动作：一是编号，重大修改跳字母（Rev. A 到 B 到 C）、小修改用数字或 .1/.2，首次用于施工常写 Rev. 0 / Issued For Construction (IFC)，投标版 IFT、报审版 IFA 各带状态戳；二是标改，改动处画 revision cloud（修订云线）并在旁边标注三角 revision triangle 里写版号，配一条 revision note 说明改了什么；三是作废，旧版盖 SUPERSEDED / VOID 章并从现场收回销毁，绝不允许「新旧两版都在用」；四是登记，drawing register / drawing index（图纸目录台账）里逐条记版号、日期、状态、收件人，与 document control（文控）挂钩；五是发图，用 transmittal（发图函/传送单）列明本批次全部图纸与版号，收件方签回，与 method statement（施工方案，第 65 期）、specification（技术规格书，第 10 期）、shop drawing（深化图，第 21 期）版本保持一致。它和已学图纸家族正好收口：master plan（总图，第 51 期）→ site plan（总平面，第 58 期）→ floor plan（平面，第 28 期）→ elevation（立面）→ section（剖面）→ reflected ceiling plan（天花反射图，第 77 期）→ shop drawing（深化图）→ as-built drawing（竣工图，第 50 期，是「现场实际建成」的最终版，与 revision 的「设计过程某一版」不同），而 bill of quantities（工程量清单，第 58 期）与 tender（招标文件）也要跟着升版重算，必要时走 variation order（变更令，第 42 期）。别与 amendment（合同条款的修订）、addendum（招标补遗）、corrigendum（勘误）、version（软件/文档泛称版本）、edition（书籍版次）混；也别把 revision 当成「复习」——那是英式英语里的另一义（exam revision），工程语境里它只指「改版」。发音 /rɪˈvɪʒn/ 三音节重音在第二音节，-sion 读 /ʒn/（同 decision、vision 里的 -sion），别读成 /rɪˈvɪʃn/ 或把重音放首音节。",
+      "collocation": "revision / Rev. / revise / re-issue / issue for construction（修订版/版号/修订/重新发布/施工图版）、revision cloud / revision triangle / revision note / revision history / revision block（修订云线/修订三角/修订说明/修订记录/标题栏修订栏）、superseded / void / obsolete / withdraw / cancel（作废/无效/过时/收回/取消）、drawing register / drawing index / document control / transmittal / transmittal note（图纸台账/图纸目录/文控/发图函/传送单）、IFC / IFA / IFT / approved for construction / status stamp（施工图版/报审版/招标版/批准施工/状态章）、master plan / site plan / floor plan / elevation / section / shop drawing / as-built drawing（总图/总平面/平面/立面/剖面/深化图/竣工图）、specification / method statement / bill of quantities / tender / variation order（技术规格书/施工方案/工程量清单/招标/变更令）、amendment / addendum / corrigendum / version / edition（合同修订/补遗/勘误/版本/版次，防混）、ITP / hold point / mill certificate / sign-off（检验试验计划/待检点/材质证明书/签认，第 49、67 期）。",
+      "examples": [
+        {
+          "en": "Issue Rev. C with a revision cloud around the moved bolt holes, mark Rev. B superseded, and get the site to confirm by transmittal that no old copies are left in the fabrication bay.",
+          "zh": "发 Rev. C 时在改动过的螺栓孔周围画修订云线，把 Rev. B 标作废，并用发图函让现场确认加工区不留旧版复印件。",
+          "audio": "audio/ex/revision-1.mp3"
+        }
+      ],
+      "mnemonic": "re-（再）加 vis（看，同 vision、video）→「再看一遍，改一版」。一句把红线钉住：「A revision(本期) is cheap to issue and expensive to ignore — the cost of one superseded drawing is a whole shipment.」再记五个动作：「Number it, cloud it, void the old one, log it in the drawing register, and send a transmittal.」串本期：「The revision(本期) is the drawing the trial assembly(本期) is checked against — if the shop fits up to Rev. B while the crates are labelled Rev. C, the telex release(本期) only speeds up the wrong parts.」发音 /rɪˈvɪʒn/，-sion 读 /ʒn/，重音在 -vi-。",
+      "issue": 79,
+      "date": "2026-12-04",
+      "theme": "",
+      "gloss": "图纸修订；升版版本号",
+      "category": "建筑设计",
+      "audio": "audio/revision.mp3"
+    },
+    {
+      "word": "telex release",
+      "phonetic": "/ˈtelɪks rɪˈliːs/",
+      "meaning": "指「托运人把已签发的正本提单交回船公司（或根本不签发正本），由装货港承运人电告目的港代理：凭收货人身份与电放保函放行货物，收货人无需出示正本 B/L 即可换单提货」的一种放货方式，中文「电放、电放提单、电报放货」，单据上常盖 「SURRENDERED」 或 「TELEX RELEASE」 章，也叫 express release / B/L surrender / surrendered B/L。它的存在只有一个理由：短航程里正本提单通过 courier（快递）寄到目的港往往比船还慢，货到港而单未到，就要压在码头吃 demurrage（滞期费，第 30 期）与 detention（滞箱费，第 34 期）；电放把「等纸」变成「等一条电讯」，红线口诀：「A telex release surrenders the document so the cargo does not wait for it.」——注意它放的是「提货凭证」，不是钱，也不是税。三个必须分清的界限：一是与 T/T（telegraphic transfer，电汇，第 66 期，付款方式）截然不同，两者只差一个词却分属两条线，「T/T moves the money; a telex release moves the right to take delivery」——外贸新人最常把「电放」和「电汇」搞混，delivery order（提货单，第 71 期）那期埋过这个伏笔；二是与 customs clearance（清关，第 7 期）、duty / tariff（关税，第 24 期）无关，电放只解决承运人放货，bonded warehouse（保税仓，第 78 期）的 duty-deferred 是另一回事；三是风险，电放等于放弃「凭正本提单控货」这道屏障，货款未收妥就电放，等于先交货后收钱，所以红线是「Never telex release before the balance is in the bank — check the bank slip(70), not the buyer's promise」，通常只对 T/T 全款到账的老客户、或 L/C（信用证，第 8 期）项下已议付的单据使用。单据链：booking note（订舱单，第 39 期）→ 装船 → 船公司签 B/L（提单，第 9 期）或按托运人要求直接做电放 → 托运人交回全套正本并出 telex release guarantee / letter of guarantee（电放保函）→ 装货港发电放通知 → 目的港凭提单复印件加身份证明换 delivery order（提货单）→ manifest（舱单，第 73 期）核销 → customs clearance（清关）→ 提货，全程与 consignee（收货人）、shipping mark（唛头，第 57 期）、packing list（装箱单）、VGM（核实总重，第 69 期）、FCL / LCL（整箱/拼箱，第 38、75 期）一致。别与 sea waybill（海运单，本就不可转让、无需正本）、express bill of lading、electronic B/L 混；也别把 release 理解成「海关放行」——海关放行叫 customs release / clearance，承运人放货叫 release of cargo。发音 telex /ˈtelɪks/ 两音节重音在首，release /rɪˈliːs/ 重音在第二音节，短语别读成 /tɪˈleks ˈriːliːs/。",
+      "collocation": "telex release / express release / surrendered B/L / B/L surrender / telex release B/L（电放/快速放单/已交回提单/电放提单）、surrender / SURRENDERED stamp / TELEX RELEASE stamp / telex release guarantee / letter of guarantee（交回正本/已交回章/电放章/电放保函/保函）、B/L / original B/L / bill of lading / sea waybill / express bill（提单/正本提单/海运单/电放提单）、delivery order / manifest / customs clearance / release order（提货单/舱单/清关/放行单）、consignee / shipper / carrier / freight forwarder / notify party（收货人/托运人/承运人/货代/通知方）、demurrage / detention / free time / storage / laytime（滞期费/滞箱费/免费期/堆存/装卸期，第 30、34、41 期）、T/T / telegraphic transfer / remittance / bank slip / SWIFT code / L/C / documents against payment（电汇/汇款/银行水单/银行代码/信用证/付款交单，防混，第 66、19、70、68、8、51 期）、courier / original documents / document delay / short voyage（快递/正本单据/单据迟于船到/短航程）、booking note / shipping mark / packing list / VGM / FCL / LCL / bonded warehouse（订舱单/唛头/装箱单/核实总重/整箱/拼箱/保税仓）、cargo insurance / claim / title to the goods / payment term（货物险/索赔/物权/付款条件，第 77、13 期）。",
+      "examples": [
+        {
+          "en": "The voyage is only six days, so ask the carrier for a telex release — but do not surrender the original B/L until the balance shows on the bank slip.",
+          "zh": "航程只有六天，向船公司申请电放——但余额到账出现在银行水单之前，不要交回正本提单。",
+          "audio": "audio/ex/telex-release-1.mp3"
+        }
+      ],
+      "mnemonic": "telex（电讯）加 release（放行）＝「一条电报把货放了」。一句把最大的坑钉住：「T/T(66) moves the money; a telex release(本期) moves the right to collect — never confuse the two, and never do the second before the first.」再记因果：「Short voyage plus slow courier equals demurrage(30); a telex release is how you buy back those days.」串本期：「The trial assembly(本期) proved the parts fit, the revision(本期) made sure they were the right parts, and the telex release(本期) makes sure the consignee is not still waiting for paper when the crates arrive.」发音 /ˈtelɪks rɪˈliːs/，telex 重音在首，release 重音在 -lease。",
+      "issue": 79,
+      "date": "2026-12-04",
+      "theme": "",
+      "gloss": "电放；电放提单",
+      "category": "外贸",
+      "audio": "audio/telex-release.mp3"
+    },
+    {
+      "word": "farewell",
+      "phonetic": "/ˌfeəˈwel/",
+      "meaning": "指「来访结束、离任或长期分别时的道别场合与致辞」，中文「送别、告别、告别宴、欢送会、临别赠言」，常见 farewell dinner / farewell party / farewell speech / farewell gift，动词说 bid farewell to sb / say one's farewells / see sb off（到机场码头送行）。它是客户接待动线的最后一米，红线口诀：「The farewell is the last five minutes they remember.」——前面的 factory tour（验厂，第 53 期）、site visit（现场考察，第 8 期）、banquet（宴会，第 9 期）再周全，若代表团走的时候没人送到门口、名字叫错、礼品没递上，前面的分会被最后五分钟抹掉。一套完整的收尾有五步：一是 see-off 与 pick-up（接机，第 4 期）对称，确认航班、留足时间、备好车与行李；二是 farewell dinner 上一段简短 toast（祝酒，第 71 期），只感谢不谈价、不追问订单；三是 farewell gift：按 corporate gift（商务礼品，第 74 期，要合规、登记）与 souvenir（纪念品，第 57 期，偏私人留念）分工，避开 dietary requirement（饮食禁忌，第 60 期）与 customs 敏感物；四是当场确认 next step（下次会议、验厂报告、报价修订），把 rapport（默契，第 18 期）落进日程；五是 24 小时内发 thank-you note（致谢信，第 77 期），必要时补 meeting minutes（会议纪要，第 64 期）。它与已学接待词正好组成完整闭环：itinerary（行程，第 1 期）→ RSVP（敬请回复，第 65 期）→ pick-up（接机）→ meet and greet（迎候，第 72 期）→ escort（陪同，第 30 期）→ welcome kit（欢迎袋，第 52 期）→ factory tour / site visit → banquet / toast / seating arrangement（座次，第 67 期）/ place card（席卡，第 73 期）/ name badge（姓名牌，第 68 期）→ no-show（爽约应急，第 78 期）→ farewell(本期) → thank-you note（致谢）→ follow-up（跟进，第 5 期）。一词三用：名词「告别」、形容词「告别的」（a farewell speech）、感叹词「再会」（Farewell!）；它来自古英语 「fare well」（一路走好），所以核心义是「祝对方一路顺利」，别拆成 fare（票价）加 well 理解成「费用」。近义分工：goodbye 是日常随口一句，farewell 更正式、更带「一段关系暂告一段落」的仪式感；see off 是「送到车站机场」的动作，send-off 是「欢送这件事/场面」；离职语境里 farewell party 也接 redundancy（裁员，第 45 期）与 severance（遣散费，第 47 期）那条人力线，但语气是体面的，不谈赔偿。发音 /ˌfeəˈwel/ 两音节，重音在第二音节，首音节弱读 /feə/，别读成 /ˈfeəwel/ 或把两音节等重。",
+      "collocation": "farewell / farewell dinner / farewell party / farewell speech / farewell gift / farewell address（送别/告别宴/欢送会/告别致辞/临别礼物/告别讲话）、bid farewell to / say one's farewells / see sb off / send-off / send sb on their way（道别/告辞/送行/欢送/送某人上路）、pick-up / drop-off / airport transfer / itinerary / flight confirmation（接机/送达/机场接送/行程/航班确认）、meet and greet / escort / welcome kit / hospitality / reception（迎候/陪同/欢迎袋/款待/接待）、factory tour / site visit / showroom / mock-up（验厂/现场考察/展厅/实体样板，第 53、8、48、62 期）、banquet / toast / catering / refreshment / dietary requirement（宴会/祝酒/餐饮/茶点/饮食禁忌，第 9、71、27、69、60 期）、corporate gift / souvenir / gift policy / customs declaration（商务礼品/纪念品/礼品政策/申报，第 74、57 期）、seating arrangement / place card / name badge / business card / job title（座次/席卡/姓名牌/名片/职务，第 67、73、68、66、70 期）、thank-you note / follow-up / minutes / rapport / next step / action item（致谢信/跟进/纪要/默契/下一步/行动项，第 77、5、64、18、51 期）、no-show / reschedule / heads-up / jet lag（爽约/改期/提前告知/时差，第 78、66、68、38 期）、goodbye / see off / send-off / redundancy / severance（日常再见/送行/欢送/裁员/遣散费，防混与连线）。",
+      "examples": [
+        {
+          "en": "Keep the farewell dinner short — one toast, present the corporate gift, confirm the next step, and have the driver ready so nobody misses the flight.",
+          "zh": "告别宴从简：一次祝酒、送上商务礼品、确认下一步安排，并让司机候着，别让任何人误机。",
+          "audio": "audio/ex/farewell-1.mp3"
+        }
+      ],
+      "mnemonic": "fare 加 well 不是「票价好」，是古语「愿你一路走好」——所以 farewell 送的是人，不是账单。一句把接待闭环收口：「The meet and greet(72) opens the door, the banquet(9) fills it, and the farewell(本期) is the last five minutes they remember.」再记与 goodbye 的分工：「Say goodbye to a colleague; hold a farewell for a delegation.」串本期：「The telex release(本期) sends the cargo, and the farewell(本期) sends the client — both are about letting go at the right moment, with the paperwork signed.」发音 /ˌfeəˈwel/，重音在 -well，首音节弱读。",
+      "issue": 79,
+      "date": "2026-12-04",
+      "theme": "",
+      "gloss": "送别；告别宴",
+      "category": "客户接待",
+      "audio": "audio/farewell.mp3"
+    },
+    {
+      "word": "out of office",
+      "phonetic": "/ˌaʊt əv ˈɒfɪs/",
+      "meaning": "指「员工因休假、出差、看病或跨时区非工作时段暂时不在岗，并在邮箱与协作工具里设置自动回复，告知来电者何时回来、期间由谁代管」的状态与那条回复本身，中文「不在办公室、外出中、休假中、自动回复」，缩写 OOO / OOTO，也写 out-of-office reply / auto-reply / away message / OOO message，动词说 be out of office / set your OOO / cover for sb。它看着是小事，实质是一次微型交接，红线口诀：「An OOO reply is a handover, not a silence.」——只写「I am out of office」等于把对方的请求丢进黑洞；一条合格的 OOO 必须给齐四件：一是 dates（起止日期与回到岗的准确时间，跨时区写明时区），二是 who covers（代管人姓名与邮箱/电话，且必须事先征得对方同意），三是 what to do with urgent things（升级通道，压不动找谁，接 escalation），四是 when you will reply（回来后预计回复时限）。它与本项目刚学的交接家族一脉相承：shift handover（交接班，第 78 期）把未闭合 hold point 交给下一班，handover（工程移交，第 12 期）把成品交给业主，而 OOO 把「我这段时间的责任」交给一个具体的人——三者红线都是同一句「transfers ownership, not just information」。跨时区海外项目尤其值钱：中方项目经理休假时，非洲工地与欧洲业主仍在发邮件，OOO 里写清 daily stand-up（每日站会，第 77 期）照常、紧急的 variation order（变更令，第 42 期）找谁、以及 L/C（信用证，第 8 期）议付单据的截止时间由谁盯，才不会让 demurrage（滞期费，第 30 期）或 bank slip（银行水单，第 70 期）卡在无人认领的收件箱里。常见坑：只设邮箱没设 IM 与手机、代管人没被告知、回来后忘了关 OOO（连发一周自动回复很失礼）、把私人行程写太细、以及用 OOO 替代真正的 delegation（授权）——授权要说清决策权限，OOO 只说「找谁」。近义分工：on leave / annual leave / vacation 是「请假这件事」，OOO 是「对外告知的状态与回复」；away / unavailable 更泛；business trip 是人在路上；sick leave 是病假；而 work-life balance（作息平衡，第 76 期）是这条线的价值落点——设好 OOO 才敢真正断网休假。别与 off-site（不在公司现场但仍在岗，如去工地）、remote work / hybrid work（远程/混合办公，人在线只是不在办公室）混。发音 /ˌaʊt əv ˈɒfɪs/，of 弱读 /əv/，主重音在 office 的 /ˈɒf-/，作定语时写带连字符的 out-of-office reply，缩写念 O-O-O 三个字母。",
+      "collocation": "out of office / OOO / out-of-office reply / auto-reply / away message / OOO message（不在办公室/自动回复/外出留言）、be out of office / set your OOO / turn off your OOO / be back on（不在岗/设置自动回复/关闭自动回复/某日返岗）、dates / return date / time zone / working hours（起止日期/返岗日/时区/工作时间）、who covers / stand-in / deputy / cover for sb / cc（代管人/替补/副手/代班/抄送）、escalation / urgent contact / escalation path / on-call（升级上报/紧急联系人/升级通道/值班，第 35 期）、annual leave / vacation / sick leave / public holiday / business trip（年假/休假/病假/公共假日/出差）、handover / shift handover / delegation / ownership / sign-off（移交/交接班/授权/责任归属/签认，第 12、78 期）、daily stand-up / action item / follow-up / minutes / blocker（每日站会/行动项/跟进/纪要/阻碍，第 77、51、5、64 期）、work-life balance / burnout / fatigue / overtime / shift / morale（作息平衡/倦怠/疲劳/加班/轮班/士气，第 76、19、71、6、71、40 期）、off-site / remote work / hybrid work / unavailable / away（场外办公/远程/混合办公/不可联系/离开，防混）、itinerary / per diem / reimbursement / reschedule / deadline / L/C / demurrage（行程/日补/报销/改期/截止日/信用证/滞期费，第 1、69、16、66、12、8、30 期）。",
+      "examples": [
+        {
+          "en": "Set your OOO before the site visit — give the return date and time zone, name who covers the variation orders, and add an escalation number for anything urgent.",
+          "zh": "现场考察前把外出自动回复设好：写明返岗日期与时区、点名谁代管变更令，并留一个紧急事项的升级电话。",
+          "audio": "audio/ex/out-of-office-1.mp3"
+        }
+      ],
+      "mnemonic": "out of office 字面「人不在那间办公室」，但它真正交付的是「事有人接」。一句把红线钉住：「An OOO(本期) without a name and a date is just silence with a subject line.」再记与交接班的同源：「A shift handover(78) covers the night; an OOO(本期) covers the week — both name the person, not just the gap.」串本期：「The revision(本期) is logged, the trial assembly(本期) is signed off, the telex release(本期) is cabled, the farewell(本期) is said — and the out of office(本期) is the one line that makes sure none of it stalls while the team is away.」发音 /ˌaʊt əv ˈɒfɪs/，of 弱读，主重音在 of-。",
+      "issue": 79,
+      "date": "2026-12-04",
+      "theme": "",
+      "gloss": "不在办公室；外出自动回复",
+      "category": "职场",
+      "audio": "audio/out-of-office.mp3"
     }
   ]
 }
