@@ -1579,5 +1579,25 @@
   "out of office": {
     "gloss": "不在办公室；外出自动回复",
     "category": "职场"
+  },
+  "cutting list": {
+    "gloss": "下料清单；材料表",
+    "category": "钢结构"
+  },
+  "clash detection": {
+    "gloss": "碰撞检查；管线综合",
+    "category": "建筑设计"
+  },
+  "letter of award": {
+    "gloss": "中标通知书；授标函",
+    "category": "外贸"
+  },
+  "signing ceremony": {
+    "gloss": "签约仪式；签字仪式",
+    "category": "客户接待"
+  },
+  "mobilization": {
+    "gloss": "进场动员；开工准备",
+    "category": "职场"
   }
 }

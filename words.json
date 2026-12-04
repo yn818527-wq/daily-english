@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04",
-  "total": 395,
+  "updated": "2026-12-05",
+  "total": 400,
   "words": [
     {
       "word": "truss",
@@ -8001,6 +8001,106 @@
       "gloss": "不在办公室；外出自动回复",
       "category": "职场",
       "audio": "audio/out-of-office.mp3"
+    },
+    {
+      "word": "cutting list",
+      "phonetic": "/ˈkʌtɪŋ lɪst/",
+      "meaning": "指「钢结构深化设计完成后，把 shop drawing（深化图，第 21 期）里每一根构件拆解成可采购、可切割的原材料条目，逐条列出材质、规格、长度、数量、切割方式、构件编号与所属轴线，供采购下单与车间下料用的表格」，中文「下料清单、材料表、切割清单、套料单」，也叫 cutting schedule / bill of materials (BOM) / material take-off (MTO) / cutting plan，配套的 nesting（套料）是把多根零件排进一张钢板或一根定尺型材里以提高利用率。它是「图纸变成钢」的那道关：业主发来的设计图只给了 span（跨度，第 8 期）、bay（柱距，第 60 期）、section（截面）与 moment connection（刚接，第 76 期），深化院出完 shop drawing 与 erection drawing，真正决定买多少吨 Q355B、买 12 m 还是 9 m 定尺、哪几根 H 型钢允许对焊拼接的，是这张 cutting list。红线口诀：「A cutting list turns a drawing into steel you can actually order.」——清单错一处，要么整批短料报废，要么现场 splice（拼接，第 17 期）位置全乱，海外项目补一趟船期就是一个月。一份能用的清单至少七列：mark / part number（构件编号）、material grade（钢号，要与 mill certificate 材质证明书，第 67 期 对得上）、section / size（截面规格，如 HN400×200、C 型 purlin 檩条，第 1 期）、cut length（下料长度，含 machining allowance 加工余量与 weld shrinkage 焊接收缩量）、quantity（数量）、weight（单重与总重，进 bill of quantities 工程量清单，第 58 期 与 packing list 装箱单，第 12 期）、以及 source / nesting ID（来自哪张母板或哪根定尺料）。它与已学单据的分工要清：bill of quantities（BOQ，第 58 期）是「按工程部位算量、给业主报价」的商务表，cutting list 是「按原材料给车间下料」的生产表；purchase order（采购订单，第 74 期）是买料的合同凭证，cutting list 是买多少的依据；packing list 是装柜后的实物清单；trial assembly（预拼装，第 79 期）验证的正是按这张清单做出来的构件能不能装上。常见坑：长度没留坡口与切割余量、把理论重量当实际重量去报 VGM（核实集装箱总重，第 69 期）、钢号在 GB / EN / ASTM 牌号间混用、以及 revision（图纸升版，第 79 期）改了孔位却没同步更新清单——红线仍是「Never cut from a superseded list」。别与 cut list（影视剪辑清单）、shopping list、construction schedule（进度计划）混。发音 cutting /ˈkʌtɪŋ/ 两音节，list /lɪst/ 单音节，短语主重音落在 cut-。",
+      "collocation": "cutting list / cutting schedule / bill of materials / BOM / material take-off / MTO / cutting plan（下料清单/切割表/材料表/材料用量表/下料计划）、nesting / nesting plan / plate yield / offcut / scrap rate / kerf（套料/套料图/板材利用率/余料/废料率/割缝）、mark number / part number / piece mark / assembly mark / erection mark（构件编号/零件号/构件标识/拼装号/安装号）、material grade / Q355B / S355 / ASTM A36 / mill certificate / heat number（钢号/材质证明书/炉批号，第 67 期）、section / H-beam / C-channel / purlin / girt / plate thickness / root gap / groove（截面/H 型钢/C 型檩条/檩条/墙梁/板厚/根部间隙/坡口）、cut length / machining allowance / weld shrinkage / bevel / reaming / tolerance（下料长度/加工余量/焊接收缩量/坡口/扩孔/公差，第 3 期）、shop drawing / erection drawing / bill of quantities / purchase order / packing list / shipping mark（深化图/安装图/工程量清单/采购订单/装箱单/唛头，第 21、58、74、12、57 期）、fabrication / trial assembly / splice / high-strength bolt / stiffener / cleat（加工制作/预拼装/拼接/高强螺栓/加劲肋/檩托板，第 2、79、17、64、7、75 期）、superseded / revision / transmittal / drawing register（作废/升版/发图函/图纸台账，第 79 期）、cut list / shopping list / schedule（防混）。",
+      "examples": [
+        {
+          "en": "Check the cutting list against Rev. C before you release the purchase order — allow for the groove and weld shrinkage on every splice, and make sure the grade matches the mill certificate.",
+          "zh": "下发采购订单前把下料清单与 Rev. C 核对一遍：每处拼接都要留出坡口与焊接收缩余量，并确认钢号与材质证明书一致。",
+          "audio": "audio/ex/cutting-list-1.mp3"
+        }
+      ],
+      "mnemonic": "cut（切）加 list（单）＝「照着单子切钢」。一句把红线钉住：「A drawing tells you the shape; a cutting list(本期) tells the mill how many tonnes to ship.」再记与 BOQ 的分工：「BOQ(58) prices the building; a cutting list(本期) feeds the saw.」串本期：「The letter of award(本期) gives you the job, the clash detection(本期) freezes the geometry, the cutting list(本期) turns the drawings into an order, the signing ceremony(本期) makes it official, and the mobilization(本期) puts the crew on site.」发音 /ˈkʌtɪŋ lɪst/，重音在 cut-。",
+      "issue": 80,
+      "date": "2026-12-05",
+      "theme": "",
+      "gloss": "下料清单；材料表",
+      "category": "钢结构",
+      "audio": "audio/cutting-list.mp3"
+    },
+    {
+      "word": "clash detection",
+      "phonetic": "/klæʃ dɪˈtekʃn/",
+      "meaning": "指「在 BIM 模型或叠图里，把结构、给排水、暖通、电气、消防各专业模型合在一起，用软件自动查出空间冲突（如风管穿梁、喷淋头撞吊顶、桥架顶到马道），并在施工前协调改线的一道工序与其结果」，中文「碰撞检查、管线综合、综合管线协调、硬碰撞/软碰撞检测」，也叫 clash test / interference check / MEP coordination / spatial coordination，结果出 clash report / clash matrix，改完叫 clash-free model / coordinated drawings。海外钢结构厂房里它最值钱的一刻，常发生在 RCP（天花反射图，第 77 期）与 plenum（吊顶静压箱，第 70 期）打架的时候：业主既要 clear height（净高，第 53 期）4.5 m，又要大风管、消防主管与 cable tray 全走吊顶内，再加上 catwalk（检修马道，第 78 期）与 access panel（检修口，第 71 期）的位置，靠二维叠图几乎必然漏项。红线口诀：「Clash detection is where the ceiling height is really decided.」——把冲突留在模型里改，只是改几根线；留到现场，就是切梁、返工、拆吊顶、误船期。两类冲突要分清：hard clash（硬碰撞，两个实体真的占同一空间，如 duct 穿过 girder 主梁，第 4 期）、soft clash / clearance clash（软碰撞，实体没碰上但净距不够，如阀门上方没留检修空间、保温厚度与吊架间距不足），另有 workflow clash（工序/时间冲突，属 4D BIM）。一套规范流程五步：一是 freeze（冻结各专业模型版本，与 revision 图纸升版，第 79 期 对齐）；二是 run（按规则集跑 clash test，设 tolerance 公差，第 3 期，把螺栓与焊缝这类可忽略项过滤掉）；三是 triage（分派责任，谁改谁签字）；四是 resolve（优先「小管让大管、软管让硬管、支管让主管」，但结构梁与 load-bearing 承重构件，第 57 期 一律不能让）；五是 re-run 与 sign-off，出 coordinated drawings 与 penetration drawing（预留洞图），交回 shop drawing（深化图，第 21 期）与 ITP（检验试验计划，第 49 期）。它与本期 cutting list 有硬约束关系：clash detection 定完预留洞与吊点，cutting list 才能在梁上开孔、用 stiffener（加劲肋，第 7 期）补强——「Never cut a hole before the clash report is signed off」。别与 value engineering（价值工程）、design review（设计评审）、site survey（现场实测，第 30 期）混。发音 clash /klæʃ/ 单音节，detection /dɪˈtekʃn/ 三音节重音在第二音节 -tec-，词尾 -tion 读 /ʃn/。",
+      "collocation": "clash detection / clash test / interference check / MEP coordination / spatial coordination / services coordination（碰撞检查/碰撞测试/干涉检查/机电协调/空间协调/管线综合）、hard clash / soft clash / clearance clash / workflow clash / 4D BIM（硬碰撞/软碰撞/净距冲突/工序冲突/四维 BIM）、BIM model / federated model / frozen model / model version / revision（BIM 模型/整合模型/冻结模型/模型版本/升版，第 79 期）、clash report / clash matrix / clash count / rule set / ignore list / tolerance（碰撞报告/碰撞矩阵/碰撞点数量/规则集/忽略清单/公差，第 3 期）、coordinated drawings / clash-free model / penetration drawing / sleeve / opening / hanger（综合图/零碰撞模型/预留洞图/套管/洞口/吊架）、RCP / reflected ceiling plan / plenum / suspended ceiling / access panel / catwalk / clear height（天花反射图/静压箱/吊顶/检修口/检修马道/净高，第 77、70、66、71、78、53 期）、duct / cable tray / sprinkler / pipe rack / girder / beam / load-bearing（风管/桥架/喷淋/管廊/主梁/梁/承重，第 4、29、57 期）、triage / assign / resolve / re-run / sign-off / ITP / hold point（分派/整改/复跑/签认/检验试验计划/待检点，第 49 期）、shop drawing / cutting list / fabrication / variation order（深化图/下料清单/加工/变更令，第 21、42 期）、value engineering / design review / site survey（防混）。",
+      "examples": [
+        {
+          "en": "Run clash detection on the frozen Rev. C model before the cutting list is issued — a duct through the girder is cheap to fix in the model and very expensive after fabrication.",
+          "zh": "下料清单发出之前，先在冻结的 Rev. C 模型上跑一遍碰撞检查：风管穿主梁在模型里改很便宜，构件做完再改就非常贵。",
+          "audio": "audio/ex/clash-detection-1.mp3"
+        }
+      ],
+      "mnemonic": "clash（撞）加 detection（查）＝「先把各专业图纸叠起来，让它们在电脑里撞一遍」。一句把顺序钉住：「Clash detection(本期) first, cutting list(本期) second — never the other way round.」再记与净高的因果：「Every plenum(70) you gain is clear height(53) you lose; clash detection(本期) is how you decide which one wins.」串本期：「The letter of award(本期) starts the clock, the clash detection(本期) freezes the geometry, the cutting list(本期) orders the steel, the signing ceremony(本期) signs the contract, and the mobilization(本期) opens the gate.」发音 /klæʃ dɪˈtekʃn/，重音在 -tec-。",
+      "issue": 80,
+      "date": "2026-12-05",
+      "theme": "",
+      "gloss": "碰撞检查；管线综合",
+      "category": "建筑设计",
+      "audio": "audio/clash-detection.mp3"
+    },
+    {
+      "word": "letter of award",
+      "phonetic": "/ˈletə əv əˈwɔːd/",
+      "meaning": "指「业主或招标方在评标结束后，正式书面通知某投标人已被选中承建或供货，并载明中标价、范围、工期与签约要求的函件」，中文「中标通知书、授标函、中标函、决标通知」，缩写 LOA / LoA，也叫 notification of award / award letter / letter of acceptance（FIDIC 语境），发出动作 award the contract / issue the LOA，收到方 acknowledge / countersign（签回）。它是投标与合同之间那道「半正式」的门槛，红线口诀：「A letter of award is not the contract — it is the promise to sign one.」——LOA 一旦送达（很多法域下中标通知发出即产生约束力），投标人不能反悔不接，业主也不能随意转授他人；但真正约束付款、变更与违约的，是随后签的 contract agreement / sales contract，与 bid bond（投标保函）、performance bond（履约保函）、advance payment bond（预付款保函）组成的担保链，以及 liquidated damages（误期损害赔偿）。海外工程外贸里 LOA 一到，四条线同时启动：商务上按中标价与 scope 起草合同、核对 Incoterms（第 25 期）与 payment term，把 quotation（报价，第 1 期）、proforma invoice（形式发票，第 4 期）与 purchase order（采购订单，第 74 期）串起来；财务上申请开具 performance bond 与准备 advance payment guarantee；技术上升版 IFC 图纸、出 clash detection（本期）与 cutting list（本期）；接待上安排 signing ceremony（本期）与 itinerary（行程，第 1 期）。LOA 通常写清七件事：项目名称与合同编号、中标金额与币种（涉及 exchange rate 汇率，第 54 期）、scope of work 与 exclusions（除外责任）、commencement date 与 completion / delivery 期限、有效期与失效条件、需提交的保函与保险（cargo insurance 货物险，第 77 期）、以及签约时间与地点。常见坑：把 LOA 当订单直接排产（未收 advance payment 或未签合同就下料，风险全在自己）、忽略 LOA 有效期导致价格重议、以及 LOA 与 tender（招标文件，第 24 期）、specification（技术规格书，第 10 期）条款不一致却没在合同里做 clarification（澄清，第 7 期）。与已学词分工：letter of intent（意向书 LOI）是「还没定、先谈」的意向，LOA 是「已定、准备签」的决定；letter of credit（信用证，第 8 期）是付款工具，字面像却完全两回事；negotiation（谈判，第 11 期）在 LOA 之前，counteroffer（还盘，第 10 期）更早。别与 purchase order、contract、award（奖项/裁决）混。发音 letter /ˈletə/，of 弱读 /əv/，award /əˈwɔːd/ 两音节重音在第二音节，短语主重音落在 -ward，别读成 /ˈɔːwəd/。",
+      "collocation": "letter of award / LOA / notification of award / award letter / letter of acceptance / award the contract（中标通知书/授标函/中标函/授标/授予合同）、acknowledge / countersign / sign back / accept the award / withdraw a bid（签回/会签/接受授标/撤标）、bid / tender / evaluation / bid bond / award criteria / lowest evaluated bid（投标/招标/评标/投标保函/授标标准/最低评标价，第 24 期）、contract agreement / sales contract / contract price / scope of work / exclusions / appendix / annex（合同协议书/销售合同/合同价/工作范围/除外责任/附件）、performance bond / advance payment bond / advance payment guarantee / retention / liquidated damages（履约保函/预付款保函/预付款担保/质保金/误期损害赔偿）、commencement date / completion date / delivery period / lead time / validity / expiry（开工日/竣工日/交货期/交期/有效期/失效，第 1 期）、quotation / proforma invoice / purchase order / commercial invoice / L/C / T/T / remittance（报价/形式发票/采购订单/商业发票/信用证/电汇/汇款，第 1、4、74、64、8、66、19 期）、Incoterms / payment term / exchange rate / cargo insurance / force majeure / arbitration（贸易术语/付款条件/汇率/货物险/不可抗力/仲裁，第 25、54、77、18、20 期）、letter of intent / LOI / memorandum of understanding / MOU（意向书/谅解备忘录，防混）、tender / specification / clarification / variation order（招标文件/技术规格书/澄清/变更令，第 24、10、7、42 期）。",
+      "examples": [
+        {
+          "en": "Acknowledge the letter of award today, but do not release the cutting list or book steel until the contract is signed and the advance payment is in the bank.",
+          "zh": "今天就把中标通知书签回，但合同签署且预付款到账之前，不要下发下料清单，也不要订钢材。",
+          "audio": "audio/ex/letter-of-award-1.mp3"
+        }
+      ],
+      "mnemonic": "letter（函）加 award（授予）＝「把项目授予你的那封信」。一句把红线钉住：「An LOA(本期) wins you the job; only the signed contract lets you spend money on it.」再记三封 L 的分工：「An LOI is a maybe, an LOA(本期) is a yes, and an L/C(8) is how you get paid.」串本期：「The letter of award(本期) starts the clock, the clash detection(本期) freezes the geometry, the cutting list(本期) orders the steel, the signing ceremony(本期) makes it public, and the mobilization(本期) puts people on site.」发音 /ˈletə əv əˈwɔːd/，of 弱读，重音在 -ward。",
+      "issue": 80,
+      "date": "2026-12-05",
+      "theme": "",
+      "gloss": "中标通知书；授标函",
+      "category": "外贸",
+      "audio": "audio/letter-of-award.mp3"
+    },
+    {
+      "word": "signing ceremony",
+      "phonetic": "/ˈsaɪnɪŋ ˈserəməni/",
+      "meaning": "指「双方代表在合同、协议或备忘录上正式签字，并配合合影、交换文本、祝酒与新闻稿的仪式性场合」，中文「签约仪式、签字仪式、签署典礼」，常说 hold / attend a signing ceremony，动词 sign / execute the contract，签字人叫 signatory，签完的文本叫 executed copy / signed original，见证人 witness，仪式后常有 press release 与 group photo（合影）。它是客户接待动线里最正式的一站，红线口诀：「The signing ceremony is a photo, but the appendices are the contract.」——镜头前换笔、握手、合影都只要十分钟，真正决定项目盈亏的是附件里的 scope、payment term、specification（技术规格书，第 10 期）、variation order（变更令，第 42 期）机制与 liquidated damages；把仪式当成签约的全部，最容易漏掉附件版本与签字权限。一次稳妥的签约仪式要备齐五件：一是 text control，签字版必须是与 letter of award（本期）、tender 澄清一致的最终版，逐页盖骑缝章、编页码，附件与图纸的 revision（升版，第 79 期）号写进清单，杜绝「签的是 Rev. B、执行的是 Rev. C」；二是 authority，签字的 signatory 要有 board resolution / power of attorney 授权，公司名、job title（职务，第 70 期）与 business card（名片，第 66 期）一致，跨国文件还要考虑 interpreter（口译员，第 58 期）与双语文本的效力顺序；三是 venue 与 protocol（礼宾，第 16 期）：背景板、国旗与司旗、seating arrangement（座次，第 67 期）、place card（席卡，第 73 期）、name badge（姓名牌，第 68 期），按 etiquette（礼仪，第 22 期）安排签署顺序与换笔合影；四是 hospitality（款待，第 1 期）：refreshment（茶点，第 69 期）、banquet（宴会，第 9 期）与一次简短 toast（祝酒，第 71 期），corporate gift（商务礼品，第 74 期）按政策登记，避开 dietary requirement（饮食禁忌，第 60 期）；五是 aftercare：signed original 归档、扫描件进 document control、24 小时内发 thank-you note（致谢信，第 77 期）与 meeting minutes（会议纪要，第 64 期），把 next step 与 kickoff（启动会，第 36 期）日期写死。它在接待闭环里的位置：itinerary（行程，第 1 期）→ RSVP（敬请回复，第 65 期）→ pick-up（接机，第 4 期）→ meet and greet（迎候，第 72 期）→ factory tour（验厂，第 53 期）→ banquet → signing ceremony(本期) → farewell（送别，第 79 期）→ thank-you note → follow-up（跟进，第 5 期）。别与 signing（签字这个动作）、contract signing（泛称）、handover（工程移交，第 12 期）、groundbreaking（开工奠基）混。发音 signing /ˈsaɪnɪŋ/ 两音节，ceremony /ˈserəməni/ 四音节重音在首音节 -se-，别读成 /səˈrəʊməni/，词尾 -ny 读 /ni/。",
+      "collocation": "signing ceremony / contract signing / signing / execute the contract / signatory / executed copy / signed original（签约仪式/合同签署/签字/签署合同/签字人/签署正本/签字原件）、witness / countersign / initial each page / company seal / chop / power of attorney / board resolution（见证/会签/逐页小签/公章/授权书/董事会决议）、appendix / annex / schedule / attachment / revision / Rev. / drawing register / document control（附件/附表/清单/升版/版号/图纸台账/文控，第 79 期）、letter of award / tender / specification / scope of work / payment term / variation order / liquidated damages（中标通知书/招标文件/技术规格书/工作范围/付款条件/变更令/误期赔偿，第 24、10、42 期）、venue / backdrop / flags / protocol / etiquette / seating arrangement / place card / name badge / business card / job title（场地/背景板/旗帜/礼宾/礼仪/座次/席卡/姓名牌/名片/职务，第 16、22、67、73、68、66、70 期）、interpreter / bilingual text / governing language / governing law（口译员/双语文本/效力语言/适用法律，第 58、20 期）、refreshment / banquet / toast / catering / corporate gift / souvenir / dietary requirement（茶点/宴会/祝酒/餐饮/商务礼品/纪念品/饮食禁忌，第 69、9、71、27、74、57、60 期）、group photo / press release / media / handshake / pen exchange（合影/新闻稿/媒体/握手/换笔）、thank-you note / minutes / follow-up / kickoff / next step / action item（致谢信/纪要/跟进/启动会/下一步/行动项，第 77、64、5、36、51 期）、farewell / meet and greet / factory tour / RSVP / itinerary / pick-up（送别/迎候/验厂/敬请回复/行程/接机，第 79、72、53、65、1、4 期）、handover / groundbreaking / letter of intent（移交/开工奠基/意向书，防混）。",
+      "examples": [
+        {
+          "en": "Keep the signing ceremony to twenty minutes — verify the Rev. C appendices and the signatory's authority first, then sign, exchange the executed copies, and take the group photo.",
+          "zh": "签约仪式控制在二十分钟：先核对 Rev. C 附件与签字人授权，再签字、交换签署正本、合影。",
+          "audio": "audio/ex/signing-ceremony-1.mp3"
+        }
+      ],
+      "mnemonic": "sign（签）加 ceremony（仪式）＝「把签字做成一场仪式」。一句把红线钉住：「Everyone photographs the signature; nobody photographs the appendices — that is where the risk sits.」再记前后：「A letter of award(本期) says yes, a signing ceremony(本期) says it in public, and a mobilization(本期) says it with people on site.」串本期：「The letter of award(本期) starts the clock, the clash detection(本期) freezes the geometry, the cutting list(本期) orders the steel, the signing ceremony(本期) makes it official, and the mobilization(本期) opens the gate.」发音 /ˈsaɪnɪŋ ˈserəməni/，ceremony 重音在首音节。",
+      "issue": 80,
+      "date": "2026-12-05",
+      "theme": "",
+      "gloss": "签约仪式；签字仪式",
+      "category": "客户接待",
+      "audio": "audio/signing-ceremony.mp3"
+    },
+    {
+      "word": "mobilization",
+      "phonetic": "/ˌməʊbɪlaɪˈzeɪʃn/",
+      "meaning": "指「中标签约后、正式开工前，把项目部人员、施工机械、临建、材料与资金组织到现场并完成开工准备的全过程」，中文「进场、进场动员、开工准备、施工准备、人员设备进场」，英式亦写 mobilisation，动词 mobilize / mobilise，常见 mobilization period / mobilization plan / mobilization advance（动员预付款）/ site establishment / demobilization（撤场，反义）。它是从「纸面」跨到「地面」的那一步，红线口诀：「Mobilization is where the programme stops being a document.」——letter of award（本期）给了名分、signing ceremony（本期）给了仪式、cutting list（本期）给了料单，但业主只按「现场有没有人、有没有设备、临建通没通电」来认 commencement date，并据此起算工期与 liquidated damages。海外项目尤其重：一个非洲或东南亚工地，要在一个 mobilization period（常 30~60 天）内同时办完签证与 work permit（visa，第 37 期）、per diem（每日补贴，第 69 期）与 reimbursement（报销，第 16 期）制度、itinerary（行程，第 1 期）与 pick-up（接机，第 4 期）、现场清表与 backfill（回填，第 33 期）、shoring（支护，第 36 期）与 dewatering（降水，第 34 期）、临时水电与 site office / camp（模块化安置房正好用上 module，第 64 期）、crane（吊车，第 12 期）与 scaffolding（脚手架，第 19 期）进场、以及 HSE 的 induction（入场教育，第 33 期）与 PPE。五条线要同时落地：一是 people，项目部组织架构、kickoff（启动会，第 36 期）、daily stand-up（每日站会，第 77 期）、shift（轮班，第 71 期）与 shift handover（交接班，第 78 期）排班；二是 plant，机械进场与 commissioning（调试，第 17 期）、calibration 与 NDT（无损检测，第 48 期）设备；三是 paperwork，method statement（施工方案，第 65 期）、ITP（检验试验计划，第 49 期）、insurance 与 performance bond 交业主；四是 site，survey（测量，第 30 期）放线、grid line 与 setting out、temporary works；五是 money，mobilization advance 凭 advance payment bond 请款，与 progress payment（进度款）、cash flow 挂钩。它与已学词分工要清：kickoff（启动会）是一次会议，mobilization 是几周的行动；handover（工程移交，第 12 期）是完工把成品交给业主，mobilization 是开工把资源带进现场；onboarding（入职，第 30 期）是公司层面新人入职，induction（入场教育）是现场安全交底；erection（吊装，第 6 期）是具体施工工序。别与 demobilization（撤场）、logistics（物流）、deployment（部署，泛称）混。发音 /ˌməʊbɪlaɪˈzeɪʃn/ 五音节，主重音在倒数第二音节 -za-，次重音在首音节，词尾 -tion 读 /ʃn/；美式拼写同为 mobilization，常读 /ˌmoʊbələˈzeɪʃn/。",
+      "collocation": "mobilization / mobilisation / mobilization period / mobilization plan / mobilization advance / site establishment / demobilization（进场/进场期/进场计划/动员预付款/现场临建/撤场）、commencement date / notice to proceed / NTP / site possession / access to site / completion date（开工日/开工令/场地移交/进场权/竣工日）、site office / camp / temporary works / temporary power / water / fencing / hoarding / access road（现场办公室/营地/临建/临电/临水/围挡/施工便道）、work permit / visa / per diem / reimbursement / itinerary / pick-up / accommodation（工作许可/签证/每日补贴/报销/行程/接机/住宿，第 37、69、16、1、4、2 期）、crane / scaffolding / plant / machinery / commissioning / calibration / NDT / PPE（吊车/脚手架/设备/机械/调试/标定/无损检测/防护用品，第 12、19、17、48 期）、survey / setting out / grid line / benchmark / backfill / shoring / dewatering / excavation（测量/放线/轴线/水准点/回填/支护/降水/土方，第 30、33、36、34、37 期）、method statement / ITP / insurance / performance bond / advance payment bond / HSE plan / induction（施工方案/检验试验计划/保险/履约保函/预付款保函/健康安全环境计划/入场教育，第 65、49、33 期）、kickoff / daily stand-up / shift / shift handover / onboarding / delegation / RACI（启动会/每日站会/轮班/交接班/入职/授权/职责矩阵，第 36、77、71、78、30、29、38 期）、progress payment / cash flow / liquidated damages / variation order / milestone（进度款/现金流/误期赔偿/变更令/里程碑，第 42、23 期）、erection / fabrication / handover / logistics / deployment（吊装/加工/移交/物流/部署，防混，第 6、2、12 期）。",
+      "examples": [
+        {
+          "en": "The 45-day mobilization period starts on the commencement date — get the visas, site office, crane and ITP in place before the first delivery, or the liquidated damages clock starts with an empty site.",
+          "zh": "45 天进场期自开工日起算：第一批材料到场前，签证、现场办公室、吊车与检验试验计划都要就位，否则误期赔偿的时钟会从一个空工地开始走。",
+          "audio": "audio/ex/mobilization-1.mp3"
+        }
+      ],
+      "mnemonic": "mob-（移动，同 mobile、move）加 -ization＝「让人和机器动起来、动到工地去」。一句把红线钉住：「The signing ceremony(本期) makes the project official; mobilization(本期) makes it real.」再记反义：「Mobilization(本期) brings the plant in; demobilization takes it out — both are paid for, so both belong in the programme.」串本期：「The letter of award(本期) starts the clock, the clash detection(本期) freezes the geometry, the cutting list(本期) orders the steel, the signing ceremony(本期) makes it official, and the mobilization(本期) opens the gate.」发音 /ˌməʊbɪlaɪˈzeɪʃn/，主重音在 -za-。",
+      "issue": 80,
+      "date": "2026-12-05",
+      "theme": "",
+      "gloss": "进场动员；开工准备",
+      "category": "职场",
+      "audio": "audio/mobilization.mp3"
     }
   ]
 }
