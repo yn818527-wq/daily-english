@@ -1599,5 +1599,25 @@
   "mobilization": {
     "gloss": "进场动员；开工准备",
     "category": "职场"
+  },
+  "slenderness ratio": {
+    "gloss": "长细比；细长比",
+    "category": "钢结构"
+  },
+  "thermal bridge": {
+    "gloss": "热桥；冷桥",
+    "category": "建筑设计"
+  },
+  "anti-dumping duty": {
+    "gloss": "反倾销税",
+    "category": "外贸"
+  },
+  "courtesy call": {
+    "gloss": "礼节性拜访；拜会",
+    "category": "客户接待"
+  },
+  "retrospective": {
+    "gloss": "复盘会；项目回顾",
+    "category": "职场"
   }
 }

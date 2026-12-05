@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05",
-  "total": 400,
+  "updated": "2026-12-06",
+  "total": 405,
   "words": [
     {
       "word": "truss",
@@ -8101,6 +8101,106 @@
       "gloss": "进场动员；开工准备",
       "category": "职场",
       "audio": "audio/mobilization.mp3"
+    },
+    {
+      "word": "slenderness ratio",
+      "phonetic": "/ˈslendənəs ˈreɪʃiəʊ/",
+      "meaning": "钢结构稳定设计里控制受压构件会不会「没被压碎先被压弯」的核心参数，λ = l₀ ÷ i（计算长度除以回转半径），中文「长细比、细长比」，也说 slenderness / slenderness parameter，反义是 stocky（短粗）。它与 column（柱，第 11 期）、strut（支撑，第 34 期）、buckling（屈曲，第 56 期）、effective length、radius of gyration、yield strength（屈服强度，第 69 期）连成一条稳定链。红线口诀：「A short column crushes; a slender one buckles.」——短柱由强度控制（material failure），细长柱由稳定控制（instability），后者往往在应力远低于屈服强度时就整体失稳。海外钢结构厂房最常踩的坑：业主为省钢把 H 型钢柱截面改小，或把 clear height（净高，第 53 期）抬高，计算长度 l₀ 一变大，λ 逼近限值，正确解法是补 bracing（支撑，第 3 期）、用 tie rod（拉条，第 55 期）缩短无支撑长度，而不是简单加厚腹板。规范里 λ 有容许限值（受压主构件常按 150~200 分档，GB 50017 / Eurocode 3 / AISC 各有一套），配套查 buckling curve 与 stability coefficient φ 做 member check；λ 还与 section（截面，第 11 期）选择、end restraint（端部约束：pinned 铰接 / fixed 固接 / free 自由端）直接相关。与 moment connection（刚接，第 76 期）的联动尤其要命：刚接改铰接，计算长度系数立刻变大，一次节点改动会把整排柱的长细比推翻。别与 aspect ratio（长宽比）、slender（形容人瘦长）、radius of gyration（回转半径，是 λ 的分母）混。发音 slenderness /ˈslendənəs/ 三音节重音在首音节，ratio /ˈreɪʃiəʊ/ 三音节重音也在首音节，短语主重音落在 slen-。",
+      "collocation": "slenderness ratio / λ / slenderness / slenderness parameter / slenderness limit / allowable slenderness（长细比/长细比参数/容许长细比）、effective length / buckling length / l₀ / unsupported length / end restraint / pinned / fixed / effective length factor（计算长度/屈曲长度/无支撑长度/端部约束/铰接/固接/计算长度系数，第 76 期）、radius of gyration / i / section / second moment of area / inertia（回转半径/截面/惯性矩，第 11 期）、buckling / Euler buckling / flexural buckling / torsional buckling / local buckling / buckling curve / stability coefficient / φ（屈曲/欧拉屈曲/弯曲屈曲/扭转屈曲/局部屈曲/稳定曲线/稳定系数，第 56 期）、column / strut / compression member / bracing / tie rod / wind column / girt（柱/支撑/受压构件/支撑系/拉条/抗风柱/墙梁，第 11、34、3、55、54、53 期）、yield strength / compressive strength / stress / material failure / instability / member check（屈服强度/抗压强度/应力/材料破坏/失稳/构件验算，第 69 期）、moment connection / shear connection / base plate / clear height / bay / portal frame（刚接/抗剪连接/柱脚板/净高/柱距/门式刚架，第 76、22、53、60、8 期）、GB 50017 / Eurocode 3 / AISC / stocky（规范/短粗）、aspect ratio / slender（防混）。",
+      "examples": [
+        {
+          "en": "Before you reduce the column section, recheck the slenderness ratio — a taller clear height lengthens the buckling length, and the member may fail by buckling long before it reaches yield strength.",
+          "zh": "在缩小柱截面之前，先复核长细比：净高抬高会拉长计算长度，构件可能在远未达到屈服强度时就先失稳屈曲。",
+          "audio": "audio/ex/slenderness-ratio-1.mp3"
+        }
+      ],
+      "mnemonic": "slender（细长）加 ratio（比）＝「细长到什么程度」的比值。一句把红线钉住：「A short column crushes; a slender one buckles.」再记解法方向：「Slenderness ratio(本期) = effective length ÷ radius of gyration — add bracing(3) to shorten the length, not steel to thicken the plate.」串本期：「The slenderness ratio(本期) keeps the frame standing, the thermal bridge(本期) keeps the envelope dry, the anti-dumping duty(本期) reprices the offer, the courtesy call(本期) opens the door, and the retrospective(本期) writes down what we learned.」发音 /ˈslendənəs ˈreɪʃiəʊ/，两个词重音都在首音节。",
+      "issue": 81,
+      "date": "2026-12-06",
+      "theme": "",
+      "gloss": "长细比；细长比",
+      "category": "钢结构",
+      "audio": "audio/slenderness-ratio.mp3"
+    },
+    {
+      "word": "thermal bridge",
+      "phonetic": "/ˈθɜːml brɪdʒ/",
+      "meaning": "围护结构里保温层被高导热材料（钢构件、混凝土梁板、金属连接件、窗框）局部穿透，热量沿这条「捷径」快速传递的部位，中文「热桥、冷桥、热桥效应」，也叫 cold bridge / thermal bridging / heat bridge，量化用 linear thermal transmittance ψ（线传热系数）与 point thermal transmittance χ，可做 2D/3D thermal modelling，现场用 infrared thermography（红外热像）拍冷斑。它是湿热与寒冷地区厂房围护的隐形杀手：insulation（保温，第 11 期）做得再厚，只要 purlin（檩条，第 1 期）、girt（墙梁，第 53 期）、bracket（连接件，第 61 期）、mullion（竖框，第 41 期）或 slab edge 直接贯通内外，热量就从这里短路；表面温度一旦低于室内露点，先 condensation（结露），再长霉、锈了 cladding（围护板，第 10 期），最后被业主当成「漏水」索赔。红线口诀：「Insulation slows the heat; a thermal bridge short-circuits it.」——与 vapour barrier（隔汽层，第 76 期）分工要清：隔汽层挡的是气态水往保温里钻，热桥解决的是「温度场不均导致局部结露」，两者常同时处理但机理不同；与 DPC（防潮层，第 44 期）、rising damp（上升潮气，第 46 期）挡的液态毛细水更是三回事。设计口五步：一是 identify，在节点图里标出所有贯通构件，尤其是 cantilever（悬挑，第 11 期）挑檐、parapet（女儿墙，第 20 期）根部、canopy（雨篷，第 16 期）与 curtain wall（幕墙，第 23 期）转接件；二是 break，加 thermal break strip / isolator 隔热垫片、把钢连接件换成不锈钢或 GFRP、让 continuous insulation 外保温连续包覆；三是 calculate，算 ψ 值、U-value（传热系数）与 fRsi 表面温度因子，核对 dew point；四是 detail，把断热节点画进 shop drawing（深化图，第 21 期）与 typical detail，写进 specification（技术规格书，第 10 期）；五是 verify，在 RCP（天花反射图，第 77 期）与 clash detection（碰撞检查，第 80 期）会审里复核，别让 catwalk（检修马道，第 78 期）吊架把保温打断，现场红外复测。与 fire rating（耐火等级，第 27 期）还有取舍：断热材料往往可燃，要同时满足 fireproofing（防火，第 72 期）。别与 thermal mass（蓄热）、U-value（整体传热系数，非局部）、air leakage（气密性渗漏）混。发音 thermal /ˈθɜːml/ 两音节重音在首音节，th 咬舌读 /θ/，bridge /brɪdʒ/ 单音节，词尾 -dge 读 /dʒ/。",
+      "collocation": "thermal bridge / thermal bridging / cold bridge / heat bridge / thermal break / thermal break strip / isolator / continuous insulation（热桥/热桥效应/冷桥/断热条/隔热垫片/连续外保温）、linear thermal transmittance / ψ-value / point thermal transmittance / χ-value / U-value / R-value / fRsi / dew point / surface temperature / thermal modelling（线传热系数/点传热系数/传热系数/热阻/表面温度因子/露点/表面温度/热工模拟）、condensation / interstitial condensation / mould / mildew / corrosion / cold spot / infrared thermography（结露/内部结露/霉菌/腐蚀/冷斑/红外热像，第 13 期）、insulation / vapour barrier / DPC / rising damp / sealant / vapour-tight（保温/隔汽层/防潮层/上升潮气/密封胶，第 11、76、44、46、20 期）、purlin / girt / bracket / mullion / transom / cladding / sandwich panel / curtain wall / slab edge（檩条/墙梁/连接件/竖框/横框/围护板/夹芯板/幕墙/楼板边缘，第 1、53、61、41、42、10、26、23 期）、cantilever / canopy / parapet / balcony / junction / penetration / fixing（悬挑/雨篷/女儿墙/阳台/节点/穿透/连接件，第 11、16、20 期）、shop drawing / typical detail / specification / RCP / clash detection / catwalk / access panel（深化图/标准节点/技术规格书/天花反射图/碰撞检查/马道/检修口，第 21、10、77、80、78、71 期）、fire rating / fireproofing / thermal mass / air leakage（耐火等级/防火/蓄热/气密性，防混，第 27、72 期）。",
+      "examples": [
+        {
+          "en": "Break the thermal bridge at every cantilever and bracket — continuous insulation is useless if the steel purlin still runs from the cold face to the warm face, and condensation will show up on the infrared scan.",
+          "zh": "每处悬挑和连接件都要做断热处理：只要钢檩条仍从冷面贯通到暖面，连续保温就白做了，红外扫描上一定会拍到结露冷斑。",
+          "audio": "audio/ex/thermal-bridge-1.mp3"
+        }
+      ],
+      "mnemonic": "thermal（热）加 bridge（桥）＝「给热专门搭了座桥，让它抄近道」。一句把红线钉住：「Insulation(11) slows the heat; a thermal bridge(本期) short-circuits it.」再记与隔汽层的分工：「A vapour barrier(76) stops moisture getting into the insulation; a thermal bridge(本期) is where the surface gets cold enough to condense it.」串本期：「The slenderness ratio(本期) keeps the frame standing, the thermal bridge(本期) keeps the envelope dry, the anti-dumping duty(本期) reprices the offer, the courtesy call(本期) opens the door, and the retrospective(本期) writes down what we learned.」发音 /ˈθɜːml brɪdʒ/，th 咬舌，重音在 ther-。",
+      "issue": 81,
+      "date": "2026-12-06",
+      "theme": "",
+      "gloss": "热桥；冷桥",
+      "category": "建筑设计",
+      "audio": "audio/thermal-bridge.mp3"
+    },
+    {
+      "word": "anti-dumping duty",
+      "phonetic": "/ˌænti ˈdʌmpɪŋ ˈdjuːti/",
+      "meaning": "进口国主管机关认定某类进口产品以低于正常价值销售、并对本国产业造成实质损害后，在普通关税之外加征的惩罚性附加税，中文「反倾销税、反倾销关税」，缩写 ADD / AD duty，也说 anti-dumping tariff / dumping duty，与 countervailing duty（反补贴税 CVD）、safeguard duty（保障措施税）并称 trade remedies（贸易救济）。流程是 initiation（立案）→ preliminary determination（初裁）→ final determination（终裁）→ imposition（征税），出口方应诉叫 respond / submit a questionnaire，可争取 separate rate（单独税率）甚至零税率，之后还有 sunset review（日落复审）与 administrative review。它是钢结构与钢材出口最现实的一笔「看不见的成本」：quotation（报价，第 1 期）里按 HS code（编码，第 22 期）查到的普通 tariff（关税，第 24 期）只是起点，目的国若对中国钢构件、H 型钢、镀锌板或 fastener（紧固件，第 5 期）有在效的 AD order，landed cost（落地成本）可能瞬间高出几十个百分点，CIF（第 23 期）报价直接失效，甚至引发 claim（索赔，第 13 期）与 arbitration（仲裁，第 20 期）。红线口诀：「An anti-dumping duty is charged on the origin, not on the product — and it lands on the importer's invoice, not yours.」——税由进口商缴纳，但会回头压你的报价、改 Incoterms（第 25 期）、逼你换供应链；若签的是 DDP，则由卖方全额承担，签约前必须查清。实操五查：一是 scope，涉案产品描述与 HS code 是否真把你的货圈进去（physical characteristics、用途、加工程度）；二是 origin，certificate of origin（原产地证，第 26 期）与 substantial transformation，转口第三国洗不了产地，规避属违法，会引 anti-circumvention（反规避）调查；三是 rate，查当期税令里涉案企业的单独税率还是全国普遍税率，以及复审是否到期；四是 landed cost，把 ADD 摊进 quotation、gross margin（毛利率，第 45 期）与 net margin（净利率，第 52 期）重算，必要时谈 price adjustment clause（价格调整条款）；五是 document，commercial invoice（商业发票，第 64 期）、packing list（装箱单，第 12 期）、mill certificate（材质证明书，第 67 期）与 customs clearance（清关，第 7 期）单证一致，别让进口商被补税。与已学词分工：tariff 是常规税率，ADD 是额外惩罚税；countervailing duty 针对补贴，safeguard duty 针对进口激增（不针对特定国家）；duty drawback（出口退税）方向相反，是退不是征；force majeure（不可抗力，第 18 期）也免不了加税。别与 dumping（倾销行为）、customs duty（关税统称）、VAT / GST（流转税）混。发音 anti /ˈænti/ 两音节，dumping /ˈdʌmpɪŋ/ 两音节重音在首音节，duty /ˈdjuːti/（英式，美式 /ˈduːti/），短语主重音落在 -dump-。",
+      "collocation": "anti-dumping duty / ADD / AD duty / anti-dumping tariff / dumping duty / dumping margin / normal value / less than fair value（反倾销税/倾销幅度/正常价值/低于公平价值）、trade remedy / countervailing duty / CVD / safeguard duty / anti-circumvention / sunset review / expiry review / administrative review（贸易救济/反补贴税/保障措施税/反规避/日落复审/行政复审）、initiation / investigation / preliminary determination / final determination / imposition / levy / respondent / questionnaire / separate rate（立案/调查/初裁/终裁/征税/应诉/问卷/单独税率）、HS code / tariff / customs duty / customs clearance / certificate of origin / country of origin / substantial transformation / customs broker（协调制度编码/关税/清关/原产地证/原产国/实质性改变/报关行，第 22、24、7、26 期）、landed cost / CIF / FOB / EXW / DDP / Incoterms / quotation / price adjustment clause / gross margin / net margin（落地成本/贸易术语/报价/价格调整条款/毛利/净利，第 23、21、28、25、1、45、52 期）、commercial invoice / packing list / mill certificate / bill of lading / purchase order / sales contract / L/C（商业发票/装箱单/材质证明书/提单/采购订单/销售合同/信用证，第 64、12、67、9、74、8 期）、steel structure / H-beam / galvanized sheet / fastener / cladding / sandwich panel / section（钢结构/H 型钢/镀锌板/紧固件/围护板/夹芯板/型钢，第 1、5、10、26、11 期）、claim / arbitration / dispute / force majeure / compliance / dispute settlement（索赔/仲裁/争议/不可抗力/合规，第 13、20、18 期）、duty drawback / VAT / GST / dumping（防混）。",
+      "examples": [
+        {
+          "en": "Check the HS code against the current anti-dumping order before you sign the DDP quote — the duty is billed to the importer, but at this rate it wipes out our gross margin and we would have to renegotiate the Incoterms.",
+          "zh": "签 DDP 报价前，先按 HS 编码核对现行反倾销税令：税虽由进口商缴纳，但按这个税率我们的毛利会被吃光，只能回头重谈贸易术语。",
+          "audio": "audio/ex/anti-dumping-duty-1.mp3"
+        }
+      ],
+      "mnemonic": "anti-（反）加 dumping（倾销：把货「倒」到别人市场低价卖）加 duty（税）＝「反低价倾销的附加税」。一句把红线钉住：「A tariff(24) is the price of entry; an anti-dumping duty(本期) is the price of being from a particular origin.」再记三个「不是」：「Not a tariff, not a VAT, and not paid by the exporter — but always paid for in the negotiation.」串本期：「The slenderness ratio(本期) keeps the frame standing, the thermal bridge(本期) keeps the envelope dry, the anti-dumping duty(本期) reprices the offer, the courtesy call(本期) opens the door, and the retrospective(本期) writes down what we learned.」发音 /ˌænti ˈdʌmpɪŋ ˈdjuːti/，主重音在 -dump-，duty 英式读 /ˈdjuːti/。",
+      "issue": 81,
+      "date": "2026-12-06",
+      "theme": "",
+      "gloss": "反倾销税",
+      "category": "外贸",
+      "audio": "audio/anti-dumping-duty.mp3"
+    },
+    {
+      "word": "courtesy call",
+      "phonetic": "/ˈkɜːtəsi kɔːl/",
+      "meaning": "不带谈判议题、不带方案、不带诉求，纯粹为建立或维系关系而进行的简短正式拜访，常见于新市场拜会业主总部、使领馆商务处、行业协会、项目所在地政府或长期客户高层，中文「礼节性拜访、礼节拜访、拜会、拜访致意」，也说 courtesy visit / courtesy meeting / protocol visit，动词 pay / make a courtesy call on sb，接待方 receive / host a delegation，安排进 itinerary（行程，第 1 期），常配 protocol（礼宾，第 16 期）、etiquette（礼仪，第 22 期）与 business card（名片，第 66 期）。它是外贸客户接待里最容易被误用的一环：很多团队把第一次见面直接做成 elevator pitch（电梯演讲，第 76 期）加方案汇报加报价递送，结果对方全程礼貌点头、不给任何实质反馈。红线口诀：「A courtesy call has no agenda, no deck and no ask — it is protocol, not a pitch.」——它的产出只有三样：见面（face time）、关系（rapport，第 18 期）、以及下一次正式会议的入场券（next meeting）；真正谈 scope、specification（技术规格书，第 10 期）与 variation order（变更令，第 42 期）要留到后面的 technical meeting 与 negotiation（谈判，第 11 期）。一次稳妥的 courtesy call 五步：一是 purpose，事先写清「只拜会、不推销」，对方才好安排对应层级的人；二是 level，按 protocol 对等安排，我方 job title（职务，第 70 期）与对方相当，别让总助接待对方董事；三是 timing，控制在 15~30 分钟，放在 itinerary 首日或 signing ceremony（签约仪式，第 80 期）前后，避开 jet lag（时差，第 38 期）与用餐时段；四是 courtesy detail，带 corporate gift（商务礼品，第 74 期）按政策登记、避开 dietary requirement（饮食禁忌，第 60 期），必要时配 interpreter（口译员，第 58 期），座次按 seating arrangement（第 67 期）；五是 aftercare，24 小时内发 thank-you note（致谢信，第 77 期）与 minutes（纪要，第 64 期），把约定的 next step 与 follow-up（跟进，第 5 期）落到人。它在接待闭环里的位置：itinerary（第 1 期）→ RSVP（第 65 期）→ visa（第 37 期）→ pick-up（接机，第 4 期）→ courtesy call(本期) → meet and greet（迎候，第 72 期）→ factory tour（验厂，第 53 期）→ banquet（宴会，第 9 期）→ signing ceremony → farewell（送别，第 79 期）→ thank-you note。与已学词分工要清：courtesy（礼貌，第 2 期）是态度，courtesy call(本期) 是一次具体动作；site visit（现场考察，第 8 期）看工地，courtesy call 看人；social call（私人串门）非正式，protocol visit 更官方。别与 cold call（陌生推销电话）、sales call（销售拜访）、follow-up visit（回访）混。发音 courtesy /ˈkɜːtəsi/ 三音节重音在首音节，词尾 -tesy 弱读 /təsi/（别读成 /ˈkɔːtəsi/），call /kɔːl/ 单音节，短语主重音落在 cour-。",
+      "collocation": "courtesy call / courtesy visit / courtesy meeting / protocol visit / pay a courtesy call on / make a courtesy call / receive a delegation / host a delegation（礼节性拜访/拜会/接待代表团）、no agenda / no deck / no ask / no pitch / face time / rapport / goodwill / next meeting（无议题/无材料/无诉求/不推销/见面/融洽关系/善意/下次会面，第 18 期）、itinerary / RSVP / visa / jet lag / pick-up / meet and greet / escort / accommodation（行程/敬请回复/签证/时差/接机/迎候/陪同/住宿，第 1、65、37、38、4、72、30、2 期）、protocol / etiquette / job title / business card / name badge / seating arrangement / place card / interpreter（礼宾/礼仪/职务/名片/姓名牌/座次/席卡/口译，第 16、22、70、66、68、67、73、58 期）、corporate gift / souvenir / dietary requirement / refreshment / banquet / toast / small talk（商务礼品/纪念品/饮食禁忌/茶点/宴会/祝酒/寒暄，第 74、57、60、69、9、71、21 期）、thank-you note / minutes / follow-up / next step / action item / signing ceremony / farewell（致谢信/纪要/跟进/下一步/行动项/签约仪式/送别，第 77、64、5、51、80、79 期）、negotiation / technical meeting / factory tour / site visit / elevator pitch / quotation / specification（谈判/技术会/验厂/现场考察/电梯演讲/报价/技术规格书，第 11、53、8、76、1、10 期）、cold call / sales call / social call / audience（防混）。",
+      "examples": [
+        {
+          "en": "Treat the first visit to the client's headquarters as a courtesy call — twenty minutes, no deck and no quotation; agree the date of the technical meeting, then follow up with a thank-you note.",
+          "zh": "第一次去客户总部按礼节性拜访处理：二十分钟，不带方案、不递报价；把技术会日期定下来，之后再发一封致谢信跟进。",
+          "audio": "audio/ex/courtesy-call-1.mp3"
+        }
+      ],
+      "mnemonic": "courtesy（礼貌，第 2 期）加 call（拜访）＝「只为讲礼貌而去的那一次」。一句把红线钉住：「A courtesy call(本期) earns the next meeting; an elevator pitch(76) earns thirty seconds of it.」再记三个「不」：「No agenda, no deck, no ask — courtesy(2) is the attitude, a courtesy call(本期) is the appointment.」串本期：「The slenderness ratio(本期) keeps the frame standing, the thermal bridge(本期) keeps the envelope dry, the anti-dumping duty(本期) reprices the offer, the courtesy call(本期) opens the door, and the retrospective(本期) writes down what we learned.」发音 /ˈkɜːtəsi kɔːl/，重音在 cour-，-tesy 弱读 /təsi/。",
+      "issue": 81,
+      "date": "2026-12-06",
+      "theme": "",
+      "gloss": "礼节性拜访；拜会",
+      "category": "客户接待",
+      "audio": "audio/courtesy-call.mp3"
+    },
+    {
+      "word": "retrospective",
+      "phonetic": "/ˌretrəˈspektɪv/",
+      "meaning": "团队在一个迭代、阶段或项目结束后，专门回看「过程怎么走的、哪里卡了、下轮改什么」的结构化会议及其结论，中文「复盘会、回顾会、项目复盘、经验教训总结」，敏捷语境常说 sprint retrospective / retro / post-iteration review，工程语境更常说 lessons learned review / project post-mortem / close-out review，产出叫 action item（行动项，第 51 期）、improvement backlog 或 lessons learned register。它和日常开会最大的区别是「不追责、不汇报进度、只改系统」，红线口诀：「A retrospective reviews the process, not the people — and it ends with owners and dates, not with feelings.」——daily stand-up（每日站会，第 77 期）暴露 blocker、kickoff（启动会，第 36 期）定目标、minutes（会议纪要，第 64 期）记决议，只有 retrospective 回答「同样这个项目，下回怎么做更快」。一次能落地的复盘四步：一是 set the frame，限定时间盒（60~90 分钟）、范围（本次投标、本批构件或这个 mobilization 进场期，第 80 期）与规则（blameless，不点名）；二是 gather，按时间线摆事实：quotation（报价，第 1 期）晚了几天、revision（图纸升版，第 79 期）改了几轮、clash detection（碰撞检查，第 80 期）漏了几处、telex release（电放，第 79 期）卡在哪、visa（第 37 期）与 pick-up（第 4 期）顺不顺；三是 sort，用 what went well / what went wrong / what to try 或 start-stop-continue 三栏，把问题归到流程而非个人；四是 commit，每条改进写成带 owner 与 due date 的 action item，进下一个项目的 ITP（检验试验计划，第 49 期）或 method statement（施工方案，第 65 期），下次复盘第一件事就是验上次的闭环——「A retrospective without a follow-up is just a group therapy session」。与已学词分工要清：appraisal（绩效评估，第 25 期）评的是人，retrospective 评的是流程；wrap up（收尾，第 73 期）是结束会议的动作，retrospective 是一种会议类型；post-mortem 多用于失败或事故后的深挖，retrospective 每轮都做、不论成败；handover（工程移交，第 12 期）与 shift handover（交接班，第 78 期）交的是「所有权与状态」，复盘交的是「改法」。跨时区团队常做 async retrospective（共享文档先写、会上只投票），与 work-life balance（第 76 期）、out of office（外出自动回复，第 79 期）一起构成健康节奏。形容词另有「回顾的、追溯的」义（retrospective exhibition 回顾展、retrospective law 追溯法）。别与 review（泛泛评审）、audit（审计，合规查账）、debrief（任务后简报，偏军事情报）、inquest（调查）混。发音 /ˌretrəˈspektɪv/ 四音节，主重音在 -spect-，次重音在首音节 re-，词尾 -ive 读 /ɪv/。",
+      "collocation": "retrospective / sprint retrospective / retro / iteration review / lessons learned / lessons learned review / post-mortem / close-out review / debrief（复盘会/迭代回顾/经验教训/事后剖析/收尾评审/任务后简报）、blameless / no blame / psychological safety / timebox / facilitator / ground rules（不追责/心理安全/时间盒/引导人/基本规则）、what went well / what went wrong / what to try / start-stop-continue / timeline / root cause / 5 whys（三栏法/开始-停止-继续/时间线/根因/五问）、action item / improvement backlog / owner / due date / follow-up / close the loop / carry over（行动项/改进清单/责任人/截止日/跟进/闭环/顺延，第 51、5 期）、kickoff / daily stand-up / minutes / wrap up / agenda / briefing / workshop / one-on-one（启动会/每日站会/纪要/收尾/议程/简报/研讨会/一对一，第 36、77、64、73、3、15、28、49 期）、appraisal / performance review / audit / review / inspection / ITP / NDT / method statement（绩效评估/评审/审计/检验/检验试验计划/无损检测/施工方案，第 25、49、48、65 期）、revision / clash detection / cutting list / trial assembly / mobilization / variation order（升版/碰撞检查/下料清单/预拼装/进场/变更令，第 79、80、79、80、42 期）、quotation / letter of award / telex release / anti-dumping duty / visa / pick-up（报价/中标通知书/电放/反倾销税/签证/接机，第 1、80、79、本期、37、4 期）、async retrospective / distributed team / time zone / work-life balance / out of office（异步复盘/分布式团队/时区/工作生活平衡/外出回复，第 76、79 期）。",
+      "examples": [
+        {
+          "en": "Run a blameless retrospective at the end of the bid — list what delayed the quotation, the revisions and the visas, then close with three action items that have an owner and a due date before the next tender.",
+          "zh": "投标结束后开一次不追责的复盘：把拖慢报价、图纸升版和签证的环节列清楚，最后收成三条有责任人和截止日期的行动项，赶在下一次投标前落地。",
+          "audio": "audio/ex/retrospective-1.mp3"
+        }
+      ],
+      "mnemonic": "retro-（向后，同 reverse、return）加 spect（看，同 inspect、spectator）＝「回头看一遍」。一句把红线钉住：「A daily stand-up(77) surfaces blockers; a retrospective(本期) removes the reason they keep coming back.」再记产出：「No owners, no dates, no retrospective — just a pleasant meeting.」串本期：「The slenderness ratio(本期) keeps the frame standing, the thermal bridge(本期) keeps the envelope dry, the anti-dumping duty(本期) reprices the offer, the courtesy call(本期) opens the door, and the retrospective(本期) writes down what we learned.」发音 /ˌretrəˈspektɪv/，主重音在 -spect-。",
+      "issue": 81,
+      "date": "2026-12-06",
+      "theme": "",
+      "gloss": "复盘会；项目回顾",
+      "category": "职场",
+      "audio": "audio/retrospective.mp3"
     }
   ]
 }

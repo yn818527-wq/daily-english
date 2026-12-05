@@ -1,0 +1,23 @@
+[main e8289fd] 2026-12-06 每日五词
+ 13 files changed, 103 insertions(+), 3 deletions(-)
+ create mode 100644 _publish.log
+ create mode 100644 audio/anti-dumping-duty.mp3
+ create mode 100644 audio/courtesy-call.mp3
+ create mode 100644 audio/ex/anti-dumping-duty-1.mp3
+ create mode 100644 audio/ex/courtesy-call-1.mp3
+ create mode 100644 audio/ex/retrospective-1.mp3
+ create mode 100644 audio/ex/slenderness-ratio-1.mp3
+ create mode 100644 audio/ex/thermal-bridge-1.mp3
+ create mode 100644 audio/retrospective.mp3
+ create mode 100644 audio/slenderness-ratio.mp3
+ create mode 100644 audio/thermal-bridge.mp3
+[publish] 推送到 origin/main ...
+To https://github.com/yn818527-wq/daily-english.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/yn818527-wq/daily-english.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+[publish] git push 失败或超时（>60s），降级为 GitHub REST API 通道
