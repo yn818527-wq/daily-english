@@ -1619,5 +1619,25 @@
   "retrospective": {
     "gloss": "复盘会；项目回顾",
     "category": "职场"
+  },
+  "knee brace": {
+    "gloss": "隅撑；角撑",
+    "category": "钢结构"
+  },
+  "building envelope": {
+    "gloss": "建筑围护结构；外围护",
+    "category": "建筑设计"
+  },
+  "customs broker": {
+    "gloss": "报关行；报关代理",
+    "category": "外贸"
+  },
+  "visitor badge": {
+    "gloss": "访客证；访客通行证",
+    "category": "客户接待"
+  },
+  "offboarding": {
+    "gloss": "离职交接；离职流程",
+    "category": "职场"
   }
 }

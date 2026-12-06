@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06",
-  "total": 405,
+  "updated": "2026-12-07",
+  "total": 410,
   "words": [
     {
       "word": "truss",
@@ -8201,6 +8201,106 @@
       "gloss": "复盘会；项目回顾",
       "category": "职场",
       "audio": "audio/retrospective.mp3"
+    },
+    {
+      "word": "knee brace",
+      "phonetic": "/ˈniː breɪs/",
+      "meaning": "门式刚架（portal frame，第 8 期）里，从柱或檩条斜向撑住斜梁（rafter，第 6 期）下翼缘的短撑，中文「隅撑、角撑、斜撑」，常与 haunch（加腋，第 51 期）一起出现在檐口与屋脊节点，深化图里最容易被当作「小零件」漏掉。作用不是扛竖向重力，而是给受压下翼缘提供侧向约束、缩短无支撑长度，防止 lateral-torsional buckling（侧扭屈曲，第 57 期），并把斜梁下翼缘的侧向力传回 purlin（檩条，第 2 期）与 roof bracing（屋面支撑，第 3 期）。红线口诀：「A knee brace carries no gravity load — it stops the compression flange from wandering sideways.」——负弯矩区（hogging moment，檐口、屋脊、集中荷载处）下翼缘受压最危险，所以这几处必设；风吸力（wind uplift）与地震工况下弯矩反转，还要复核另一侧翼缘。设计五要点：一是位置，檐口、屋脊、吊点或集中荷载处成对布置；二是角度，常按 45° 左右斜撑，太缓则分力不利；三是连接，用 bolted cleat（檩托板，第 75 期）与檩条、斜梁可靠连，别只点焊；四是传力路径要闭合成 knee brace → purlin → roof bracing → column（第 11 期）→ foundation（第 41 期），否则只是「撑了个空气」；五是写进 shop drawing（深化图，第 21 期）与 member check，配合 buckling（第 56 期）、slenderness ratio（长细比，第 81 期）一起验算。与已学「杆件家族」分工要清：sag rod（吊杆，第 52 期）防檩条下坠、tie rod（系杆，第 55 期）连刚架、strut（第 34 期）受压、wind column（抗风柱，第 54 期）扛山墙风、knee brace(本期) 专管斜梁下翼缘的侧向稳定。别与 knee joint（梁柱节点本身）、gusset（节点板，第 4 期）、stiffener（加劲肋，第 7 期）混。发音 knee /niː/ 单音节，k 不发音（同 know、knife），brace /breɪs/ 单音节，短语主重音落在 knee。",
+      "collocation": "knee brace / knee bracing / angle brace / diagonal brace / haunch / rafter / portal frame / eaves / ridge / apex / bottom flange / compression flange / lateral restraint / lateral-torsional buckling / unbraced length（隅撑/角撑/斜撑/加腋/斜梁/门式刚架/檐口/屋脊/下翼缘/受压翼缘/侧向约束/侧扭屈曲/无支撑长度）、hogging moment / sagging moment / bending capacity / wind uplift / load reversal / seismic / member check / stability（负弯矩/正弯矩/抗弯承载力/风吸力/荷载反转/抗震/构件验算，第 56、57、81 期）、purlin / cleat / roof bracing / bracing / bay / column / foundation / tie rod / sag rod / strut / girt（檩条/檩托板/屋面支撑/支撑系/柱距/柱/基础/系杆/吊杆/撑杆/墙梁，第 2、75、3、60、11、41、55、52、34、53 期）、moment connection / shear connection / base plate / bolt / weld / shop drawing / connection detail / erection / ITP（刚接/抗剪连接/柱脚板/螺栓/焊缝/深化图/节点详图/吊装/检验试验计划，第 76、22、7、21、6、49 期）、GB 50017 / Eurocode 3 / AISC / knee joint / gusset / stiffener（规范/梁柱节点/节点板/加劲肋，防混）。",
+      "examples": [
+        {
+          "en": "Add a knee brace at every rafter-to-column haunch — without it the compression flange has no lateral restraint, and the rafter can fail by lateral-torsional buckling well below its bending capacity.",
+          "zh": "在每处斜梁与柱的加腋节点都要设隅撑：没有它，受压翼缘就没有侧向约束，斜梁可能在远低于抗弯承载力时就侧扭失稳。",
+          "audio": "audio/ex/knee-brace-1.mp3"
+        }
+      ],
+      "mnemonic": "knee（膝盖）加 brace（撑）＝「在刚架的膝盖（梁柱拐角）处斜撑一根」。一句把红线钉住：「A knee brace(本期) carries no gravity load; it holds the bottom flange in line.」再记传力链「knee brace(本期) → purlin(2) → bracing(3) → column(11)」，别让它撑在空气里。串本期：「The knee brace(本期) keeps the rafter straight, the building envelope(本期) keeps the weather out, the customs broker(本期) keeps the container moving, the visitor badge(本期) keeps the delegation safe, and offboarding(本期) keeps the project when people leave.」发音 /ˈniː breɪs/，knee 的 k 不发音。",
+      "issue": 82,
+      "date": "2026-12-07",
+      "theme": "",
+      "gloss": "隅撑；角撑",
+      "category": "钢结构",
+      "audio": "audio/knee-brace.mp3"
+    },
+    {
+      "word": "building envelope",
+      "phonetic": "/ˈbɪldɪŋ ˈenvələʊp/",
+      "meaning": "把室内与室外隔开、同时承担热、水、气、汽、光、声、火隔离的整套外围护系统，中文「建筑围护结构、外围护、建筑外壳」，也叫 building fabric / building enclosure / external envelope，是一层一层构件的「总称」：roof、cladding（围护板，第 10 期）、curtain wall（幕墙，第 23 期）、sandwich panel（夹芯板，第 26 期）、fenestration（门窗系统，第 48 期）、glazing（玻璃，第 22 期）、insulation（保温，第 11 期）、vapour barrier（隔汽层，第 76 期）、DPC（防潮层，第 44 期）、sealant（密封胶，第 20 期）与 flashing（泛水，第 3 期），再加上上一期刚学的 thermal bridge（热桥，第 81 期）断热处理。红线口诀：「Cladding is a layer; the building envelope is the whole system — it has to manage heat, water, air, vapour, light, sound and fire at the same time.」——钢结构厂房最容易只盯 U-value 一个数，结果隔汽层做错面、界面漏风、节点渗雨，最后被业主当成「漏水」索赔。湿热沿海项目四控：一是 thermal，continuous insulation 连续外保温 + 断热垫片，控 U-value 与 ψ 值；二是 moisture，算 dew point 与 fRsi，vapour barrier 放在保温暖侧，配 rainscreen 与 weep hole（泄水孔，第 5 期）把进去的水排出来；三是 air，airtightness 与 air barrier 挡 wind-driven rain，别靠密封胶硬扛；四是 durability，corrosion（腐蚀，第 13 期）、coating（涂装，第 28 期）与 fireproofing（防火，第 72 期）一起过 fire rating（耐火等级，第 27 期）。落地五步：定 performance criteria（U-value / 气密性 / 耐火 / 隔声 / 水密）→ 选 assembly → 画 interface detail（穿透、转角、洞口、悬挑根部）→ 算 hygrothermal 热湿耦合 → 现场验（infrared thermography 红外热像、blower door、water spray test）并写进 ITP（第 49 期）与 mock-up（实体样板，第 62 期）。与 structure 分工要清：frame（第 8 期）扛力，envelope 挡环境；envelope 挂靠在 purlin（第 2 期）与 girt（第 53 期）上，必须与 deflection（挠度，第 16 期）、tolerance（公差，第 3 期）、movement joint / expansion joint（伸缩缝，第 55 期）协调，别让结构变形把面板撕裂。一词双场景：日常 envelope 是「信封」，建筑里是「把楼像信一样封起来的那层壳」。别与 facade（立面，第 5 期，偏外观一面）、cladding（单一面层）、structure（承重骨架）混。发音 envelope /ˈenvələʊp/ 三音节重音在首音节（英式，注意动词 envelop /ɪnˈveləp/「包裹」重音不同），building /ˈbɪldɪŋ/ 两音节。",
+      "collocation": "building envelope / building fabric / building enclosure / external envelope / external wall / roof assembly / facade / cladding / curtain wall / sandwich panel / fenestration / glazing / louver / skylight（围护结构/建筑外壳/外墙/屋面系统/立面/围护板/幕墙/夹芯板/门窗/玻璃/百叶/天窗）、insulation / continuous insulation / thermal bridge / thermal break / U-value / R-value / thermal transmittance / fRsi / dew point / thermal modelling（保温/连续保温/热桥/断热/传热系数/热阻/表面温度因子/露点/热工模拟，第 11、81 期）、vapour barrier / air barrier / airtightness / air leakage / DPC / rising damp / condensation / sealant / flashing / weep hole / rainscreen / wind-driven rain / water penetration（隔汽层/气密层/气密性/漏气/防潮层/返潮/结露/密封胶/泛水/泄水孔/雨幕/风雨/渗水，第 76、44、46、20、3、5 期）、performance specification / interface detail / junction / penetration / movement joint / expansion joint / deflection / tolerance / mock-up / ITP / blower door test / infrared thermography / water spray test（性能规格/界面节点/穿透/变形缝/伸缩缝/挠度/公差/实体样板/检验试验计划/气密测试/红外热像/淋水试验，第 10、21、55、16、3、62、49 期）、purlin / girt / bracket / mullion / catwalk / clash detection / RCP（檩条/墙梁/连接件/竖框/检修马道/碰撞检查/天花反射图，第 2、53、61、41、78、80、77 期）、fire rating / fireproofing / corrosion / coating / acoustic / daylighting（耐火/防火/腐蚀/涂装/隔声/自然采光，第 27、72、13、28、56 期）。",
+      "examples": [
+        {
+          "en": "Treat the roof, cladding and glazing as one building envelope — a perfect U-value means nothing if the vapour barrier sits on the wrong side of the insulation or the interface detail lets wind-driven rain in.",
+          "zh": "把屋面、墙板和玻璃当成一整套围护结构来看：只要隔汽层做在保温的错误一侧、或界面节点让风雨渗进来，再漂亮的传热系数也白搭。",
+          "audio": "audio/ex/building-envelope-1.mp3"
+        }
+      ],
+      "mnemonic": "envelope 本义「信封」——把整栋楼像信一样「封」起来的那层壳。一句把红线钉住：「Cladding(10) is a layer; the building envelope(本期) is the system that keeps heat, water, air and fire in their place.」再记与上一期的联动：「A thermal bridge(81) is the weak spot; the building envelope(本期) is the whole line of defence.」串本期：「The knee brace(本期) keeps the rafter straight, the building envelope(本期) keeps the weather out, the customs broker(本期) keeps the container moving, the visitor badge(本期) keeps the delegation safe, and offboarding(本期) keeps the project when people leave.」发音 /ˈbɪldɪŋ ˈenvələʊp/，envelope 重音在 en-，别读成动词 envelop。",
+      "issue": 82,
+      "date": "2026-12-07",
+      "theme": "",
+      "gloss": "建筑围护结构；外围护",
+      "category": "建筑设计",
+      "audio": "audio/building-envelope.mp3"
+    },
+    {
+      "word": "customs broker",
+      "phonetic": "/ˈkʌstəmz ˈbrəʊkə/",
+      "meaning": "受进出口商委托、代理向海关申报并办结清关手续的持牌专业机构或人员，中文「报关行、报关代理、清关代理、报关员」，也叫 customs agent / clearing agent / declarant，美国叫 customs house broker（CHB）并须持 license。它和 freight forwarder（货代，第 62 期）是外贸发运里最常被混为一谈的一对，红线口诀：「A freight forwarder moves the goods; a customs broker clears them — one books the space, the other files the declaration.」——货代订舱、装箱、出 B/L（提单，第 9 期），报关行做归类、审价、申报、缴税、配合查验、拿放行。业务链条：按 HS code（第 22 期）classification 归类 → customs valuation 完税价格 → 提交 customs declaration / entry（报关单）→ 代缴 duty、VAT / GST → 配合 customs examination（查验）→ 取得 customs release（放行，第 79 期）→ 换 delivery order（提货单，第 71 期）提货；单证要跟 manifest（舱单，第 73 期）、commercial invoice（商业发票，第 64 期）、packing list（装箱单，第 12 期）、certificate of origin（原产地证，第 26 期）、VGM（第 69 期）、pre-shipment inspection（装运前检验，第 76 期）、L/C（信用证，第 8 期）严丝合缝，一处 discrepancy（不符点，第 67 期）就能让柜子躺进 demurrage（滞期费，第 30 期）与 detention（第 34 期）。风控红线：「The broker files what you give them — a wrong HS code or a mismatch on the invoice is still the shipper's liability.」非洲与中东项目尤其要前置：尼日利亚 SONCAP、肯尼亚 PVoC、沙特 SASO 等 COC / certificate of conformity 符合性证书、进口商 tax ID 与 importer of record 资质、power of attorney（POA 授权书）都要开船前备齐，目的港常能 pre-lodgement（预申报）抢时间；若签 DDP，则卖方要指定 broker 并承担全部关税与滞港风险，与 anti-dumping duty（反倾销税，第 81 期）一起重算 landed cost。选 broker 三看：license 与目的港网络、单证预审能力、异常查验的响应速度。别与 courier（快递，第 3 期）、consignee（收货人，第 26 期）、carrier / shipping line（承运人）、customs officer（海关官员）混。发音 customs /ˈkʌstəmz/ 两音节，词尾 -s 读 /z/（别读成单数 /ˈkʌstəm/），broker /ˈbrəʊkə/ 两音节重音在首音节，短语主重音落在 cus-。",
+      "collocation": "customs broker / customs agent / clearing agent / declarant / customs house broker / CHB / licensed broker / power of attorney / POA / importer of record / tax ID（报关行/清关代理/申报人/持牌报关行/授权书/进口商资质/税号）、customs clearance / customs declaration / entry / declaration / classification / HS code / customs valuation / duty / tariff / VAT / GST / customs bond / pre-lodgement / pre-clearance（清关/报关单/申报/归类/协调制度编码/完税价格/关税/增值税/海关担保/预申报/预清关，第 7、22、24 期）、customs examination / inspection / release / customs release / release order / delivery order / manifest / bill of lading / telex release（查验/检验/放行/放货指令/提货单/舱单/提单/电放，第 71、73、9、79 期）、commercial invoice / packing list / certificate of origin / COC / SONCAP / PVoC / SASO / PSI / VGM / L/C / discrepancy（商业发票/装箱单/原产地证/符合性证书/装运前检验/核实总重/信用证/不符点，第 64、12、26、76、69、8、67 期）、demurrage / detention / bonded warehouse / FCL / LCL / dunnage / pallet / shipping mark（滞期费/滞箱费/保税仓/整箱/拼箱/衬垫/托盘/唛头，第 30、34、78、38、75、61、72、57 期）、DDP / DAP / CIF / Incoterms / landed cost / freight forwarder / consignee / carrier / shipping line / anti-dumping duty（贸易术语/落地成本/货代/收货人/承运人/船公司/反倾销税，第 25、23、56、62、26、81 期）。",
+      "examples": [
+        {
+          "en": "Nominate the customs broker before the vessel sails — the forwarder books the space, but only a licensed broker can pre-lodge the declaration, and a wrong HS code will leave the container sitting at the port on demurrage.",
+          "zh": "开船前就要指定报关行：货代负责订舱，但只有持牌报关行能做预申报；HS 编码一错，柜子就会压在港口产生滞期费。",
+          "audio": "audio/ex/customs-broker-1.mp3"
+        }
+      ],
+      "mnemonic": "customs（海关）加 broker（经纪/代理）＝「替你在海关跑腿、替你把申报递进去的人」。一句把红线钉住：「A freight forwarder(62) moves the goods; a customs broker(本期) clears them.」再记责任边界：「The broker files what you give them — a discrepancy(67) on the invoice is still yours.」串本期：「The knee brace(本期) keeps the rafter straight, the building envelope(本期) keeps the weather out, the customs broker(本期) keeps the container moving, the visitor badge(本期) keeps the delegation safe, and offboarding(本期) keeps the project when people leave.」发音 /ˈkʌstəmz ˈbrəʊkə/，customs 的 -s 读 /z/。",
+      "issue": 82,
+      "date": "2026-12-07",
+      "theme": "",
+      "gloss": "报关行；报关代理",
+      "category": "外贸",
+      "audio": "audio/customs-broker.mp3"
+    },
+    {
+      "word": "visitor badge",
+      "phonetic": "/ˈvɪzɪtə bædʒ/",
+      "meaning": "发给非本单位人员、用来标识身份并限定活动范围的临时证件，中文「访客证、访客牌、临时通行证、来宾证」，也说 visitor pass / visitor ID / guest badge / site pass，工厂与工地场景常配 PPE（个人防护用品）与 safety induction（安全交底，第 33 期），前台用 sign-in sheet / visitor log 签收、离场 sign-out 收回。它与 name badge（姓名牌，第 68 期）最容易混，红线口诀：「A name badge says who you are; a visitor badge says where you may go.」——前者是社交身份（姓名 + job title，第 70 期，用于会议室认人），后者是安全准入（编号、有效期、陪同要求、可进入区域、应急集合点、禁拍提示），是「能不能进车间」的凭证，不是「怎么称呼」。客户接待动线：RSVP（第 65 期）确认名单 → 前台核 ID / 护照并 sign in → safety briefing（PPE：hard hat 安全帽、safety glasses 护目镜、hi-vis vest 反光背心、safety shoes 防砸鞋；禁区、集合点、no-photo policy）→ 发 visitor badge(本期) → escort（陪同，第 30 期）全程 → factory tour（验厂，第 53 期）或 site visit（现场考察，第 8 期）→ 收卡 sign-out。五个细节：一是 colour code，访客 / 承包商 / 员工三色，一眼可辨；二是 must be worn visibly，挂胸前别揣兜里；三是 escort required 印在卡面，别让客户单独进吊装区；四是 expiry 当日或单次有效，别变成永久通行证；五是同 NDA（保密协议）与 no-photo policy 一起签，护住产品库与工艺。中东、非洲项目还常加 site access permit、hot work permit 与 vehicle pass。与 induction（第 33 期）分工要清：induction 是「讲一遍安全」，visitor badge 是「讲完才发的凭证」；与 business card（名片，第 66 期）、name badge（第 68 期）、place card（席卡，第 73 期）凑成证件四件套；与 welcome kit（接待资料袋，第 52 期）、meet and greet（迎候，第 72 期）、courtesy call（礼节性拜访，第 81 期）一起构成接待链的第一米。别与 ID card（员工证）、access card / keycard（门禁卡）、passport、ticket 混。发音 visitor /ˈvɪzɪtə/ 三音节重音在首音节，badge /bædʒ/ 单音节，词尾 -dge 读 /dʒ/（同 bridge、edge），短语主重音落在 vis-。",
+      "collocation": "visitor badge / visitor pass / visitor ID / guest badge / site pass / contractor pass / colour code / expiry / must be worn visibly / sign-in sheet / visitor log / sign out（访客证/访客通行证/来宾证/工地通行证/承包商证/色标/有效期/须佩戴可见/签到表/访客登记/签离）、name badge / place card / business card / job title / delegation / RSVP / itinerary / reception / front desk（姓名牌/席卡/名片/职务/代表团/敬请回复/行程/前台，第 68、73、66、70、3、65、1、14 期）、safety induction / safety briefing / toolbox talk / PPE / hard hat / safety glasses / hi-vis vest / safety shoes / restricted area / no-photo policy / NDA / emergency assembly point（安全交底/安全简报/班前会/个人防护/安全帽/护目镜/反光背心/防砸鞋/禁区/禁拍/保密协议/应急集合点，第 33、22 期）、escort / accompanied / unaccompanied / site access permit / hot work permit / vehicle pass / security / access card / ID card（陪同/有陪同/无陪同/进场许可/动火证/车辆通行证/安保/门禁卡/员工证，第 30 期）、meet and greet / welcome kit / courtesy call / factory tour / site visit / showroom / signing ceremony / farewell（迎候/接待资料袋/礼节性拜访/验厂/现场考察/展厅/签约仪式/送别，第 72、52、81、53、8、25、80、79 期）。",
+      "examples": [
+        {
+          "en": "Issue a visitor badge after the safety briefing and make sure the escort rule is printed on it — a name badge introduces the guest, but a visitor badge controls where the delegation can actually go on site.",
+          "zh": "安全交底之后再发访客证，并把「须全程陪同」印在卡面上：姓名牌负责介绍来宾，访客证才决定代表团在厂区里能走到哪。",
+          "audio": "audio/ex/visitor-badge-1.mp3"
+        }
+      ],
+      "mnemonic": "visitor（访客）加 badge（证章）＝「临时访客才戴的那张牌」。一句把红线钉住：「A name badge(68) says who you are; a visitor badge(本期) says where you may go.」再记顺序：「RSVP(65) → sign in → safety induction(33) → visitor badge(本期) → escort(30) → factory tour(53)」。串本期：「The knee brace(本期) keeps the rafter straight, the building envelope(本期) keeps the weather out, the customs broker(本期) keeps the container moving, the visitor badge(本期) keeps the delegation safe, and offboarding(本期) keeps the project when people leave.」发音 /ˈvɪzɪtə bædʒ/，badge 的 -dge 读 /dʒ/。",
+      "issue": 82,
+      "date": "2026-12-07",
+      "theme": "",
+      "gloss": "访客证；访客通行证",
+      "category": "客户接待",
+      "audio": "audio/visitor-badge.mp3"
+    },
+    {
+      "word": "offboarding",
+      "phonetic": "/ˌɒfˈbɔːdɪŋ/",
+      "meaning": "员工离职（resignation、redundancy 裁员，第 45 期、termination）前后，把知识、权限、资产与在办事项系统性交回组织的整套流程，中文「离职交接、离职管理、退场流程」，与 onboarding（入职引导，第 30 期）成对，也叫 exit process / off-boarding / employee exit / separation process，产出 exit checklist、handover notes、exit interview（离职面谈）与 clearance form（离职签核单）。红线口诀：「Onboarding starts the relationship; offboarding protects the project — it transfers ownership, not just tasks.」——海外工程项目里一个方案负责人离职，带走的不只是文件：RFI 往来（clarification，第 33 期）、quotation（报价，第 1 期）的取费依据、shop drawing（第 21 期）的 revision（升版，第 79 期）、客户 rapport（第 18 期）与 L/C（第 8 期）议付时点都可能断线，所以 offboarding 必须落到五条线：一是 people，指定接任人（succession plan，第 46 期）与 overlap 期，开 exit interview 记 lessons learned；二是 documents，把 shop drawing、method statement（施工方案，第 65 期）、ITP（第 49 期）、BOQ（工程量清单，第 58 期）、action item（行动项，第 51 期）与 open items 归到共享盘与 document control，别留在个人电脑；三是 access，收回邮箱、CRM、云盘、工地门禁与本期 visitor badge 权限，撤销 signature authority 与银行 / 信用证授权；四是 assets，还 laptop、PPE、工具、车辆、公司卡；五是 money，结 final pay、severance（遣散费，第 45 期）、未报 reimbursement（报销，第 16 期）与 per diem（日补，第 69 期），并确认 NDA 与 confidentiality 延续有效。与 handover（工程移交，第 12 期，一次性）、shift handover（交接班，第 78 期，每班）、daily stand-up（第 77 期）、wrap up（第 73 期）分工；attrition（自然减员，第 43 期）、turnover（流失率，第 42 期）、headcount（编制，第 44 期）回答「为什么走、走多少」，offboarding 回答「走的时候怎么交干净」。跨时区团队做 async offboarding（共享文档 + 录屏 walkthrough），与 out of office（外出自动回复，第 79 期）、work-life balance（第 76 期）一起构成健康节奏。也可作动词 offboard（使…完成离职流程）。别与 onboarding、deboarding（下飞机 / 下车）、exit interview（只是其中一环）混。发音 /ˌɒfˈbɔːdɪŋ/ 三音节，主重音在 -board-，首音节 off 带次重音，别读成 /ˈɒfbɔːdɪŋ/。",
+      "collocation": "offboarding / off-board / exit process / employee exit / separation process / exit checklist / exit interview / clearance form / handover notes / knowledge transfer / KT / notice period / resignation / redundancy / termination（离职交接/离职流程/离职清单/离职面谈/离职签核单/交接说明/知识转移/通知期/辞职/裁员/解聘，第 45 期）、succession plan / overlap period / mentorship / probation / appraisal / onboarding / induction / HR（继任计划/重叠期/导师制/试用期/绩效评估/入职引导/安全交底/人力，第 46、30、33、25 期）、revoke access / access card / signature authority / NDA / confidentiality / shared drive / document control / company assets / laptop / PPE（收回权限/门禁卡/签字权/保密协议/保密/共享盘/文档管理/公司资产/电脑/防护用品）、final pay / severance / reimbursement / per diem / expense claim / clearance（离职结算/遣散费/报销/日补/费用报销/结清，第 45、16、69 期）、shop drawing / method statement / ITP / BOQ / revision / action item / open items / RFI / clarification / quotation（深化图/施工方案/检验试验计划/工程量清单/升版/行动项/未决事项/澄清函/报价，第 21、65、49、58、79、51、33、1 期）、handover / shift handover / daily stand-up / wrap up / retrospective / attrition / turnover / headcount / async / out of office / work-life balance（工程移交/交接班/每日站会/收尾/复盘/自然减员/流失率/编制/异步/外出回复/工作生活平衡，第 12、78、77、73、81、43、42、44、79、76 期）。",
+      "examples": [
+        {
+          "en": "Start the offboarding the day the resignation is accepted — revoke system access, hand the open RFIs and drawing revisions to the successor, and close the exit interview with a signed clearance form.",
+          "zh": "接受辞职当天就启动离职交接：收回系统权限、把在办的澄清函与图纸升版交给接任人，并以签妥的离职签核单收尾离职面谈。",
+          "audio": "audio/ex/offboarding-1.mp3"
+        }
+      ],
+      "mnemonic": "off（离开）加 boarding（登船 / 登机，onboarding 30 是「上船」）＝「下船的流程」。一句把红线钉住：「Onboarding(30) starts the relationship; offboarding(本期) protects the project.」再记五线口诀「People · Documents · Access · Assets · Money」，以及和 handover(12) 的同源：「Both transfer ownership, not just information.」串本期：「The knee brace(本期) keeps the rafter straight, the building envelope(本期) keeps the weather out, the customs broker(本期) keeps the container moving, the visitor badge(本期) keeps the delegation safe, and offboarding(本期) keeps the project when people leave.」发音 /ˌɒfˈbɔːdɪŋ/，主重音在 -board-。",
+      "issue": 82,
+      "date": "2026-12-07",
+      "theme": "",
+      "gloss": "离职交接；离职流程",
+      "category": "职场",
+      "audio": "audio/offboarding.mp3"
     }
   ]
 }
