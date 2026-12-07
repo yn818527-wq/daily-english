@@ -1639,5 +1639,25 @@
   "offboarding": {
     "gloss": "离职交接；离职流程",
     "category": "职场"
+  },
+  "rigging": {
+    "gloss": "吊装索具；起重装配",
+    "category": "钢结构"
+  },
+  "accessibility": {
+    "gloss": "无障碍设计；可达性",
+    "category": "建筑设计"
+  },
+  "shipping advice": {
+    "gloss": "装船通知；发运通知",
+    "category": "外贸"
+  },
+  "opening remarks": {
+    "gloss": "开场致辞；欢迎辞",
+    "category": "客户接待"
+  },
+  "risk register": {
+    "gloss": "风险登记册；风险台账",
+    "category": "职场"
   }
 }

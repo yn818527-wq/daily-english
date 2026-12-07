@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "total": 410,
+  "updated": "2026-12-08",
+  "total": 415,
   "words": [
     {
       "word": "truss",
@@ -8301,6 +8301,106 @@
       "gloss": "离职交接；离职流程",
       "category": "职场",
       "audio": "audio/offboarding.mp3"
+    },
+    {
+      "word": "rigging",
+      "phonetic": "/ˈrɪɡɪŋ/",
+      "meaning": "rigging 有两层意思：一是「索具」这一整套家伙——钢丝绳吊索 wire rope sling、链条索具、合成纤维吊带 round sling、卸扣 shackle、吊钩、吊耳 lifting lug、平衡梁 spreader beam；二是「吊装装配作业」——按吊装方案把这些件挂好、试吊、指挥起吊的整个过程，动词 rig（rig up 临时搭起）。红线圈：「Rigging is not the crane — it is everything between the hook and the load.」钢结构安装 erection（第 6 期）里，crane（第 12 期）与 crane beam（第 59 期）提供的是能力，事故却多出在索具：吊索夹角越大单肢受力越大、WLL（额定工作载荷）不能拿破断拉力顶、钢板锐边必须加护角、卸扣不许侧拉。海外工地五步：一是 lift plan（吊装方案，进 method statement，第 65 期）画吊点、重心 CG、回转半径与地耐力；二是算 sling angle 与每肢载荷，必要时用 spreader beam 把斜拉变直拉；三是索具证书、色标与使用前检查（断丝、变形、锈蚀、销轴）；四是试吊离地 100~200 mm 停住，查平衡、查制动、查索具；五是划 exclusion zone 与 swing radius，配 tag line 溜绳、持证 rigger 与 signal person、统一手势或对讲频道，风速超限停吊。与 trial assembly（厂内预拼装，第 79 期）配合：厂内先试拼、现场才试吊。别与 rig（钻机、钻探平台）、lifting（泛指提升）、hoisting（垂直卷扬）混；帆船里 rigging 另指「帆索系统」，一词双场景。发音 /ˈrɪɡɪŋ/ 两音节，重音在首，g 读硬音 /ɡ/ 不软化（不是 /dʒ/），-gg- 只发一个 /ɡ/。",
+      "collocation": "rigging / rigging gear / rigging plan / lift plan / lifting study / rigging crew / rigger / signal person / banksman / competent person（索具/索具方案/吊装方案/吊装计算书/吊装班组/起重工/信号工/指挥/授权人）、wire rope sling / chain sling / synthetic sling / round sling / shackle / bow shackle / D-shackle / hook / eye bolt / lifting lug / padeye / spreader beam / lifting beam / equaliser / turnbuckle / tag line（钢丝绳吊索/链条索具/合成纤维吊带/环形吊带/卸扣/弓形卸扣/D 形卸扣/吊钩/吊环螺栓/吊耳/吊耳板/平衡梁/吊梁/平衡器/花篮螺栓/溜绳）、WLL / working load limit / SWL / MBL / breaking load / safety factor / sling angle / included angle / load chart / radius / centre of gravity / CG / outrigger / ground bearing pressure（额定工作载荷/安全载荷/破断载荷/安全系数/吊索夹角/夹角/载荷表/幅度/重心/支腿/地耐力）、test lift / trial lift / exclusion zone / swing radius / lift permit / permit to work / toolbox talk / JSA / HSE / dropped object / near miss / wind speed limit（试吊/禁入区/回转半径/吊装许可/作业许可/班前会/工作安全分析/健康安全环境/坠物/未遂事件/风速限值）、crane / mobile crane / tower crane / crawler crane / gantry / hoist / winch / erection / method statement / trial assembly / ITP / hold point / risk assessment（吊车/汽车吊/塔吊/履带吊/龙门吊/卷扬机/安装/施工方案/预拼装/检验试验计划/停止点/风险评估，第 12、6、65、79、49 期）",
+      "examples": [
+        {
+          "en": "Before the first lift, sign off the rigging plan — the crane's load chart is only half the story, because a 60-degree sling angle can put nearly twice the expected load on each leg.",
+          "zh": "首吊之前先签认吊装方案：吊车载荷表只讲了一半，因为 60 度吊索夹角会让每一肢的受力接近翻倍。",
+          "audio": "audio/ex/rigging-1.mp3"
+        }
+      ],
+      "mnemonic": "rig 本义「装配、张挂」（rig up a shelter 临时搭棚），加 -ing 就是「把索具一件件挂上去」的那套活儿与那套件。一句把红线钉住：「The crane lifts; the rigging decides whether it lifts safely.」再记三个数：夹角 60 度单肢约 1.15 倍、120 度约 2 倍、锐边必加护角。串本期：「The rigging(本期) gets the steel into the air, the accessibility(本期) review gets everyone into the building, the shipping advice(本期) gets the buyer insured, the opening remarks(本期) get the room on our side, and the risk register(本期) keeps all four promises on one page.」发音 /ˈrɪɡɪŋ/，g 读硬音 /ɡ/。",
+      "issue": 83,
+      "date": "2026-12-08",
+      "theme": "",
+      "gloss": "吊装索具；起重装配",
+      "category": "钢结构",
+      "audio": "audio/rigging.mp3"
+    },
+    {
+      "word": "accessibility",
+      "phonetic": "/əkˌsesəˈbɪləti/",
+      "meaning": "建筑与场地让所有使用者（轮椅、老人、儿童、视障听障、推婴儿车、临时受伤者）能「独立、安全、有尊严地」到达并使用的一套设计属性，中文「无障碍设计、可达性、无障碍通行」，动词搭配 ensure / provide / improve accessibility，形容词 accessible。红线口诀：「Accessibility is a chain, not a feature — one step at the door breaks every ramp behind it.」——从场地入口、落客与停车、坡道、门厅、门槛、走道净宽、电梯、无障碍卫生间到疏散，是一条不能断的通路，不是后门补一条坡道就交差；规范只是下限，「Compliance is the floor, not the ceiling.」五控：一是连续性，室内外高差用 ramp（坡道，第 21 期）或零高差解决，坡度 1:12 起、休息平台与 handrail（扶手，第 25 期）配齐，threshold（门槛，第 38 期）不得凸出卡轮；二是尺度，门净宽 900 mm、走道净宽 1200 mm、轮椅回转直径 1500 mm、电梯轿厢与呼叫按钮高度；三是信息，tactile paving 盲道、braille 盲文、视觉加听觉双提示，与 wayfinding（导视，第 68 期）联动；四是疏散，egress（第 69 期）不能只算楼梯，要有 refuge 避难间、evacuation lift 与可视可听报警，别把行动不便者留在楼上；五是合规与验收，GB 50763、ISO 21542、ADA 与 EN 17210，写进 specification（技术规格，第 10 期）与图纸会审，做 mock-up（样板，第 62 期）实测，别等 punch list（整改清单，第 22 期）才补。与 circulation（动线，第 18 期）分工「动线画人流、无障碍管的是每个人都能走完」；与 building envelope（围护结构，第 82 期）交叉在入口门槛、门厅气密与防风雨；与 zoning（分区，第 60 期）配合，把无障碍车位与落客点放在最靠近入口处。一词双场景：IT 里 accessibility 指网页与软件的「可访问性」，与建筑同源，都是「能不能用得上」。别与 access（进入权限、通道）、accessory（附件）、inclusivity（包容性，更广的社会概念）混。发音 /əkˌsesəˈbɪləti/ 六音节，主重音在 -bil-，次重音在 -ces-，词尾 -ity 读 /əti/，别读成 /ˌæksɪˈbɪlɪti/。",
+      "collocation": "accessibility / accessible / universal design / inclusive design / barrier-free / step-free access / accessibility audit / accessibility code / compliance / reasonable accommodation（无障碍/可达的/通用设计/包容性设计/无障/无台阶通行/无障碍审查/无障碍规范/合规/合理便利）、ramp / gradient / landing / handrail / balustrade / threshold / door clear width / corridor width / turning circle / wheelchair / grab bar / accessible toilet / lift / elevator / tactile paving / braille / visual alarm（坡道/坡度/休息平台/扶手/栏杆/门槛/门净宽/走道净宽/回转圆/轮椅/安全抓杆/无障碍卫生间/电梯/盲道/盲文/可视报警，第 21、25、73、38 期）、egress / means of escape / refuge / evacuation lift / emergency assembly point / fire rating / travel distance（疏散/逃生路径/避难间/疏散电梯/应急集合点/耐火等级/疏散距离，第 69、27 期）、circulation / wayfinding / signage / zoning / site plan / floor plan / entrance / lobby / vestibule / reception / building envelope / fenestration / glazing（动线/导视/标识/分区/总图/平面图/入口/大堂/门斗/前台/围护结构/门窗系统/玻璃，第 18、68、60、58、28、75、72、14、82、48、22 期）、drop-off / accessible parking / kerb ramp / path of travel / specification / mock-up / drawing review / punch list / snag list / as-built drawing / ITP（落客点/无障碍车位/路缘坡道/通行路径/技术规格/实体样板/图纸会审/整改清单/缺陷清单/竣工图/检验试验计划，第 10、62、22、37、50、49 期）、GB 50763 / ISO 21542 / ADA / EN 17210 / disability / elderly / temporary impairment / dignity（规范/残障/长者/临时行动不便/尊严）",
+      "examples": [
+        {
+          "en": "Treat accessibility as one continuous path from the site gate to the meeting room — a perfect ramp is worthless if the vestibule threshold or the lift call button is out of reach.",
+          "zh": "把无障碍当成从场地大门到会议室的一条连续通路来做：只要门斗门槛或电梯呼叫按钮够不着，再标准的坡道也白搭。",
+          "audio": "audio/ex/accessibility-1.mp3"
+        }
+      ],
+      "mnemonic": "access（进入）加 -ible（能）加 -ity（名词）＝「能不能进得去、用得上」的那个属性。一句把红线钉住：「Accessibility is a chain, not a feature — one step at the door breaks every ramp behind it.」再记「三宽一转」：门净宽 900、走道 1200、回转直径 1500、坡度 1:12。串本期：「The rigging(本期) gets the steel into the air, the accessibility(本期) review gets everyone into the building, the shipping advice(本期) gets the buyer insured, the opening remarks(本期) get the room on our side, and the risk register(本期) keeps all four promises on one page.」发音 /əkˌsesəˈbɪləti/，重音落在 -bil-。",
+      "issue": 83,
+      "date": "2026-12-08",
+      "theme": "",
+      "gloss": "无障碍设计；可达性",
+      "category": "建筑设计",
+      "audio": "audio/accessibility.mp3"
+    },
+    {
+      "word": "shipping advice",
+      "phonetic": "/ˈʃɪpɪŋ ədˈvaɪs/",
+      "meaning": "卖方在货物装船后发给买方（有时同时给银行、保险人、货代）的一份简短通知，中文「装船通知、发运通知、装运通知」，也叫 shipment advice / notice of shipment / advice of shipment / despatch advice，内容一般含合同号与 L/C 号、品名数量、发票金额、件数与 shipping mark（唛头，第 57 期）、毛净重与体积、船名航次、B/L（提单，第 9 期）号、装港与目的港、ETD 与 ETA（第 55 期）、集装箱号与封条号。红线口诀：「A shipping advice is not a shipping document — it is a heads-up that lets the buyer insure and prepare to take delivery.」在 FOB（第 21 期）、CFR、FAS 等由买方投保的术语下，卖方「及时」发通知是合同义务（Incoterms 与 UCP 600 都强调），晚发或漏发导致买方未投保、货损无人赔，风险可能仍由卖方承担；CIF（第 23 期）与 CIP 下卖方虽已投保，也要发通知便于收货安排。第二个红线：advice 作「通知」是不可数名词，不能写 advices；作「建议」才用 a piece of advice。单据链：booking note（订舱单，第 39 期）→ 装箱与 VGM（核实总重，第 69 期）→ customs clearance（清关，第 7 期）与 customs broker（报关行，第 82 期）→ manifest（舱单，第 73 期）→ B/L → shipping advice → 买方投保 cargo insurance（货运险，第 77 期）→ 到港换 delivery order（提货单，第 71 期）提货。审单时它常是 L/C（信用证，第 8 期）要求的单据之一，须与 commercial invoice（第 64 期）、packing list（第 12 期）逐项一致，否则又是一处 discrepancy（不符点，第 67 期）。动作搭配 send / issue / email a shipping advice，常写 within 24 or 48 hours after shipment。别与 shipping instruction（装船前给货代的订舱指示）、shipping mark（唛头）、bill of lading（物权凭证）、arrival notice（承运人发的到货通知）混。发音 /ˈʃɪpɪŋ ədˈvaɪs/，shipping 两音节重音在首，advice 两音节重音在第二音节 /ədˈvaɪs/，词尾 -ice 读 /aɪs/（同 price），别读成 /ˈædvaɪs/。",
+      "collocation": "shipping advice / shipment advice / advice of shipment / notice of shipment / shipping notice / despatch advice / send / issue / email a shipping advice / within 24 hours after shipment（装船通知/发运通知/装运通知/发货通知/发出装船通知/装船后 24 小时内）、contract number / L/C number / invoice number / description of goods / quantity / number of packages / shipping mark / gross weight / net weight / measurement / container number / seal number（合同号/信用证号/发票号/货描/数量/件数/唛头/毛重/净重/尺码/箱号/封条号，第 57、64、12 期）、vessel / voyage / B/L number / bill of lading / port of loading / port of discharge / ETD / ETA / sailing date / place of delivery（船名/航次/提单号/提单/装港/卸港/预计离港/预计到港/开船日/交货地，第 9、55 期）、FOB / CFR / CIF / CIP / FAS / Incoterms / cargo insurance / insurance policy / cover note / insurable interest / risk transfer / UCP 600 / discrepancy（贸易术语/货运险/保险单/暂保单/保险利益/风险转移/跟单信用证统一惯例/不符点，第 21、23、25、77、8、67 期）、commercial invoice / packing list / certificate of origin / pre-shipment inspection / PSI / VGM / manifest / customs broker / customs clearance / delivery order / arrival notice / consignee / notify party（商业发票/装箱单/原产地证/装运前检验/核实总重/舱单/报关行/清关/提货单/到货通知/收货人/通知方，第 64、12、26、76、69、73、82、7、71、17 期）、booking note / freight forwarder / shipment / despatch / partial shipment / transshipment / letter of credit / bank slip / telex release（订舱单/货代/发运/发货/分批装运/转运/信用证/银行水单/电放，第 39、62、6、43、63、32、8、70、79 期）",
+      "examples": [
+        {
+          "en": "Send the shipping advice within 24 hours of loading — under FOB the buyer cannot arrange cargo insurance until he knows the vessel, the B/L number and the ETA.",
+          "zh": "装船后 24 小时内发出装船通知：FOB 条件下，买方不知道船名、提单号和预计到港时间，就没法安排货运险。",
+          "audio": "audio/ex/shipping-advice-1.mp3"
+        }
+      ],
+      "mnemonic": "ship（装船）加 advice（通知）＝「货一上船就发出的那封短邮件」。一句把红线钉住：「A shipping advice is not the B/L — it is the heads-up that lets the buyer insure.」再记两个「不」：advice 不可数不加 -s、FOB 与 CFR 下晚发等于把风险留在自己手上；并背下五要素「船名 · 提单号 · ETD/ETA · 箱封号 · 唛头」。串本期：「The rigging(本期) gets the steel into the air, the accessibility(本期) review gets everyone into the building, the shipping advice(本期) gets the buyer insured, the opening remarks(本期) get the room on our side, and the risk register(本期) keeps all four promises on one page.」发音 /ˈʃɪpɪŋ ədˈvaɪs/，advice 重音在第二个音节。",
+      "issue": 83,
+      "date": "2026-12-08",
+      "theme": "",
+      "gloss": "装船通知；发运通知",
+      "category": "外贸",
+      "audio": "audio/shipping-advice.mp3"
+    },
+    {
+      "word": "opening remarks",
+      "phonetic": "/ˈəʊpənɪŋ rɪˈmɑːks/",
+      "meaning": "东道主在会议、签约仪式、验厂接待、展会或宴会开始时说的那几分钟话，中文「开场致辞、开幕词、欢迎辞」，动词搭配 make / deliver / give the opening remarks，近义 opening address / welcome speech / introductory remarks；稍长且有论点的 keynote（主旨演讲）不算它。红线口诀：「Opening remarks set the room; they are not the presentation — welcome, frame the purpose, hand over to the agenda.」三分钟就够：一是点名致意，对主宾按 job title（职务，第 70 期）与 protocol（礼节，第 16 期）排序，姓名发音提前与 interpreter（口译员，第 58 期）核对；二是定调，讲清今天为什么聚在一起（验厂、签约还是开工），一句共同目标，别急着报参数；三是交接，把话交给 agenda（议程，第 4 期）或下一位发言人，并说明茶歇、安全须知与撤离路线。五个细节：一是短，长篇是 keynote 不是 opening remarks；二是双语文稿与 speaker notes 提前给口译，避免数字、国名、公司名卡壳；三是礼节，与 courtesy call（礼节性拜访，第 81 期）的「无议程、无推介」不同，opening remarks 是有议程的正式开场；四是配套，接 meet and greet（迎候，第 72 期）、welcome kit（接待资料袋，第 52 期）、name badge（姓名牌，第 68 期）、place card（席卡，第 73 期）与 seating arrangement（座次，第 67 期），落到 signing ceremony（签约仪式，第 80 期）与 banquet（宴会，第 9 期）的 toast（祝酒，第 71 期）；五是收口，会后 thank-you note（感谢信，第 77 期）与 minutes（纪要，第 64 期）承接。与 elevator pitch（30 秒推介，第 76 期）分工「推介是争取下一次会、开场致辞是把这一场会打开」；与 briefing（简报，第 15 期）分工「简报给信息、致辞给气氛与秩序」。别与 opening ceremony（仪式本身）、remarks 单用（评论、言辞）、closing remarks（闭幕致辞，呼应 wrap up，第 73 期）混。发音 /ˈəʊpənɪŋ rɪˈmɑːks/，opening 三音节重音在首，remarks 两音节重音在第二音节 /rɪˈmɑːks/，词尾 /ks/ 别吞；此义恒用复数。",
+      "collocation": "opening remarks / make / deliver / give the opening remarks / opening address / welcome speech / welcome address / introductory remarks / keynote / closing remarks / opening ceremony / signing ceremony（开场致辞/致开场辞/开幕词/欢迎辞/主旨演讲/闭幕致辞/开幕式/签约仪式，第 80 期）、distinguished guests / guest of honour / delegation / job title / name badge / place card / seating arrangement / protocol / etiquette / courtesy call / interpreter / bilingual script（各位来宾/主宾/代表团/职务/姓名牌/席卡/座次安排/礼节/礼仪/礼节性拜访/口译员/双语文稿，第 29、70、68、73、67、16、22、81、58 期）、agenda / minutes / action item / briefing / elevator pitch / small talk / icebreaker / rapport / toast / banquet / catering / refreshment / dietary requirement（议程/会议纪要/行动项/简报/电梯演讲/寒暄/破冰/融洽/祝酒/宴会/餐饮/茶点/饮食禁忌，第 4、64、51、15、76、21、59、18、71、9、27、69、60 期）、meet and greet / welcome kit / RSVP / itinerary / factory tour / site visit / showroom / visitor badge / reception / thank-you note / follow-up / farewell（迎候/接待资料袋/敬请回复/行程/验厂/现场考察/展厅/访客证/前台/感谢信/跟进/送别，第 72、52、65、1、53、8、48、82、14、77、5、79 期）、on behalf of / it is a pleasure to welcome / the purpose of today's meeting / without further ado / hand over to / housekeeping / safety briefing / emergency assembly point（谨代表/非常荣幸欢迎/今天会议的目的/闲话少叙/把话交给/会务说明/安全交底/应急集合点）",
+      "examples": [
+        {
+          "en": "Keep the opening remarks to three minutes — name the delegation, state why we are here, then hand over to the agenda before anyone expects a technical presentation.",
+          "zh": "开场致辞控制在三分钟：点名致意代表团、讲清今天聚在一起的目的，然后在有人期待技术汇报之前把话交给议程。",
+          "audio": "audio/ex/opening-remarks-1.mp3"
+        }
+      ],
+      "mnemonic": "opening（打开）加 remarks（几句正式的话）＝「把这一场会正式打开的那几句」。一句把红线钉住：「Opening remarks set the room, not the deal — welcome, purpose, hand over.」再记三步「点名 → 定调 → 交接」，并和 elevator pitch(76) 的「争取下一场会」划清。串本期：「The rigging(本期) gets the steel into the air, the accessibility(本期) review gets everyone into the building, the shipping advice(本期) gets the buyer insured, the opening remarks(本期) get the room on our side, and the risk register(本期) keeps all four promises on one page.」发音 /ˈəʊpənɪŋ rɪˈmɑːks/，remarks 恒用复数、重音在 -marks。",
+      "issue": 83,
+      "date": "2026-12-08",
+      "theme": "",
+      "gloss": "开场致辞；欢迎辞",
+      "category": "客户接待",
+      "audio": "audio/opening-remarks.mp3"
+    },
+    {
+      "word": "risk register",
+      "phonetic": "/rɪsk ˈredʒɪstə/",
+      "meaning": "项目把「可能发生、会影响目标的不确定事件」逐条登记、评估、指派责任人并跟踪到关闭的一张活表，中文「风险登记册、风险台账、风险清单」，也叫 risk log / risk matrix，是项目管理最基础的一件工具。红线口诀：「A risk without an owner and a review date is a wish, not a register.」每行至少七列：ID 与描述（用 cause → event → impact 三段式，别只写「工期延误」）、类别（技术、商务、物流、HSE、汇率、合规）、probability × impact 打分（各 1~5 档，得 risk score，分低中高）、owner（一个具体的人，不是「项目部」）、mitigation 或 response（avoid / reduce / transfer / accept 四选一）、trigger 预警信号与 due date、status 与 residual risk 残余风险。第二个红线：risk（还没发生、概率小于百分之百）与 issue（已经发生）必须分表，issue 进 issue log 与 escalation（升级上报，第 35 期），别混在一张表里把复盘搅乱。五步节奏：一是 kickoff（启动会，第 36 期）时与 stakeholder（干系人，第 34 期）一起头脑风暴建表；二是按 RACI（职责矩阵，第 37 期）给每条指定 owner 与 reviewer；三是每日站会 daily stand-up（第 77 期）与周会刷新分数与状态，trigger 一触发就升级；四是与 contingency（不可预见费与应急预案，第 75 期）挂钩，高分行要有预算与预案，与 provisional sum（暂列金，第 59 期）、force majeure（不可抗力，第 18 期）条款对齐；五是 retrospective（复盘，第 81 期）时回看「哪些风险没识别、哪些缓解措施白做」，把 lessons learned 写回模板。海外钢结构项目的高分行常是这几类：exchange rate（汇率，第 54 期）与 anti-dumping duty（反倾销税，第 81 期）、lead time（交期，第 2 期）与 shipment（发运，第 6 期）、customs clearance（清关，第 7 期）与 demurrage（滞期费，第 30 期）、地基与岩土条件、HSE 与本期 rigging 吊装、scope creep（范围蔓延，第 74 期）与 variation order（变更令，第 42 期）。与 action item（行动项，第 51 期）分工「行动项是已决定的动作、风险项是待观察的可能」；与 milestone（里程碑，第 23 期）、progress payment（进度款，第 48 期）对齐复审节点。别与 risk assessment（一次评估动作）、risk matrix（打分矩阵那张图）、audit（审计）、compliance register（合规清单）混。发音 /rɪsk ˈredʒɪstə/，risk 单音节 /rɪsk/，register 三音节重音在首 /ˈredʒɪstə/，词中 g 读 /dʒ/（同 general），短语主重音落在 re-。",
+      "collocation": "risk register / risk log / risk matrix / risk register review / risk workshop / risk breakdown structure / RBS / risk appetite / risk tolerance / residual risk / inherent risk（风险登记册/风险台账/风险矩阵/台账评审/风险研讨会/风险分解结构/风险偏好/风险承受度/残余风险/固有风险）、probability / likelihood / impact / severity / risk score / rating / low / medium / high / heat map / qualitative / quantitative / Monte Carlo（概率/可能性/影响/严重度/风险分值/等级/低/中/高/热力图/定性/定量/蒙特卡洛）、risk owner / accountable / reviewer / RACI / mitigation / response / avoid / reduce / transfer / accept / contingency / fallback plan / trigger / early warning / due date / status / open / closed / action item / issue log / escalation（风险责任人/负责/复核人/职责矩阵/缓解/应对/规避/减轻/转移/接受/应急/备用方案/触发条件/预警/到期日/状态/开放/关闭/行动项/问题台账/升级，第 37、51、35 期）、contingency / provisional sum / dayworks / force majeure / insurance / performance bond / liquidated damages / extension of time / variation order / scope creep（不可预见费/暂列金/计日工/不可抗力/保险/履约保函/违约金/工期顺延/变更令/范围蔓延，第 75、59、50、18、42、44、45、74 期）、exchange rate / anti-dumping duty / lead time / shipment / customs clearance / demurrage / detention / freight / mill certificate / ITP / HSE / ground condition / geotechnical（汇率/反倾销税/交期/发运/清关/滞期费/滞箱费/运费/材质证明/检验试验计划/健康安全环境/地基条件/岩土，第 54、81、2、6、7、30、34、5、67、49 期）、kickoff / stakeholder / daily stand-up / weekly review / milestone / progress payment / retrospective / lessons learned / minutes / deliverable / dashboard / governance（启动会/干系人/每日站会/周度评审/里程碑/进度款/复盘/经验教训/会议纪要/交付成果/看板/治理，第 36、34、77、23、48、81、64、55 期）",
+      "examples": [
+        {
+          "en": "Put every open risk in the register with one named owner and a review date — saying the project team will watch the exchange rate is a wish, not a mitigation.",
+          "zh": "把每条未关闭风险都登记进台账，写上一个具名责任人和复审日期：所谓「项目部会盯着汇率」只是一句愿望，不是缓解措施。",
+          "audio": "audio/ex/risk-register-1.mp3"
+        }
+      ],
+      "mnemonic": "risk（风险）加 register（登记册，动词 register 即登记）＝「把还没发生、但真会咬人的事一条条记下来盯着」。一句把红线钉住：「A risk without an owner and a review date is a wish, not a register.」再记「三段式描述 + 四选一应对 + 一条 trigger」：cause → event → impact，avoid / reduce / transfer / accept，触发即升级；以及 risk 与 issue 分表。串本期：「The rigging(本期) gets the steel into the air, the accessibility(本期) review gets everyone into the building, the shipping advice(本期) gets the buyer insured, the opening remarks(本期) get the room on our side, and the risk register(本期) keeps all four promises on one page.」发音 /rɪsk ˈredʒɪstə/，register 的 g 读 /dʒ/。",
+      "issue": 83,
+      "date": "2026-12-08",
+      "theme": "",
+      "gloss": "风险登记册；风险台账",
+      "category": "职场",
+      "audio": "audio/risk-register.mp3"
     }
   ]
 }
