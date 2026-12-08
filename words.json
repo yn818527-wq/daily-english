@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08",
-  "total": 415,
+  "updated": "2026-12-09",
+  "total": 420,
   "words": [
     {
       "word": "truss",
@@ -8401,6 +8401,106 @@
       "gloss": "风险登记册；风险台账",
       "category": "职场",
       "audio": "audio/risk-register.mp3"
+    },
+    {
+      "word": "steel grade",
+      "phonetic": "/stiːl ɡreɪd/",
+      "meaning": "steel grade 是钢材的「身份证」——一组代号，把化学成分、屈服强度、抗拉强度、伸长率、冲击韧性、交货状态一次性锁死，中文「钢号、牌号、钢材等级、材质」。红线口诀：「A steel grade is not a suggestion — it is the cheapest line item that can void a whole structure.」各体系对照：中国 GB/T 700 的 Q235B、GB/T 1591 的 Q355B / Q355C / Q355D（旧牌号 Q345）；欧洲 EN 10025 的 S235JR / S275 / S355J0 / S355J2 / S355K2；美国 ASTM A36、A572 Grade 50、A992；日本 JIS SS400 / SM490；印度 IS 2062 E250。代号怎么读：Q 取自屈服强度，Q355 名义屈服 355 MPa，但厚度超过 16 mm 后按分档折减（16~40 mm 约 345 MPa）；S 取自 structural；A36 的 36 是 36 ksi，约合 250 MPa；后缀 B / C / D / E 是质量等级与冲击温度（约 20 / 0 / -20 / -40 ℃），J0 / J2 / K2 是夏比冲击的温度与能量（J0 为 0 ℃ 27 J，J2 为 -20 ℃ 27 J，K2 为 -20 ℃ 40 J）。海外项目最常踩的坑：业主规格书写 S355，采购按 Q355B 报价，看着「等同」其实不等同——屈服随厚度分档不同、冲击温度不同、碳当量 Ceq 不同、Z 向性能（Z15 / Z25 / Z35 抗层状撕裂）不同、交货状态（热轧 AR / 正火 N / TMCP）也不同。红线二：「Equivalent is a claim, not a certificate — get it approved in writing before cutting.」材质代换必须走 material substitution 或 technical deviation 书面批准，写进 purchase order（第 368 期）与 mill certificate（材质证明，第 332 期）归档，ITP（第 241 期）里设 hold point 核证，必要时做 PMI 光谱复验。与往期连线：yield strength（屈服强度，第 341 期）、high-strength bolt（第 316 期）、slenderness ratio（长细比，第 401 期）、cutting list（下料清单，第 396 期）、NDT（无损检测，第 236 期）、WPS 与 fillet weld（角焊缝，第 386 期）、surface preparation（表面处理，第 381 期）。一词双场景：grade 单用是「等级、坡度、年级」，土建里 also 指「地面标高」（与 elevation 第 8 期交叉）；steel grade 专指材质牌号。发音 /stiːl ɡreɪd/，steel 是长音 /iː/，别与 still /stɪl/ 混；grade /ɡreɪd/ 与 grey 同韵；两词各一音节，短语主重音落在 grade。",
+      "collocation": "steel grade / material grade / grade / material specification / steel designation / equivalent grade / material substitution / technical deviation / concession request（钢号/材质等级/牌号/材质规格/钢材牌号/等同牌号/材质代换/技术偏离/让步申请）、Q235B / Q355B / Q355C / Q355D / Q390 / Q420 / S235JR / S275JR / S355J0 / S355J2 / S355K2 / ASTM A36 / A572 Grade 50 / A992 / SS400 / SM490 / IS 2062 E250（各体系牌号）、yield strength / tensile strength / elongation / Charpy impact test / impact temperature / carbon equivalent / Ceq / Z-quality / Z15 / Z25 / Z35 / lamellar tearing / delivery condition / as-rolled / normalized / TMCP / thickness range（屈服强度/抗拉强度/伸长率/夏比冲击/冲击温度/碳当量/Z 向性能/抗层状撕裂/交货状态/热轧/正火/热机械轧制/厚度分档）、GB/T 1591 / GB/T 700 / EN 10025 / ASTM A36 / EN 10204 3.1 / mill certificate / material test report / MTR / heat number / batch / traceability / PMI / positive material identification（标准/材质证明书/材质试验报告/炉号/批号/可追溯性/材质光谱复验，第 332 期）、cutting list / purchase order / bill of quantities / shop drawing / ITP / hold point / NDT / WPS / welding procedure / preheat / fillet weld / moment connection / building envelope（下料清单/采购订单/工程量清单/深化图/检验试验计划/停止点/无损检测/焊接工艺规程/预热/角焊缝/刚接/围护结构，第 396、368、289、103、241、236、386、376、407 期）",
+      "examples": [
+        {
+          "en": "Before we cut the first rafter, confirm the steel grade in writing — S355J2 and Q355B look equivalent on paper, but the Charpy test temperature and the thickness reduction of yield strength are not the same.",
+          "zh": "下第一根斜梁之前，先把钢号书面确认下来：S355J2 与 Q355B 纸面上看着等同，但冲击试验温度和屈服强度随厚度的折减并不是一回事。",
+          "audio": "audio/ex/steel-grade-1.mp3"
+        }
+      ],
+      "mnemonic": "grade 本义「等级、台阶」（同 gradual 一级一级），steel grade 就是钢材按强度与韧性分出的「台阶」。一句把红线钉住：「A grade is not a nickname — it is the specification you must prove with a mill certificate.」再记三个对照数：Q355 约等于 S355 约等于 A572 Gr.50，但冲击温度与厚度分档不等同；B / C / D 约为 20 / 0 / -20 ℃；J0 / J2 / K2 是 0 ℃ / -20 ℃ / -20 ℃ 且 K2 冲到 40 J。串本期：「The steel grade(本期) fixes what we buy, the design brief(本期) fixes why we build it, FORM E(本期) fixes what duty the buyer pays, PPE(本期) fixes who may enter the shop, and push back(本期) fixes what we refuse to sign.」发音 /stiːl ɡreɪd/，steel 是长音 /iː/，别读成 still。",
+      "issue": 84,
+      "date": "2026-12-09",
+      "theme": "",
+      "gloss": "钢号；钢材牌号",
+      "category": "钢结构",
+      "audio": "audio/steel-grade.mp3"
+    },
+    {
+      "word": "design brief",
+      "phonetic": "/dɪˈzaɪn briːf/",
+      "meaning": "业主或甲方在项目启动前交给设计方的书面文件，中文「设计任务书、设计纲要、设计要求书、方案任务书」，也叫 architectural brief / project brief / client's brief / design intent / statement of requirements；美标语境常叫 architectural program 或 space programme。红线口诀：「The design brief is the only document that can answer why we are building this — a floor plan only answers how.」一份能用的任务书至少写清：项目目标与 success criteria、功能与 space programme（房间名称、面积、净高、使用人数、相邻关系）、site constraints（用地红线、setback 退界、zoning 分区、地形、朝向）、budget 与 cost cap、programme 工期与 milestone、性能目标（U-value、fire rating、daylighting、accessibility、egress、声学与热工）、适用规范与标准、stakeholder 与审批流程、交付成果 deliverable 清单与 BIM / LOD 要求、运营维护假设，以及最重要的 assumptions 与 exclusions。为什么方案设计师最该较真：任务书里没写清的，后面全部变成 variation order（变更令，第 208 期）、scope creep（范围蔓延，第 370 期）与 revision（图纸升版，第 392 期）。红线二：「An unanswered question in the brief becomes a variation order on site.」五个动作：一是把每条假设逐条编号写成 assumption；二是把「业主口头说的」转成书面确认；三是列 exclusions 明确不做什么；四是每条要求都写成 verifiable 可验收的指标（不写「采光好」，写「窗地比与 U-value」）；五是 freeze 之后走 change control，任何修改留 transmittal 与 revision cloud。与往期图纸家族连线：design brief → concept / massing（体量，第 293 期）→ master plan（总图，第 253 期）→ site plan（第 288 期）→ floor plan（第 138 期）→ elevation（第 8 期）/ section（第 53 期）→ reflected ceiling plan（天花反射图，第 382 期）→ shop drawing（深化图，第 103 期）→ as-built drawing（竣工图，第 246 期）；specification（技术规格，第 48 期）、BOQ（工程量清单，第 289 期）、tender（招标，第 133 期）都由它派生；clash detection（碰撞检查，第 397 期）与 cutting list（第 396 期）是更下游的产物。一词三场景：brief 作形容词是「简短的」（a brief meeting，与 briefing 简报第 75 期同源）；作名词在法律里是「诉讼摘要」；动词 brief someone 是「向某人做简报」。设计语境专指任务书。发音 /dɪˈzaɪn briːf/，design 两音节重音在第二音节 /dɪˈzaɪn/，别读成 /ˈdezaɪn/；brief 是长音 /iː/；短语主重音落在 -sign。",
+      "collocation": "design brief / project brief / client's brief / architectural brief / design intent / statement of requirements / space programme / architectural program / brief workshop / brief sign-off（设计任务书/项目任务书/业主任务书/建筑任务书/设计意图/需求说明书/空间计划/建筑策划/任务书工作坊/任务书签认）、project objective / success criteria / functional requirement / room schedule / area schedule / gross floor area / GFA / net area / clear height / occupancy / headcount / circulation / adjacency / bubble diagram / stacking（项目目标/成功标准/功能要求/房间表/面积表/总建筑面积/净面积/净高/使用人数/人数/动线/相邻关系/气泡图/竖向叠合，第 262、87、220 期）、site constraint / boundary / setback / zoning / orientation / topography / ground condition / budget / cost cap / programme / milestone / phasing / handover（场地条件/红线/退界/分区/朝向/地形/地基条件/预算/造价上限/工期/分期/移交，第 173、297、159、115、58 期）、performance target / U-value / fire rating / daylighting / accessibility / egress / thermal / acoustic / sustainability / code / standard / specification / bill of quantities / tender / deliverable / BIM / LOD（性能目标/传热系数/耐火等级/采光/无障碍/疏散/热工/声学/可持续/规范/标准/技术规格/工程量清单/招标/交付成果/建筑信息模型/模型精细度，第 132、278、412、342、48、289、133、275 期）、assumption / exclusion / change control / freeze / revision / revision cloud / transmittal / variation order / scope creep / stakeholder / RACI / sign-off / minutes / kickoff（假设/除外/变更控制/冻结/升版/升版云线/发文/变更令/范围蔓延/干系人/职责矩阵/签认/纪要/启动会，第 392、208、370、170、184、320、179 期）",
+      "examples": [
+        {
+          "en": "Freeze the design brief before massing starts — every square metre the client adds later becomes a variation order, not a sketch.",
+          "zh": "在做体量之前先把设计任务书冻结：业主后面每加一平方米，都会变成一张变更令，而不是一笔草图。",
+          "audio": "audio/ex/design-brief-1.mp3"
+        }
+      ],
+      "mnemonic": "brief 本义「短」（拉丁 brevis），一份「把要求简短写清」的文件；可它管的是最长的一段时间——整个项目。一句把红线钉住：「A floor plan answers how; the design brief answers why.」再记五动作「编号 assumption → 口头转书面 → 写 exclusions → 要求可验收 → freeze 后走 change control」，并把 brief（任务书）/ briefing（第 75 期，简报）/ brief（简短的）三义分开。串本期：「The steel grade(本期) fixes what we buy, the design brief(本期) fixes why we build it, FORM E(本期) fixes what duty the buyer pays, PPE(本期) fixes who may enter the shop, and push back(本期) fixes what we refuse to sign.」发音 /dɪˈzaɪn briːf/，design 重音在 -sign。",
+      "issue": 84,
+      "date": "2026-12-09",
+      "theme": "",
+      "gloss": "设计任务书；设计纲要",
+      "category": "建筑设计",
+      "audio": "audio/design-brief.mp3"
+    },
+    {
+      "word": "FORM E",
+      "phonetic": "/ˌef əʊ ɑːr ˈem iː/",
+      "meaning": "出口到东盟十国时，由海关或贸促会签发的优惠原产地证书，中文「中国—东盟自贸区优惠原产地证」「FORM E 证书」「东盟证书」，英文 Form E / Certificate of Origin Form E / ACFTA Certificate of Origin / preferential CO，是普通 certificate of origin（一般原产地证，第 128 期）的「升级版」。红线口诀：「A general CO says where it was made; a FORM E says how much duty the buyer saves.」一般 CO 只证明原产国，用于清关、统计与 L/C 交单；FORM E 是享受 ACFTA 或 RCEP 协定税率（常常降到零）的凭证，直接落到 landed cost 与 gross margin（毛利，第 223 期）。与往期税负线正好成对照：一边是 anti-dumping duty（反倾销税，第 403 期）、tariff（关税，第 119 期）、HS code（第 109 期）、customs broker（报关行，第 408 期）按原产地加税或计税，另一边是 FORM E 按原产地减让——同一个 HS 编码，一张证书可能把税率从 10% 打到 0。红线二：「Origin is not where you shipped from — it is where the value was added.」核心规则五条：一是原产地标准，WO 完全获得、PE 完全原产、PSR 产品特定原产地规则，最常用 RVC 区域价值成分不低于 40% 或 CTH 税则归类改变（4 位级税号改变），要能拿出原材料成本明细算占比；二是直运规则 direct consignment，经第三国转运须有联运提单与海关监管证明，否则失效，与 transshipment（转运，第 159 期）连线；三是证书细节，发票号与日期、HS 编码（一般 6 位）、货描须与 commercial invoice（第 318 期）、packing list（第 59 期）逐项一致，第三方发票要勾选 third-party invoicing，一份证书对应一批货，签发日期通常不晚于 bill of lading（第 44 期）日期；四是有效期与补发，一般签发后一年内有效，装运后补发须标注 Issued Retroactively，遗失可出 certified true copy；五是目的地海关核查 verification，单证不符照样构成 discrepancy（不符点，第 333 期）或触发退证查询，L/C（第 39 期）项下须按 UCP 600 与 ISBP 审单。实操五查：查该 HS 编码是否在降税清单、查 RVC 是否达标并留成本明细、查直运与转运单证、查证书与发票箱单逐项一致、查签发机构与签章。东南亚项目里钢结构件、彩钢板、螺栓配件常混装，货描分项列清比笼统写 steel structures 更容易过审。易混：FORM E（东盟）与 FORM F（智利）、FORM P（巴基斯坦）、RCEP 证书、一般 CO、普惠制 FORM A 分工不同；与 pre-shipment inspection（装运前检验，第 378 期）分工「一个证产地、一个证质量」。发音按字母逐个念 /ˌef əʊ ɑːr ˈem iː/，同 FOB /ˌef əʊ ˈbiː/（第 104 期）、MOQ /ˌem əʊ ˈkjuː/（第 78 期）的读法；口语也说 Form E certificate，别把 FORM 当单词读成 /fɔːm/。",
+      "collocation": "FORM E / Form E / Certificate of Origin Form E / ACFTA / ASEAN-China FTA / preferential certificate of origin / preferential tariff / tariff concession / RCEP certificate / general CO / non-preferential CO（东盟证书/中国—东盟自贸区/优惠原产地证/协定税率/关税减让/区域全面经济伙伴关系协定证书/一般原产地证）、country of origin / origin criterion / WO / wholly obtained / PSR / product-specific rule / RVC / regional value content / 40% / CTH / change in tariff classification / tariff heading / de minimis / cumulation / direct consignment / transit / transshipment / through B/L（原产国/原产地标准/完全获得/产品特定规则/区域价值成分/税则归类改变/税目/微小含量/累积规则/直运/过境/转运/联运提单，第 159 期）、HS code / tariff line / duty rate / MFN rate / preferential rate / zero tariff / landed cost / customs value / anti-dumping duty / countervailing duty / gross margin / CIF / DDP / DAP / Incoterms（商品编码/税目/税率/最惠国税率/协定税率/零关税/落地成本/完税价格/反倾销税/反补贴税/毛利/到岸价/完税交货/目的地交货/贸易术语，第 109、119、403、223、114、279、123 期）、issuing authority / China Customs / CCPIT / chamber of commerce / stamp / signature / issued retroactively / certified true copy / validity / verification / discrepancy / UCP 600 / ISBP / letter of credit / documentary credit（签发机构/中国海关/贸促会/商会/印章/签字/后发证书/经证实的真实副本/有效期/核查/不符点/跟单信用证统一惯例/国际标准银行实务/信用证/跟单信用证，第 333、39 期）、commercial invoice / packing list / bill of lading / shipping advice / third-party invoice / notify party / consignee / certificate of origin / pre-shipment inspection / customs broker / customs clearance / delivery order / manifest（商业发票/装箱单/提单/装船通知/第三方发票/通知方/收货人/原产地证/装运前检验/报关行/清关/提货单/舱单，第 318、59、44、413、128、378、408、34、353、363 期）",
+      "examples": [
+        {
+          "en": "Send the FORM E with the documents — under ACFTA it takes this HS code from ten percent to zero, but only if the origin criterion and the invoice details match the bill of lading word for word.",
+          "zh": "把 FORM E 随单据一起寄出：在中国—东盟自贸协定下它能把这个 HS 编码的税率从 10% 降到零，但前提是原产地标准与发票细节和提单逐字一致。",
+          "audio": "audio/ex/form-e-1.mp3"
+        }
+      ],
+      "mnemonic": "FORM 是表格，E 是东盟这套协定的证书编号，和 FOB（第 104 期）、MOQ（第 78 期）一样是外贸「字母词」。一句把红线钉住：「A general CO proves the origin; a FORM E proves the saving.」再记三个数：RVC 不低于 40%、HS 前 6 位一致、直运规则不许第三国换货；并和 anti-dumping duty（第 81 期）成对记——「原产地既能加税，也能减税」。串本期：「The steel grade(本期) fixes what we buy, the design brief(本期) fixes why we build it, FORM E(本期) fixes what duty the buyer pays, PPE(本期) fixes who may enter the shop, and push back(本期) fixes what we refuse to sign.」发音逐字母 /ˌef əʊ ɑːr ˈem iː/，别当成一个单词读。",
+      "issue": 84,
+      "date": "2026-12-09",
+      "theme": "",
+      "gloss": "中国—东盟自贸区优惠原产地证（FORM E）",
+      "category": "外贸",
+      "audio": "audio/form-e.mp3"
+    },
+    {
+      "word": "personal protective equipment",
+      "phonetic": "/ˌpɜːsənl prəˈtektɪv ɪˈkwɪpmənt/",
+      "meaning": "作业人员与访客为防坠落、砸伤、割伤、飞溅、粉尘、噪声与化学品而穿戴的一整套装备，中文「个人防护装备、个人防护用品、劳保用品」，行业里几乎只说缩写 PPE。红线口诀：「PPE is the last line of defence, not the first — you cannot PPE your way out of a bad lift plan.」按 hierarchy of controls 控制层级排序：消除 → 替代 → 工程控制（护栏、exclusion zone 禁入区、machine guarding）→ 行政控制（permit to work、toolbox talk、safety induction）→ PPE 垫底；与 rigging（吊装索具，第 411 期）的 WLL、试吊、exclusion zone 直接呼应。钢结构厂与工地标配五件套：安全帽 hard hat（带下颌带 chin strap，受过一次冲击即报废）、防砸防穿刺安全鞋 safety boots（steel toe cap 与 puncture-resistant sole）、高可视反光服 hi-vis vest（EN ISO 20471 分级）、防割手套 cut-resistant gloves（搬钢板、挂 sling 与 wire rope 时防断丝扎手）、护目镜 safety glasses / goggles（切割、打磨、焊接飞溅）。按作业加配：高处作业用全身式安全带 full-body harness 加 lanyard 与 anchor point（与 scaffolding 第 73 期、catwalk 第 387 期、erection 第 27 期连线）；动火加 welding helmet 与阻燃服 FR clothing；车间噪声超过 85 dB 加 hearing protection；打磨与 surface preparation（第 381 期）加 respirator 防尘口罩。代表团验厂接待链：RSVP（第 325 期）确认人数与鞋码 → sign in 与 visitor log 登记 → visitor badge（访客证，第 409 期）明确可去区域 → safety induction（安全交底，第 165 期）与 safety briefing → 发放并试穿 PPE → escort（陪同，第 149 期）全程跟随 → factory tour（验厂，第 265 期）→ 归还登记。红线二：「A visitor in a suit still needs a helmet — a badge is permission, PPE is protection.」常见踩坑：只给客人一顶帽子不给护目镜与手套；高跟鞋、凉鞋不得进车间；长发、领带、宽松衣袖靠近旋转设备要收束；访客 PPE 应单独存放并定期检查有效期与卫生，别把过期安全帽发给客户。与往期连线：method statement（施工方案，第 323 期）、ITP（第 241 期）、HSE、near miss、trial assembly（预拼装，第 391 期）、showroom（展厅，第 239 期）。一词双场景：equipment 单用是「设备、器具」（与 crane 第 56 期等 plant 大型机械区分）；protective 也用于 protective coating（第 28 期 coating）；医疗语境的 PPE 与本词同义、同一套词，只是场景不同。别与 personal protection 泛称、safety equipment（含灭火器、护栏等设施）混。发音 /ˌpɜːsənl prəˈtektɪv ɪˈkwɪpmənt/，personal 重音在首 /ˈpɜːsənl/，protective 重音在 -tec-，equipment 重音在 -quip- /ɪˈkwɪpmənt/、词尾 -ment 弱读 /mənt/，别读成 /ˈekwɪpmənt/；口语一律说 PPE /ˌpiː piː ˈiː/。",
+      "collocation": "PPE / personal protective equipment / PPE issue / PPE register / PPE inspection / fit check / issue and return / last line of defence / hierarchy of controls（个人防护装备/发放/台账/检查/试穿适配/领用归还/最后一道防线/控制层级）、hard hat / safety helmet / chin strap / bump cap / safety boots / steel toe cap / puncture-resistant sole / hi-vis vest / high-visibility clothing / EN ISO 20471 / cut-resistant gloves / rigger gloves / safety glasses / goggles / face shield / welding helmet / auto-darkening / FR clothing / flame-resistant / hearing protection / ear plugs / ear muffs / respirator / dust mask（安全帽/下颌带/轻便帽/安全鞋/钢头/防穿刺鞋底/反光服/高可视服/防割手套/起重手套/护目镜/面屏/焊接面罩/自动变光/阻燃服/听力防护/耳塞/耳罩/呼吸防护/防尘口罩）、full-body harness / safety harness / lanyard / self-retracting lifeline / anchor point / fall arrest / work at height / scaffolding / catwalk / ladder / exclusion zone / barricade / toe board / handrail（全身式安全带/安全绳/速差自控器/锚点/防坠落/高处作业/脚手架/检修马道/梯子/禁入区/围栏/挡脚板/扶手，第 73、387、25、411 期）、toolbox talk / JSA / job safety analysis / permit to work / lift permit / HSE / safety induction / safety briefing / method statement / risk assessment / near miss / incident / signage / emergency assembly point / first aid（班前会/工作安全分析/作业许可/吊装许可/健康安全环境/安全交底/安全须知/施工方案/风险评估/未遂事件/事故/标识/应急集合点/急救，第 323、165、411 期）、visitor / visitor badge / visitor log / sign in / escort / delegation / factory tour / site visit / showroom / safety officer / PPE store / sizing / spare / expiry / replacement（访客/访客证/访客登记/签到/陪同/代表团/验厂/现场考察/展厅/安全员/劳保库/尺码/备品/有效期/更换，第 409、149、265、40、239 期）",
+      "examples": [
+        {
+          "en": "Issue the delegation full PPE before the factory tour — a visitor badge tells them where they may go, but only the helmet, boots and goggles keep them safe once they are in the shop.",
+          "zh": "验厂之前给代表团发齐整套劳保用品：访客证只说明他们能去哪儿，真正进了车间，靠的是安全帽、安全鞋和护目镜。",
+          "audio": "audio/ex/personal-protective-equipment-1.mp3"
+        }
+      ],
+      "mnemonic": "personal（个人的）+ protective（防护的）+ equipment（装备）＝「穿在一个人身上的那套防线」，缩写 PPE 可记成 Put Protection On Everyday。一句把红线钉住：「PPE is the last line of defence, not the first — fix the lift plan before you fix the helmet.」再记「五件套加三句加配」：帽、鞋、反光服、手套、护目镜；高处加 harness，动火加面罩，噪声加耳塞。接待链别漏：badge（第 409 期）是许可、induction（第 165 期）是培训、PPE 是装备、escort（第 149 期）是陪同。串本期：「The steel grade(本期) fixes what we buy, the design brief(本期) fixes why we build it, FORM E(本期) fixes what duty the buyer pays, PPE(本期) fixes who may enter the shop, and push back(本期) fixes what we refuse to sign.」发音 /ˌpɜːsənl prəˈtektɪv ɪˈkwɪpmənt/，equipment 重音落在 -quip-。",
+      "issue": 84,
+      "date": "2026-12-09",
+      "theme": "",
+      "gloss": "个人防护装备；劳保用品（PPE）",
+      "category": "客户接待",
+      "audio": "audio/personal-protective-equipment.mp3"
+    },
+    {
+      "word": "push back",
+      "phonetic": "/pʊʃ bæk/",
+      "meaning": "短语动词，中文「提出异议、婉拒、顶回去、不接受」，连写的名词 pushback 指「阻力、反对意见、反弹」。红线口诀：「Push back early, with a number and an alternative — silence reads as agreement.」海外项目里最该 push back 的四类要求：一是不合理工期，把 mobilization（进场动员，第 400 期）的 45 天压到 20 天，与 extension of time（工期顺延，第 218 期）、liquidated damages（违约金，第 221 期）、force majeure（不可抗力，第 88 期）连线；二是范围外工作，即 scope creep（第 370 期）与 variation order（第 208 期），红线「Yes to the change, no to doing it free」；三是材质或标准代换，与本期 steel grade 呼应——业主口头说「等同牌号」却不给书面批准；四是付款与单证风险，如 D/A 承兑交单、软条款 L/C（第 39 期）、或 telex release（电放，第 393 期）之前尾款未到账。怎么顶回去才不伤关系：五步「acknowledge → state the constraint with a number → give two options → put it in writing → keep the relationship」，句式如「We can do that, but it moves the completion date by three weeks — would you prefer Option A with a variation order, or Option B keeping the date and dropping that scope?」，与 counteroffer（还盘，第 49 期）、negotiation（谈判，第 55 期）、clarification（澄清，第 35 期）、escalation（升级上报，第 175 期）连线；结论落到 minutes（纪要，第 320 期）、action item（行动项，第 255 期）与 follow-up（跟进，第 25 期），别只留在口头。与「改期三兄弟」辨析（postpone 第 360 期收官过）：bring forward（第 350 期）是提前、postpone 是顺延、reschedule（第 330 期）是改期可前可后；push back 在工期语境也常作「把日期往后推」（We had to push the delivery back to March），此时与 postpone 近义，但更口语、且常带被外力所迫的意味。红线二：「Push back on a date is a schedule change; push back on a request is a stance — know which one you mean.」名词用法：get pushback from the client、There was some pushback on the new spec；与 resistance、objection、backlash 分工——pushback 最口语中性，objection 最正式（书面异议），backlash 最强烈（舆论反弹）。一词三场景：物理「推回」、竞争或军事「击退」、职场「提出异议」。别与 push（催促，push the supplier 催货）、push forward（推进）、back down（让步退缩，正好反义）混。发音 /pʊʃ bæk/，push 是短音 /ʊ/（同 put，别读成 /puːʃ/），短语动词重音常落在 back；名词 pushback 连写、重音在首 /ˈpʊʃbæk/。",
+      "collocation": "push back / push back on something / push back against a request / politely push back / pushback / get pushback / meet with pushback / raise an objection / take a stance / stand your ground / not sign off（提出异议/对某事提异议/婉拒/遭到反对/提出书面异议/坚持立场/不签认）、acknowledge / I see the point / state the constraint / with a number / give two options / Option A or Option B / in writing / put it in the minutes / keep the relationship / diplomatic / firm but polite / no surprises（先认可/说明约束/带上数字/给两个选项/落到书面/写进纪要/维护关系/有分寸/坚定而礼貌/别搞突袭）、unreasonable deadline / compressed programme / acceleration / extension of time / liquidated damages / force majeure / mobilization / commencement date / milestone / lead time / critical path（不合理工期/压缩工期/赶工/工期顺延/违约金/不可抗力/进场动员/开工日/里程碑/交期/关键路径，第 218、221、88、400、115、9 期）、scope creep / variation order / change control / out of scope / at no cost / extra work / concession / technical deviation / material substitution / equivalent grade / written approval（范围蔓延/变更令/变更控制/范围外/免费/额外工作/让步/技术偏离/材质代换/等同牌号/书面批准，第 370、208 期）、payment terms / D/A / documents against acceptance / soft clause / letter of credit / telex release / balance payment / counteroffer / negotiation / clarification / escalation / minutes / action item / follow-up / consensus / buy-in（付款条件/承兑交单/软条款/信用证/电放/尾款/还盘/谈判/澄清/升级上报/会议纪要/行动项/跟进/共识/认同，第 254、39、393、49、55、35、175、320、255、25、145、285 期）",
+      "examples": [
+        {
+          "en": "We need to push back on the twenty-day mobilization window — with the steel grade approval and the mill certificates still open, forty-five days is the earliest date we can defend in writing.",
+          "zh": "二十天进场期我们必须提出异议：钢号批准和材质证明书都还没落实，四十五天是我们能书面承诺的最早日期。",
+          "audio": "audio/ex/push-back-1.mp3"
+        }
+      ],
+      "mnemonic": "push（推）加 back（回去）＝「把对方递过来的要求轻轻推回去」，不是吵架，是把约束摆上桌。一句把红线钉住：「Push back early, with a number and an alternative — silence reads as agreement.」再记五步「认可 → 带数字说约束 → 给 A / B 两个选项 → 落到纪要 → 不伤关系」，以及两组反义：push back（顶回去）对 back down（让步缩回）、push back on a date（顺延工期）对 push back on a request（表明立场）。串本期：「The steel grade(本期) fixes what we buy, the design brief(本期) fixes why we build it, FORM E(本期) fixes what duty the buyer pays, PPE(本期) fixes who may enter the shop, and push back(本期) fixes what we refuse to sign.」发音 /pʊʃ bæk/，push 是短音 /ʊ/，别读成 /puːʃ/。",
+      "issue": 84,
+      "date": "2026-12-09",
+      "theme": "",
+      "gloss": "提出异议；婉拒；顶回去",
+      "category": "职场",
+      "audio": "audio/push-back.mp3"
     }
   ]
 }

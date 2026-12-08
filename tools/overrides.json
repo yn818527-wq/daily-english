@@ -1659,5 +1659,25 @@
   "risk register": {
     "gloss": "风险登记册；风险台账",
     "category": "职场"
+  },
+  "steel grade": {
+    "gloss": "钢号；钢材牌号",
+    "category": "钢结构"
+  },
+  "design brief": {
+    "gloss": "设计任务书；设计纲要",
+    "category": "建筑设计"
+  },
+  "form e": {
+    "gloss": "中国—东盟自贸区优惠原产地证（FORM E）",
+    "category": "外贸"
+  },
+  "personal protective equipment": {
+    "gloss": "个人防护装备；劳保用品（PPE）",
+    "category": "客户接待"
+  },
+  "push back": {
+    "gloss": "提出异议；婉拒；顶回去",
+    "category": "职场"
   }
 }
