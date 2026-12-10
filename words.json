@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09",
-  "total": 420,
+  "updated": "2026-12-10",
+  "total": 425,
   "words": [
     {
       "word": "truss",
@@ -8501,6 +8501,106 @@
       "gloss": "提出异议；婉拒；顶回去",
       "category": "职场",
       "audio": "audio/push-back.mp3"
+    },
+    {
+      "word": "butt weld",
+      "phonetic": "/bʌt weld/",
+      "meaning": "两块钢板或构件端面相对、在同一平面内焊成一体的焊缝，中文「对接焊缝、坡口焊、对焊、对接焊」，也写作 butt joint weld / groove weld，与 fillet weld（角焊缝，第 386 期）并列为钢结构两大焊缝。红线口诀：「A fillet weld carries shear beautifully and moment badly; a butt weld carries the full load — but only if the penetration is complete.」五个专业点必须清楚：一是坡口 groove / bevel，薄板用 I 形、中厚板用 V 形或单边 V、厚板用 U 形与 X 形双边坡口，配套坡口角度、钝边 root face、根部间隙 root gap；二是熔透程度，CJP 全熔透 complete joint penetration 才能按「与母材等强」设计，PJP 部分熔透必须按有效焊缝厚度折减，红线二「Full penetration is not a look — it is a test result」；三是根部工艺，背面清根 back gouging、碳弧气刨、封底焊 backing weld、陶瓷或钢垫板 backing bar、引弧板与收弧板 run-on / run-off tab；四是检验链，VT 外观 → MT / PT 表面 → UT 超声与 RT 射线（NDT 第 236 期），在 ITP（第 241 期）里设 hold point，焊前核 WPS 焊接工艺规程、WPQR 工艺评定与焊工资格，厚板还要控 preheat 预热、层间温度与 PWHT 焊后热处理；五是典型缺陷，未焊透 lack of penetration、未熔合 lack of fusion、夹渣、气孔、咬边 undercut、错边 misalignment、冷裂纹与氢致裂纹，后者与 steel grade（第 416 期）的碳当量 Ceq 和 Z 向性能直接相关。应用场景：梁翼缘与腹板的工厂拼接、柱节段工地对接、大跨度梁 splice（第 81 期）、钢管相贯口、罐体纵环缝；与 moment connection（第 376 期）呼应——梁柱刚接的翼缘用全熔透坡口焊，腹板常用角焊缝或 high-strength bolt（第 316 期）。往期连线：weld（第 31 期）、gusset（第 16 期）、base plate（第 106 期）、shop drawing（第 103 期）、trial assembly（第 391 期）、cutting list（第 396 期）、mill certificate（第 332 期）、surface preparation（第 381 期）、coating（第 136 期）。一词双场景：butt 作名词是「 butt 臀部、烟蒂」，作动词 butt against 是「顶住、平接」，短语 butt in 是「插嘴」；工程里 butt joint 指对接接头，别与 lap joint 搭接、tee joint 丁字接头、buttress 扶壁混。发音 /bʌt weld/，butt 是短音 /ʌ/（同 but、cut，别读成 /buːt/），weld 单音节 /weld/，别与 well /wel/ 混；两词各一音节，短语主重音落在 butt。",
+      "collocation": "butt weld / butt joint / groove weld / full penetration weld / CJP / complete joint penetration / PJP / partial joint penetration / square butt weld / single-V / double-V / single-U / double-U bevel（对接焊缝/对接接头/坡口焊缝/全熔透焊缝/全熔透/部分熔透/I 形坡口/单 V/双 V/单 U/双 U 坡口）、groove angle / bevel angle / root face / root gap / root opening / land / back gouging / carbon arc gouging / back weld / backing bar / ceramic backing / run-on tab / run-off tab（坡口角度/钝边/根部间隙/根部/背面清根/碳弧气刨/封底焊/垫板/陶瓷衬垫/引弧板/收弧板）、WPS / welding procedure specification / WPQR / welder qualification / preheat / interpass temperature / PWHT / post-weld heat treatment / heat input / welding sequence / distortion control（焊接工艺规程/工艺评定/焊工资格/预热/层间温度/焊后热处理/热输入/焊接顺序/变形控制）、NDT / VT / visual testing / MT / magnetic particle / PT / penetrant / UT / ultrasonic / RT / radiographic / hold point / ITP / acceptance criteria / defect / lack of fusion / lack of penetration / slag inclusion / porosity / undercut / crack / hydrogen-induced cracking / misalignment（无损检测/外观/磁粉/渗透/超声/射线/停止点/检验试验计划/验收准则/缺陷/未熔合/未焊透/夹渣/气孔/咬边/裂纹/氢致裂纹/错边，第 236、241、416 期）、flange splice / web splice / beam-to-column connection / moment connection / erection joint / site weld / shop weld / fillet weld / high-strength bolt / equivalent strength / steel grade / mill certificate / trial assembly（翼缘拼接/腹板拼接/梁柱连接/刚接/安装接头/工地焊/厂内焊/角焊缝/高强螺栓/等强/钢号/材质证明/预拼装，第 376、316、416、332、391 期）",
+      "examples": [
+        {
+          "en": "Use a complete-penetration butt weld on the beam flange splice and call the NDT hold point before any primer goes on — a fillet weld here would never pass the moment connection check.",
+          "zh": "梁翼缘拼接要用全熔透对接焊缝，并在涂底漆之前报验无损检测停止点：这里若用角焊缝，刚接节点的验算根本过不了。",
+          "audio": "audio/ex/butt-weld-1.mp3"
+        }
+      ],
+      "mnemonic": "butt 就是「端面对端面顶在一起」，fillet 是「往角缝里填」——一个把两根构件变成一根，一个只是把两块板搭住。一句把红线钉住：「A fillet weld fills a corner; a butt weld becomes the member.」再记三件事：CJP 全熔透才等强、坡口加清根加垫板决定根部质量、UT / RT 是唯一能证明熔透的手段；并把它和本期串起来：「The butt weld holds the member together, the exploded view shows how it goes together, the flat rack gets it there, the point of contact keeps the client with us, and the lessons learned make the next one cheaper.」发音 /bʌt weld/，butt 短音 /ʌ/，别读成 /buːt/。",
+      "issue": 85,
+      "date": "2026-12-10",
+      "theme": "",
+      "gloss": "对接焊缝；坡口焊缝",
+      "category": "钢结构",
+      "audio": "audio/butt-weld.mp3"
+    },
+    {
+      "word": "exploded view",
+      "phonetic": "/ɪkˈspləʊdɪd vjuː/",
+      "meaning": "把装配体各零件沿装配轴线拉开、按装配顺序排布、彼此仍保留投影对应关系的轴测图，中文「分解图、爆炸图、装配分解图、爆炸轴测图」，英文 exploded axonometric / exploded isometric / assembly exploded view / disassembled view。红线口诀：「An exploded view is not a picture — it is an assembly sequence you can read.」为什么做模块化产品库与标准化安置房的人最该用：一张图同时回答三件事——有哪些零件（对应 BOM 与 part number）、按什么顺序装（sequence 与方向箭头）、装完长什么样（与 rendering 第 38 期、perspective 第 273 期对读）。典型场景：营地单元的 kit of parts 构件套件、连接节点里螺栓垫片套筒的先后、围护 sandwich panel（第 126 期）的分层构造、clash detection（第 397 期）之后的净空说明、发运包装与现场 erection（第 27 期）交底、售后备件手册。红线二：「Every part that floats must have a home — an orphan in an exploded view is a missing line in the BOM.」画法五条：一是统一轴测方向与比例，isometric 30 度或 axonometric，不要混进透视；二是零件沿同一条装配轴依次拉开，别四散乱飞；三是加虚线引导线 centre line 与箭头标明装配方向；四是每件用 balloon / callout 编号，与 BOM 一一对应；五是留一个 assembled 总装小图作参照。与往期图纸家族连线：design brief（第 417 期）→ massing（第 293 期）→ floor plan（第 138 期）→ section（第 53 期）→ shop drawing（第 103 期）→ exploded view → cutting list（第 396 期）→ trial assembly（第 391 期）→ as-built drawing（第 246 期）；与 mock-up（第 308 期，实体样板）、module（第 317 期，模块）、prefabricate（第 66 期，预制）、revision（第 392 期，升版）、specification（第 48 期，技术规格）分工。一词双场景：explode 也指「爆炸、暴增」（costs explode、population explode），工程图语境专指「分解拉开」；view 单用是「视图、视角、看法」，与 plan / elevation / section 同族。别与 section（剖切，切掉一半看内部）、cutaway（局部剖开）、assembly drawing（总装图，零件不拉开）、BOM（纯文字物料表）混。发音 /ɪkˈspləʊdɪd vjuː/，exploded 三音节重音在 -plod- /ɪkˈspləʊdɪd/，词尾 -ed 读 /ɪd/；view /vjuː/ 与 few、new 同韵，别读成 /wuː/；短语主重音落在 -plod-。",
+      "collocation": "exploded view / exploded axonometric / exploded isometric / exploded assembly drawing / disassembled view / assembly sequence / part number / balloon / callout / BOM / bill of materials / legend（分解图/分解轴测/分解等轴测/装配分解图/拆装视图/装配顺序/零件号/气泡编号/引出标注/物料表/图例）、kit of parts / module / modular unit / prefabricate / DfMA / design for manufacture and assembly / standard detail / typical detail / connection detail / node / fixing / bolt / washer / sleeve / bracket / cleat / gasket（构件套件/模块/模块单元/预制/面向制造与装配的设计/标准节点/通用大样/连接大样/节点/连接件/螺栓/垫圈/套筒/托架/连接板/密封垫，第 317、66 期）、centre line / leader line / assembly arrow / direction arrow / alignment / exploded distance / assembled reference / isometric / axonometric / scale / callout number（中心线/引导线/装配箭头/方向箭头/对位/拉开距离/总装参照/等轴测/轴测/比例/引出编号）、rendering / perspective / massing / floor plan / section / elevation / shop drawing / cutting list / trial assembly / as-built drawing / revision / clash detection / mock-up / showroom / brochure（效果图/透视图/体量/平面图/剖面图/立面图/深化图/下料清单/预拼装/竣工图/升版/碰撞检查/样板/展厅/宣传册，第 38、273、293、138、53、103、396、391、246、392、397、308、239、124 期）、sandwich panel / cladding / building envelope / insulation / vapour barrier / panel / cassette / erection / site assembly / installation manual / spare parts / maintenance（夹芯板/围护板/围护结构/保温/隔汽层/板/板单元/吊装/现场装配/安装手册/备件/维护，第 126、47、407、27 期）",
+      "examples": [
+        {
+          "en": "Send the client the exploded view of the wall cassette, not just the rendering — it shows the panel, the insulation, the fixings and the exact order they go on site.",
+          "zh": "给客户发墙板单元的分解图，别只发效果图：它能看清面板、保温、连接件，以及现场安装的先后顺序。",
+          "audio": "audio/ex/exploded-view-1.mp3"
+        }
+      ],
+      "mnemonic": "explode 本义「炸开」，把装配体「炸开但不炸散」——零件沿轴线分开、彼此仍对得上。一句把红线钉住：「An exploded view is an assembly sequence you can read, not a picture you can hang.」再记五条画法「同轴测 → 沿一条轴拉开 → 引导线与箭头 → 编号对 BOM → 留总装参照」，以及一条红线「Every floating part needs a number and a home」。串本期：「The butt weld holds the member together, the exploded view shows how it goes together, the flat rack gets it there, the point of contact keeps the client with us, and the lessons learned make the next one cheaper.」发音 /ɪkˈspləʊdɪd vjuː/，重音在 -plod-，词尾 -ed 读 /ɪd/。",
+      "issue": 85,
+      "date": "2026-12-10",
+      "theme": "",
+      "gloss": "分解图；爆炸图；装配分解轴测图",
+      "category": "建筑设计",
+      "audio": "audio/exploded-view.mp3"
+    },
+    {
+      "word": "flat rack",
+      "phonetic": "/flæt ræk/",
+      "meaning": "没有侧壁与顶板、只有底板加两端可折叠或固定端框的超限货专用集装箱，中文「框架箱、平板箱、板架箱」，常见 20FR / 40FR，与 open top container 开顶箱、platform container 平台箱同属特种箱 special equipment。红线口诀：「A flat rack is not a cheap container — it is a piece of the cargo securing plan.」钢结构出口为什么离不开它：H 型钢、箱形柱、大跨度桁架、成捆檩条与模块单元常常超长超宽超高，装不进普通 FCL（第 188 期）干箱；改走 break bulk 件杂货又要反复吊装，货损与船期都不可控，flat rack 能保住班轮与多式联运的优势。核心概念：OOG 或 out of gauge 超限货，分超宽 OW、超长 OL、超高 OH；OOG surcharge 与 surcharge（第 154 期）、配载 stowage、甲板 on-deck 与舱内 under-deck、箱底集中载荷 point load 与 weight distribution、绑扎 lashing 与 securing（chains、wire rope、turnbuckle、lashing point）、垫木 dunnage（第 304 期）与防滑、seaworthy packing 出口包装、重心 CG 与吊点 lifting point、防雨布 tarpaulin 与防锈、端框折叠回空。红线二：「Out of gauge is a booking problem; out of balance is a stability problem.」订舱五件事：一是早报准确尺寸、重量与重心，在 booking note（第 194 期）注明 flat rack 与 OOG 及件数；二是确认船公司接受 OOG，以及目的港 wharf（第 222 期）、berth（第 199 期）的吊装与堆存能力；三是出 cargo securing plan 与绑扎计算，绑扎点不许直接焊在构件母材上；四是 packing list（第 59 期）、shipping mark（第 283 期）、commercial invoice（第 318 期）按件列清，VGM（第 343 期）如实申报；五是 cargo insurance（第 383 期）覆盖甲板货与锈损，并按 FOB（第 104 期）、CIF（第 114 期）、DAP（第 279 期）写清谁负责绑扎与投保。往期连线：freight forwarder（第 309 期）、customs broker（第 408 期）、bill of lading（第 44 期）、manifest（第 363 期）、shipping advice（第 413 期）、demurrage（第 148 期）与 detention（第 169 期，超期用箱）、lead time（第 9 期）、Incoterms（第 123 期）。易混：flat rack 有端框、无侧墙无顶；open top 有侧墙但顶可开，适合单纯超高件；platform 只有底板没有端框；LCL（第 373 期）拼箱与 CFS（第 183 期）针对小票货，别混。发音 /flæt ræk/，flat 短音 /æ/（同 cat，别读成 /fleɪt/），rack /ræk/ 与 flat 同韵，两词各一音节，短语主重音落在 flat；口语说 twenty-foot flat rack 或 forty FR。",
+      "collocation": "flat rack / flat rack container / FR / 20FR / 40FR / open top container / platform container / special equipment / OOG / out of gauge / over-width / over-length / over-height / break bulk / project cargo / heavy lift（框架箱/框架集装箱/框架箱代号/20 尺框架箱/40 尺框架箱/开顶箱/平台箱/特种箱/超限货/超宽/超长/超高/件杂货/项目货/重大件）、OOG surcharge / heavy lift charge / surcharge / stowage / on-deck / under-deck / deck cargo / stowage plan / bay plan / vessel stability / point load / weight distribution / axle load / centre of gravity / CG（超限附加费/重吊费/附加费/配载/甲板/舱内/甲板货/配载图/贝位图/船舶稳性/集中载荷/重量分布/轴荷/重心）、lashing / securing / cargo securing plan / lashing calculation / chain / wire rope / turnbuckle / lashing point / dunnage / timber / anti-slip mat / chock / wedge / seaworthy packing / export packing / tarpaulin / rust prevention / lifting point / spreader（绑扎/加固/绑扎方案/绑扎计算/链条/钢丝绳/花篮螺栓/绑扎点/垫木/木材/防滑垫/楔块/出口海运包装/防雨布/防锈/吊点/吊具，第 304 期）、booking note / space / carrier acceptance / VGM / packing list / shipping mark / commercial invoice / bill of lading / manifest / shipping advice / cargo insurance / FOB / CIF / DAP / Incoterms / demurrage / detention / wharf / berth / freight forwarder / customs broker（订舱单/舱位/船公司接受/核实总重/装箱单/唛头/商业发票/提单/舱单/装船通知/货运险/贸易术语/滞期/滞箱/码头/泊位/货代/报关行，第 194、343、59、283、318、44、363、413、383、104、114、279、123、148、169、222、199、309、408 期）、steel column / H-beam / box column / truss / purlin bundle / module / trial assembly / cutting list / shipping mark / packing list / factory tour（钢柱/H 型钢/箱形柱/桁架/檩条捆/模块/预拼装/下料清单/唛头/装箱单/验厂，第 391、396、265 期）",
+      "examples": [
+        {
+          "en": "Book a forty-foot flat rack for the twelve-metre columns and send the lashing plan with the booking note — if the width is out of gauge, the carrier needs it before stowage, not at the gate.",
+          "zh": "这十二米长的柱子要订四十英尺框架箱，绑扎方案随订舱单一起发：宽度一旦超限，船公司要在配载前就知道，而不是等货到闸口。",
+          "audio": "audio/ex/flat-rack-1.mp3"
+        }
+      ],
+      "mnemonic": "flat（平的）加 rack（架子）＝「一块底板加两头架子的平板箱」，专治普通干箱装不下的钢构件。一句把红线钉住：「A flat rack is not a cheap container — it is a piece of the cargo securing plan.」再记三组对照「flat rack 无侧无顶 / open top 有侧无顶 / platform 只有底板」，以及五个动作「早报 OOG 尺寸与重心 → 确认船公司与码头能力 → 出绑扎计算 → 单证与 VGM 如实报 → 保险覆盖甲板货」。串本期：「The butt weld holds the member together, the exploded view shows how it goes together, the flat rack gets it there, the point of contact keeps the client with us, and the lessons learned make the next one cheaper.」发音 /flæt ræk/，两词同韵短音 /æ/。",
+      "issue": 85,
+      "date": "2026-12-10",
+      "theme": "",
+      "gloss": "框架集装箱；平板箱；板架箱",
+      "category": "外贸",
+      "audio": "audio/flat-rack.mp3"
+    },
+    {
+      "word": "point of contact",
+      "phonetic": "/pɔɪnt əv ˈkɒntækt/",
+      "meaning": "一个项目、一次来访或一个客户对外指定的唯一沟通窗口，中文「对接人、联络人、联系人、对接窗口、接口人」，行业里几乎只说缩写 POC，也说 main contact / primary contact / single point of contact / SPOC / focal point / contact person。红线口诀：「One delegation, one name, one channel — a visitor should never have to guess who to call.」为什么接待场景必须先定：业主代表团从签证、航班、itinerary（第 5 期）到 RSVP（第 325 期）、visitor badge（第 409 期）、factory tour（第 265 期）、escort（第 149 期），会同时和商务、技术、HSE、司机、interpreter（第 290 期）打十几次交道；没有 POC 就会出现「三个人各改一版行程」「客户到门口没人接」「技术答应了商务不知道」三类事故。POC 的四件事：一是唯一对外发信人，并明确 backup POC、工作时间与时区；二是所有变更落到 minutes（第 320 期）与 action item（第 255 期），群里口头承诺由 POC 复述确认；三是把内部 liaison（第 94 期，跨部门协调）与对外 POC 分开，前者对内拉资源、后者对外发一个声音；四是接待结束把跟进落到 follow-up（第 25 期）与 heads-up（第 340 期），别让关系断在机场。红线二：「A POC is not the person who does everything — it is the person who knows who does everything.」与 escort（现场陪同）、interpreter（语言）、stakeholder（第 170 期，干系人）、RACI（第 184 期，职责矩阵）分工：POC 是通信地址，RACI 是责任分工；也别与单证上的 consignee 收货人、notify party 通知方这类「联系人」混。常见句式：Please direct all questions to our POC、Who is the point of contact on the client side、name a single POC for the site visit、keep the POC in the loop。往期连线：agenda（第 20 期）、welcome kit（第 259 期）、name badge（第 339 期）、business card（第 329 期）、opening remarks（第 414 期）、courtesy call（第 404 期）、signing ceremony（第 399 期）、delegation（第 144 期）、dress code（第 270 期）、accommodation（第 50 期）、pick-up（第 19 期）、site visit（第 40 期）、showroom（第 239 期）。一词双场景：point 是「点」，contact 是「接触、联系」，合起来「信息交汇的那一个点」；contact 单用也指「联系人」或「接触」，动词 contact someone 是「联系某人」，短语 in contact with 是「保持联络」。发音 /pɔɪnt əv ˈkɒntækt/，point 双元音 /ɔɪ/（同 oil），of 弱读 /əv/，contact 作名词重音在首 /ˈkɒntækt/（作动词常读 /kənˈtækt/，名动重音不同，与 record、present 同类）；短语主重音落在 CON-，口语一律说 POC /ˌpiː əʊ ˈsiː/。",
+      "collocation": "point of contact / POC / main contact / primary contact / single point of contact / SPOC / focal point / contact person / designated contact / named contact / go-to person / backup POC / deputy / counterpart（对接人/缩写/主要联系人/首要联系人/单一窗口/单点联系人/联络窗口/联系人/指定联系人/具名联系人/找得到的人/备用对接人/副手/对方对口人）、direct all questions to / channel / one name one channel / keep someone in the loop / loop in / cc / reply all / single channel / written confirmation / recap / recirculate / confirm in writing / no surprises（所有问题转给/渠道/一人一窗口/让某人知悉/拉进沟通圈/抄送/回复全部/单一渠道/书面确认/会后小结/重新发一轮/书面确认/别搞突袭）、itinerary / RSVP / agenda / minutes / action item / follow-up / heads-up / touch base / liaison / stakeholder / RACI / escalation / briefing / kickoff / handover（行程/回复邀约/议程/纪要/行动项/跟进/提前告知/碰个头/内部联络/干系人/职责矩阵/升级上报/简报/启动会/交接，第 5、325、20、320、255、25、340、244、94、170、184、175、179、58 期）、visitor badge / name badge / business card / escort / interpreter / delegation / factory tour / site visit / showroom / welcome kit / opening remarks / sign off / protocol / etiquette / courtesy call / signing ceremony（访客证/姓名牌/名片/陪同/翻译/代表团/验厂/现场考察/展厅/接待资料袋/开场致辞/签认/礼宾/礼仪/礼节性拜访/签约仪式，第 409、339、329、149、290、144、265、40、239、259、414、79、110、404、399 期）、consignee / notify party / applicant / beneficiary / contact details / mobile / WhatsApp / time zone / working hours / availability / out of office（收货人/通知方/申请人/受益人/联系方式/手机/即时通讯/时区/工作时间/在岗情况/外出自动回复）",
+      "examples": [
+        {
+          "en": "Name one point of contact for the delegation and put the mobile number in the itinerary — the agenda, the visitor badges and the factory tour all run through that single channel.",
+          "zh": "给代表团指定一位对接人，并把手机号写进行程表：议程、访客证和验厂参观都走这一个窗口。",
+          "audio": "audio/ex/point-of-contact-1.mp3"
+        }
+      ],
+      "mnemonic": "point（点）加 of contact（接触）＝「所有信息交汇的那一个点」，缩写 POC 可玩笑记成 Please Only Contact，只联系这一个人。一句把红线钉住：「One delegation, one name, one channel — a visitor should never have to guess who to call.」再记「一主一备、变更进纪要、对内 liaison 对外 POC、结束落 follow-up」，并分清 POC 是通信地址、RACI（第 184 期）是责任分工。串本期：「The butt weld holds the member together, the exploded view shows how it goes together, the flat rack gets it there, the point of contact keeps the client with us, and the lessons learned make the next one cheaper.」发音 /pɔɪnt əv ˈkɒntækt/，contact 名词重音在首，动词才后移。",
+      "issue": 85,
+      "date": "2026-12-10",
+      "theme": "",
+      "gloss": "对接人；联络窗口（POC）",
+      "category": "客户接待",
+      "audio": "audio/point-of-contact.mp3"
+    },
+    {
+      "word": "lessons learned",
+      "phonetic": "/ˈlesnz lɜːnd/",
+      "meaning": "项目或阶段结束后，把「发生了什么、为什么、下次怎么改」整理成可复用条目并真正写进流程的成果，中文「经验教训、复盘沉淀、经验反馈、教训总结」，英式也拼 lessons learnt，单数 lesson learned，近义 knowledge capture / post-project review / after-action review。红线口诀：「A lesson is not learned until it changes the next template.」与 retrospective（第 405 期，复盘会）分工：retrospective 是一场会、对着人和过程、产出 action item（第 255 期）；lessons learned 是沉淀下来的条目、对着模板与标准、进知识库与产品库——会开完不改模板，就等于没学。为什么对模块化产品库与标准化安置房最值钱：一个项目的节点返工、材质代换、绑扎整改、清关卡壳，只要写进 standard detail、cutting list（第 396 期）模板、checklist 与 SOP，下一个项目直接少踩一次；它能对上 design brief（第 417 期）的 assumptions、risk register（第 415 期）的 trigger，也解释 variation order（第 208 期）与 scope creep（第 370 期）的成因。好条目的四要素：一是事实与背景，哪个项目、哪个节点、什么条件；二是根因而非现象，不写「沟通不畅」，写「材质代换未走书面批准」；三是可执行的改法，改哪份模板、加哪个 check、谁负责；四是验证方式，下个项目哪个指标会变。红线二：「A lesson without an owner and a template is a story, not a control.」落点五处：standard detail 标准节点、checklist 与 ITP（第 241 期）检验点、SOP 与 method statement（第 323 期）、quotation（第 4 期）与 bill of quantities（第 289 期）模板、kickoff（第 179 期）必讲清单与 onboarding（第 150 期）教材。往期连线：daily stand-up（第 385 期）、minutes（第 320 期）、wrap up（第 365 期）、appraisal（第 125 期）、mentorship（第 245 期）、offboarding（第 410 期，离职前最该做的一次知识移交）、revision（第 392 期）、consensus（第 145 期）、buy-in（第 285 期）。易混：best practice 是「别人验证过的好做法」，lessons learned 含正反两面且必须带「下次改什么」；feedback 是即时反馈，feedback form 是表单。别写成 lesson learned 单数当集合用，也别把 -s 漏掉，惯用复数 lessons learned。发音 /ˈlesnz lɜːnd/，lessons 两音节 /ˈlesnz/、词尾 -s 读 /z/，learned 此处读 /lɜːnd/，英式 learnt /lɜːnt/，别在词尾再拖一个 /ɪd/；短语主重音落在 LES-。",
+      "collocation": "lessons learned / lessons learnt / lesson learned / knowledge capture / post-project review / after-action review / debrief / post-mortem / learning log / lessons learned register / lessons learned database / knowledge base / best practice（经验教训/英式拼法/单条教训/知识沉淀/项目后评审/行动后复盘/任务后讲评/事后剖析/学习日志/经验台账/经验库/知识库/最佳实践）、retrospective / daily stand-up / sprint review / blameless / root cause / five whys / fishbone / trigger / cause / impact / mitigation / owner / due date / action item / close-out report（复盘会/每日站会/迭代评审/不追责/根因/五问/鱼骨图/触发条件/成因/影响/缓解措施/负责人/截止日/行动项/收尾报告，第 405、385、255、415 期）、standard detail / typical detail / template / checklist / SOP / standard operating procedure / method statement / ITP / hold point / specification / design brief / assumption / revision / cutting list / bill of quantities / quotation / module / product library（标准节点/通用大样/模板/检查表/标准作业流程/施工方案/检验试验计划/停止点/技术规格/设计任务书/假设/升版/下料清单/工程量清单/报价/模块/产品库，第 323、241、48、417、392、396、289、4、317 期）、embed / institutionalise / feed back into / update the template / close the loop / repeat mistake / avoid rework / continuous improvement / onboarding / mentorship / offboarding / handover / shift handover / work-life balance（固化进制度/反馈进流程/更新模板/闭环/重犯/避免返工/持续改进/入职培训/带教/离职交接/交接/交接班，第 150、245、410、58、390、380 期）、variation order / scope creep / discrepancy / claim / rework / NDT / mill certificate / flat rack / lashing / customs broker / anti-dumping duty（变更令/范围蔓延/不符点/索赔/返工/无损检测/材质证明/框架箱/绑扎/报关行/反倾销税，第 208、370、333、403 期）",
+      "examples": [
+        {
+          "en": "Log the flat rack lashing rework as lessons learned and update the packing template — otherwise the next shipment to the same port will repeat it.",
+          "zh": "把框架箱绑扎返工记成经验教训，并更新包装模板：不然下一批发往同一个港的货还会重来一遍。",
+          "audio": "audio/ex/lessons-learned-1.mp3"
+        }
+      ],
+      "mnemonic": "lessons（功课）加 learned（学到的）＝「交了学费换回来的那几页」，重点不在「学到了」，在「下次不一样」。一句把红线钉住：「A lesson is not learned until it changes the next template.」再记四要素「事实 → 根因 → 改哪份模板 → 怎么验证」与五处落点「标准节点、检查表、SOP、报价模板、启动会必讲」，并和 retrospective（第 405 期）分清「开一场会 vs 改一套标准」。串本期：「The butt weld holds the member together, the exploded view shows how it goes together, the flat rack gets it there, the point of contact keeps the client with us, and the lessons learned make the next one cheaper.」发音 /ˈlesnz lɜːnd/，lessons 词尾读 /z/，别在 learned 后加 /ɪd/。",
+      "issue": 85,
+      "date": "2026-12-10",
+      "theme": "",
+      "gloss": "经验教训；复盘沉淀",
+      "category": "职场",
+      "audio": "audio/lessons-learned.mp3"
     }
   ]
 }

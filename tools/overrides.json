@@ -1679,5 +1679,25 @@
   "push back": {
     "gloss": "提出异议；婉拒；顶回去",
     "category": "职场"
+  },
+  "butt weld": {
+    "gloss": "对接焊缝；坡口焊缝",
+    "category": "钢结构"
+  },
+  "exploded view": {
+    "gloss": "分解图；爆炸图；装配分解轴测图",
+    "category": "建筑设计"
+  },
+  "flat rack": {
+    "gloss": "框架集装箱；平板箱；板架箱",
+    "category": "外贸"
+  },
+  "point of contact": {
+    "gloss": "对接人；联络窗口（POC）",
+    "category": "客户接待"
+  },
+  "lessons learned": {
+    "gloss": "经验教训；复盘沉淀",
+    "category": "职场"
   }
 }

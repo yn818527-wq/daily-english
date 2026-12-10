@@ -99,8 +99,11 @@ def main():
             headers["Content-Type"] = "application/json"
         if kw.get("params"):
             url = url + "?" + urlencode(kw["params"])
-        # 硬性上限，避免像 requests 那样在重试里累积挂十几分钟
-        max_time = min(int(kw.get("timeout", 30)), 60)
+        # 硬性上限，避免像 requests 那样在重试里累积挂十几分钟。
+        # 2026-12-10：/git/trees?recursive=1 响应约 260KB，30s 常下不完，
+        # curl 超时(rc=28)却仍带出 -w 的 200 状态码，半截 JSON 被当成成功，
+        # 故上限放宽到 120s，并在下面显式检查 returncode。
+        max_time = min(int(kw.get("timeout", 30)), 120)
 
         cmd = ["curl", "-sS", "-X", method, "--max-time", str(max_time),
                "-w", "\n" + CODE_MARK + "%{http_code}"]
@@ -115,6 +118,11 @@ def main():
             try:
                 p = subprocess.run(cmd, input=body_bytes, capture_output=True,
                                    timeout=max_time + 10)
+                # curl 超时/被重置时 returncode 非 0：此时即便 -w 打印了 200，
+                # body 也是被截断的，必须当作失败重试，否则后面 JSON 解析必炸。
+                if p.returncode != 0:
+                    raise RuntimeError("curl rc=%d: %s" % (
+                        p.returncode, p.stderr.decode("utf-8", "replace")[:150]))
                 out = p.stdout.decode("utf-8", "replace")
                 if CODE_MARK in out:
                     text, code = out.rsplit(CODE_MARK, 1)
@@ -137,9 +145,20 @@ def main():
     base_commit = r.json()["commit"]["sha"]
     base_tree = r.json()["commit"]["commit"]["tree"]["sha"]
 
-    r = req("GET", f"{API}/repos/{OWNER}/{REPO}/git/trees/{base_tree}",
-            params={"recursive": "1"}, timeout=30)
-    remote = {i["path"]: i["sha"] for i in r.json().get("tree", []) if i["type"] == "blob"}
+    # 大 tree 偶发半截响应：把「GET + JSON 解析」一起纳入重试，坏响应自动重取。
+    remote = None
+    for i in range(4):
+        try:
+            r = req("GET", f"{API}/repos/{OWNER}/{REPO}/git/trees/{base_tree}",
+                    params={"recursive": "1"}, timeout=90, tries=3)
+            remote = {it["path"]: it["sha"] for it in r.json().get("tree", [])
+                      if it["type"] == "blob"}
+            break
+        except ValueError as e:   # json.JSONDecodeError 是 ValueError 子类
+            print("  ! tree 响应不完整，重取 %d/4：%s" % (i + 1, e), flush=True)
+            time.sleep(2 * (i + 1))
+    if remote is None:
+        sys.exit("错误：远端 tree 反复解析失败")
 
     # 2. 找出需要上传的文件
     files = local_files()
