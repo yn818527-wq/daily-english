@@ -1699,5 +1699,25 @@
   "lessons learned": {
     "gloss": "经验教训；复盘沉淀",
     "category": "职场"
+  },
+  "ductility": {
+    "gloss": "延性；塑性变形能力；延展性",
+    "category": "钢结构"
+  },
+  "parametric design": {
+    "gloss": "参数化设计；参数化建模",
+    "category": "建筑设计"
+  },
+  "rules of origin": {
+    "gloss": "原产地规则；原产地认定规则",
+    "category": "外贸"
+  },
+  "sign-in sheet": {
+    "gloss": "签到表；访客登记表",
+    "category": "客户接待"
+  },
+  "change control": {
+    "gloss": "变更控制；变更管理流程",
+    "category": "职场"
   }
 }

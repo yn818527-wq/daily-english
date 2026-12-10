@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "total": 425,
+  "updated": "2026-12-11",
+  "total": 430,
   "words": [
     {
       "word": "truss",
@@ -8601,6 +8601,106 @@
       "gloss": "经验教训；复盘沉淀",
       "category": "职场",
       "audio": "audio/lessons-learned.mp3"
+    },
+    {
+      "word": "ductility",
+      "phonetic": "/djuːˈtɪləti/",
+      "meaning": "材料在屈服之后、断裂之前还能继续变形而不断的能力，中文「延性、塑性、延展性、韧性变形能力」，形容词 ductile /ˈdjuːtaɪl/，反义 brittleness 脆性。红线口诀：「Steel is not chosen because it is strong; it is chosen because it yields before it breaks.」为什么钢结构人必须把它和 yield strength（第 341 期）分开记：强度决定「多大力开始变形」，延性决定「变形到什么程度才断」，一个厂房在地震、吊车冲击或支座沉降下能靠塑性铰 plastic hinge 重分布内力、给你看得见的挠度与裂纹预警，靠的正是延性；而 brittle fracture 脆性断裂往往毫无预兆。五个专业点：一是应力—应变曲线上的屈服平台 yield plateau 与应变硬化 strain hardening，配套屈强比 yield ratio、伸长率 elongation 与断面收缩率；二是冲击韧性 Charpy V-notch 试验与低温冷脆，同一钢号按冲击温度分 A/B/C/D/E 档，中东昼夜温差与高寒项目都要核对；三是厚度方向 Z 向性能与层状撕裂 lamellar tearing，厚板焊接节点在 steel grade（第 416 期）里的 Ceq 碳当量、S/P 夹杂控制直接决定延性；四是焊接热影响区 HAZ 与 weldability 可焊性，预热 preheat、热输入 heat input 与 PWHT 焊后热处理都在保住 HAZ 的延性；五是抗震设计里的 ductility class 与 capacity design，「强柱弱梁、强节点弱构件」本质是让塑性铰出现在该出现的地方。往期连线：yield strength（341）、steel grade（416）、mill certificate（332）、buckling（281）、fatigue（351）、moment connection（376）、fillet weld（386）、butt weld（421）、NDT（236）、surface preparation（381）。应用场景：梁柱刚接节点的翼缘全熔透坡口焊、抗震支撑与 bracing（13）、吊车梁 crane beam（291）反复荷载、大跨度 truss（1）的挠度控制。一词双场景：ductile 也用于「可延展可塑形的」（ductile iron 球墨铸铁、ductile metal），抽象义「柔韧、好说话」；词根 duct 是「引导、管道」，与 duct 风管 /dʌkt/、aqueduct、conduct 同族，但读音完全不同，别混。发音 /djuːˈtɪləti/，四音节重音在 -til-，英式常读 /djuːˈtɪləti/、美式可省 /j/ 读 /duːˈtɪləti/，词尾 -ity 读 /əti/，别读成 /dʌkˈtaɪlɪti/（那是把 ductile 误拆）。",
+      "collocation": "ductility / ductile / ductile behaviour / ductile failure / ductility ratio / ductility class / elongation / reduction of area / yield ratio / yield strength / tensile strength / stress-strain curve / yield plateau / strain hardening / plastic hinge / plastic deformation / redistribution of moment（延性/延性的/延性行为/延性破坏/延性比/延性等级/伸长率/断面收缩率/屈强比/屈服强度/抗拉强度/应力应变曲线/屈服平台/应变硬化/塑性铰/塑性变形/内力重分布，第 341、416 期）、brittle fracture / brittleness / Charpy V-notch test / impact toughness / impact energy / transition temperature / low-temperature brittleness / notch sensitivity / fracture toughness / crack propagation（脆性断裂/脆性/夏比 V 型缺口冲击/冲击韧性/冲击功/韧脆转变温度/低温冷脆/缺口敏感性/断裂韧性/裂纹扩展）、Z-direction property / through-thickness property / lamellar tearing / carbon equivalent / Ceq / weldability / HAZ / heat-affected zone / preheat / heat input / PWHT / hydrogen-induced cracking / steel grade / mill certificate（Z 向性能/厚度方向性能/层状撕裂/碳当量/可焊性/热影响区/预热/热输入/焊后热处理/氢致裂纹/钢号/材质证明，第 416、332、421 期）、seismic design / ductility demand / capacity design / strong column weak beam / moment connection / bracing / energy dissipation / seismic detail / performance-based design（抗震设计/延性需求/能力设计/强柱弱梁/刚接/支撑/耗能/抗震构造/性能化设计，第 376、13 期）、yield before it breaks / warning before failure / deflection / crack / inspection / NDT / ITP / hold point（先屈服后断裂/破坏前有预警/挠度/裂纹/检验/无损检测/检验试验计划/停止点，第 236、241 期）",
+      "examples": [
+        {
+          "en": "Specify the Z-direction property and the Charpy impact grade on the mill certificate — ductility is what lets the moment connection form a plastic hinge long before anything cracks.",
+          "zh": "材质证明书上要写明 Z 向性能和夏比冲击等级：正是延性让刚接节点能在开裂之前先形成塑性铰。",
+          "audio": "audio/ex/ductility-1.mp3"
+        }
+      ],
+      "mnemonic": "duct- 是「拉、引」，-ility 是「能力」——「能被拉长还不断的能力」。一句把红线钉住：「Steel is not chosen because it is strong; it is chosen because it yields before it breaks.」再记三件事：强度管「什么时候开始变形」、延性管「变形多久才断」、低温与厚板 Z 向是最容易丢延性的两处；并把它和本期串起来：「Ductility lets the frame yield, parametric design lets the family update, rules of origin keep the duty down, the sign-in sheet lets the delegation in, and change control prices every surprise.」发音 /djuːˈtɪləti/，重音在 -til-，别和 duct /dʌkt/ 混。",
+      "issue": 86,
+      "date": "2026-12-11",
+      "theme": "",
+      "gloss": "延性；塑性变形能力；延展性",
+      "category": "钢结构",
+      "audio": "audio/ductility.mp3"
+    },
+    {
+      "word": "parametric design",
+      "phonetic": "/ˌpærəˈmetrɪk dɪˈzaɪn/",
+      "meaning": "用一组可修改的参数、约束与规则驱动模型，改一个数就能联动更新整套构件族与图纸的设计方法，中文「参数化设计、参数化建模、参数驱动设计」，也说 parametric modelling / associative design / rule-based design。红线口诀：「Change one parameter, and the whole family updates — that is the point.」为什么做模块化产品库与标准化安置房的人最该用：安置房常常是几十种户型、几种开间 bay（第 325 期）、几种层高与围护做法的组合，靠一张张重画 floor plan（第 138 期）既慢又容易版次打架；把开间、进深、檐高、门窗洞口、板厚写成驱动参数，一个 family 就能派生出整套 kit of parts（第 425 期 exploded view 里讲过）、BOM 与 cutting list（第 396 期）。五个专业点：一是分清 parameter 参数（可调的数）、constraint 约束（几何关系如平行、等距）、rule 规则（if-then 逻辑）与 algorithm 算法（生成流程）；二是 driving dimension 驱动尺寸与 associativity 关联性，改参数后平面、立面、明细表、工程量同步更新；三是与生成式设计 generative design 划清——参数化是「你定规则、改数出结果」，生成式是「给目标、让算法搜方案」；四是常用载体 Revit family、Dynamo、Grasshopper、BIM（第 397 期 clash detection 里讲过）与 LOD 模型精细度，参数化模型必须能落到 shop drawing（第 103 期）与下料清单，不能停在屏幕上；五是治理红线「参数不是越多越好」，要命名规范、锁定 baseline、留 version 与 change control（本期），否则「改一个数全族联动」也会变成「改一个数全族崩掉」。红线二：「A parameter without a naming convention and a change log is a liability, not a library」（参数没有命名规范与变更台账，就不是产品库而是隐患）。往期连线：module（317）、prefabricate（66）、design brief（417）、massing（293）、scale（268）、clash detection（397）、revision（392）、exploded view（425）、cutting list（396）、trial assembly（391）、building envelope（407）。一词双场景：parameter 单用在职场与商务里是「参数、界限、考量范围」（within the parameters、set the parameters、a key parameter），design 作动词是「设计、打算」，作名词还指「花样、构思」（a new design）。别与 parametric insurance 参数保险、parameter 数学里的「参数」混场景。发音 /ˌpærəˈmetrɪk dɪˈzaɪn/，parametric 四音节、主重音在 -met- /ˈmetrɪk/，词首 para- 次重音 /ˌpærə/，design 两音节重音在后 /dɪˈzaɪn/（名词动词同重音），短语主重音落在 -MET-。",
+      "collocation": "parametric design / parametric modelling / parametric model / associative design / rule-based design / computational design / generative design / algorithm / script / Grasshopper / Dynamo / Revit family / BIM / LOD（参数化设计/参数化建模/参数化模型/关联设计/规则驱动设计/计算性设计/生成式设计/算法/脚本/参数化插件/可视化编程/构件族/建筑信息模型/模型精细度，第 397 期）、parameter / driving dimension / constraint / rule / dependency / relationship / variable / input / output / instance / type / family / template / library / kit of parts（参数/驱动尺寸/约束/规则/依赖关系/关联/变量/输入/输出/实例/类型/族/模板/库/构件套件，第 425、317 期）、bay / span / grid line / clear height / floor plan / elevation / section / shop drawing / schedule / BOM / cutting list / bill of quantities / quantity take-off / clash detection / revision（开间/跨度/轴网/净高/平面图/立面图/剖面图/深化图/明细表/物料表/下料清单/工程量清单/算量/碰撞检查/升版，第 325、138、103、396、289、397、392 期）、module / modular unit / standard detail / typical detail / DfMA / prefabricate / mass customisation / product library / standardisation / variant / option（模块/模块单元/标准节点/通用大样/面向制造与装配的设计/预制/大规模定制/产品库/标准化/变体/选配，第 317、66 期）、freeze / baseline / version / naming convention / change control / change log / sign-off / update / propagate / regenerate / break the model（冻结/基准/版本/命名规范/变更控制/变更台账/签认/更新/联动传播/重新生成/把模型改崩）",
+      "examples": [
+        {
+          "en": "Drive the bay, the clear height and the panel thickness from one parametric model, then export the cutting list — do not redraw sixty floor plans by hand.",
+          "zh": "开间、净高和板厚都由同一个参数化模型驱动，再导出下料清单：别手画六十张平面图。",
+          "audio": "audio/ex/parametric-design-1.mp3"
+        }
+      ],
+      "mnemonic": "para-（旁边）加 meter（量）＝「摆在旁边可以拧的几个量」，拧一个，整个族跟着变。一句把红线钉住：「Change one parameter, and the whole family updates — that is the point.」再记「参数／约束／规则／算法」四层分工，以及一条治理红线「能落到深化图和下料清单才算数，屏幕上的联动不算」。串本期：「Ductility lets the frame yield, parametric design lets the family update, rules of origin keep the duty down, the sign-in sheet lets the delegation in, and change control prices every surprise.」发音 /ˌpærəˈmetrɪk dɪˈzaɪn/，主重音在 -MET-，design 重音在后。",
+      "issue": 86,
+      "date": "2026-12-11",
+      "theme": "",
+      "gloss": "参数化设计；参数化建模",
+      "category": "建筑设计",
+      "audio": "audio/parametric-design.mp3"
+    },
+    {
+      "word": "rules of origin",
+      "phonetic": "/ruːlz əv ˈɒrɪdʒɪn/",
+      "meaning": "判定一批货物「算哪个国家／地区生产」、进而决定能否享受优惠税率的一整套判定标准与程序，中文「原产地规则、原产地认定规则、原产地标准」，缩写 RoO，也写 origin rules / preferential rules of origin。红线口诀：「The tariff follows the HS code（第 109 期）; the saving follows the origin.」为什么外贸钢结构项目离不开它：HS code 决定按哪个税号征税，tariff（第 119 期）决定税率高低，而能不能用中国—东盟 FORM E（第 419 期）或一般 certificate of origin（第 128 期）把税率降下来、会不会被 anti-dumping duty（第 401 期）按原产地追征，全看这套规则。两类标准必须分清：一是 wholly obtained 完全获得（整批货在一国种、采、造，钢构件几乎用不上）；二是 substantial transformation 实质性改变，具体又分三条——RVC 区域价值成分（FORM E 要求不低于 40%）、CTC 税则归类改变（常见 HS 前 4 位或前 6 位发生改变）、specific process 特定加工工序标准。五个易踩的坑：一是 de minimis 微量条款允许少量非原产材料不达标仍算原产，比例按协定而不同；二是 cumulation 累积规则可把协定成员国的材料算作本地成分，跨区域采购前先算清楚；三是 direct consignment 直运规则，经第三国中转如新加坡、中国香港转运若未处于海关监管下可能丧失优惠资格；四是 verification 核查与追溯，进口国海关可回头查 BOM、采购发票、工序记录，customs broker（第 408 期）要能拿出成本明细；五是错报后果不只是补税，还可能进 discrepancy（第 333 期）单证不符、罚没与信用降级。红线二：「Origin is not where it was shipped from — it is where it was made, and you must be able to prove it.」往期连线：FORM E（419）、certificate of origin（128）、HS code（109）、tariff（119）、anti-dumping duty（401）、customs broker（408）、commercial invoice（318）、packing list（59）、bill of lading（44）、discrepancy（333）、customs clearance（34）、CIF（114）、DDP、landed cost。语法注意：恒用复数 rules，谓语用复数（The rules of origin are…），单数 rule of origin 指其中某一条；origin 单用还有「出身、起源、原点」义（country of origin、origin and destination、point of origin）。发音 /ruːlz əv ˈɒrɪdʒɪn/，rules 单音节 /ruːlz/ 词尾 -s 读 /z/，of 弱读 /əv/，origin 三音节重音在首 /ˈɒrɪdʒɪn/（与 original 重音不同，别读成 /ɒˈrɪdʒɪn/）；短语主重音落在 O-ri-。",
+      "collocation": "rules of origin / RoO / preferential rules of origin / non-preferential origin / origin criteria / country of origin / origin determination / substantial transformation / wholly obtained（原产地规则/缩写/优惠原产地规则/非优惠原产地/原产地标准/原产国/原产地认定/实质性改变/完全获得）、RVC / regional value content / value-added rule / CTC / change in tariff classification / tariff shift / HS code / specific process / manufacturing process / de minimis / cumulation / accumulation / direct consignment / transit / transshipment（区域价值成分/增值标准/税则归类改变/税号改变/协调制度编码/特定工序/加工工序/微量条款/累积规则/直运规则/过境/转运，第 109、164 期）、FORM E / certificate of origin / CO / preferential certificate / declaration of origin / self-certification / approved exporter / cost statement / BOM / purchase invoice / supporting document / verification / retroactive check / traceability（中国—东盟自贸区优惠原产地证/原产地证/一般原产地证/优惠证书/原产地声明/自主声明/经核准出口商/成本明细/物料表/采购发票/佐证单据/核查/追溯核查/可追溯性，第 419、128 期）、tariff / duty rate / preferential rate / duty saving / anti-dumping duty / countervailing duty / customs valuation / declared value / landed cost / gross margin（关税/税率/优惠税率/关税节省/反倾销税/反补贴税/海关估价/申报价值/落地成本/毛利率，第 119、401、223 期）、customs broker / customs clearance / customs declaration / commercial invoice / packing list / bill of lading / discrepancy / documentary credit / letter of credit / penalty / duty drawback（报关行/清关/报关单/商业发票/装箱单/提单/不符点/跟单信用证/信用证/处罚/退税，第 408、34、318、59、44、333、39 期）",
+      "examples": [
+        {
+          "en": "Check the rules of origin before you promise the FORM E rate — the RVC must clear forty percent and the direct consignment rule rules out an uncontrolled transit.",
+          "zh": "在承诺 FORM E 优惠税率之前先核原产地规则：区域价值成分必须过 40%，直运规则也排除了不受海关监管的中转。",
+          "audio": "audio/ex/rules-of-origin-1.mp3"
+        }
+      ],
+      "mnemonic": "origin 是「出身」，rules 是「判定出身的规矩」——不是货从哪个港发出，而是货在哪儿「变成它自己」。一句把红线钉住：「The tariff follows the HS code; the saving follows the origin.」再记三条判定路径「RVC 增值够不够／CTC 税号变没变／特定工序做没做」与四个坑「微量、累积、直运、回头核查」，恒用复数 rules。串本期：「Ductility lets the frame yield, parametric design lets the family update, rules of origin keep the duty down, the sign-in sheet lets the delegation in, and change control prices every surprise.」发音 /ruːlz əv ˈɒrɪdʒɪn/，origin 重音在首，别跟着 original 读错。",
+      "issue": 86,
+      "date": "2026-12-11",
+      "theme": "",
+      "gloss": "原产地规则；原产地认定规则",
+      "category": "外贸",
+      "audio": "audio/rules-of-origin.mp3"
+    },
+    {
+      "word": "sign-in sheet",
+      "phonetic": "/ˈsaɪn ɪn ʃiːt/",
+      "meaning": "访客进厂、进场或进会场时逐人登记姓名、单位、时间与陪同人并签名的表格，中文「签到表、访客登记表、签到单」，也说 visitor log / sign-in register / attendance sheet / visitor book。红线口诀：「A sign-in sheet is a safety record, not a guest book.」为什么客户接待的第一米必须是它：厂区有吊装、动火、行车与高处作业，一旦疏散，HSE 要靠这张表在集合点 muster point 点名核对谁还在里面；它同时是 visitor badge（第 409 期）发放、PPE（第 419 期）领用、safety induction（第 165 期）交底与 escort（第 149 期）指定陪同人的依据，也是保险与事故追溯的原始记录。五个动作要点：一是字段齐，name、company、job title（第 350 期）、ID 或护照号后几位、badge number、time in / time out、escort、PPE issued、signature、emergency contact；二是与 RSVP（第 325 期）名单和 itinerary（第 5 期）核对，多来的人（walk-in）也要登记，no-show（第 388 期）要划掉；三是签到点与 reception（第 66 期）、lobby（第 373 期）动线合一，由 point of contact（第 425 期）统一收表，别让商务、HSE、门卫各记一本；四是个人信息只用于安全与追溯，注明留存期限，别把名单随手发群里；五是散场核 time out 与 badge 回收，登记表与 evacuation roll call 一并归档。红线二：「If they are not on the sheet, they are not in the plant.」与往期接待链连线：RSVP（325）→ meet and greet（356）→ sign-in sheet → safety induction（165）→ visitor badge（409）→ PPE（419）→ escort（149）→ factory tour（265）→ farewell（394）→ thank-you note（383）；与 signage（第 340 期 wayfinding）、security、access control 配套。一词双场景：sign in 作动词短语是「签到、登记进入」，IT 语境里是「登录账号」（sign in to your account，反义 sign out）；sheet 单用是「一张表／一张薄板」——data sheet 数据表、spec sheet 规格表、time sheet 工时表，工程里 sheet metal 薄板、sheet pile 板桩、steel sheet 钢板，与 cladding（47）、sandwich panel（126）同族。别与 sign-off（签认批准）、signing ceremony（第 399 期，签约仪式）、signature 签名混。发音 /ˈsaɪn ɪn ʃiːt/，sign 的 g 不发音 /saɪn/（同 sine、line），in 弱读 /ɪn/，sheet /ʃiːt/ 长音 /iː/，别读成 /ʃɪt/；三词连读时短语主重音落在 SIGN，口语常说 sign-in（作定语）与 sign in（作动词）。",
+      "collocation": "sign-in sheet / sign-in register / visitor log / visitor book / attendance sheet / sign in / sign out / log in / log out / register / enrol / fill in / sign the sheet / time in / time out（签到表/签到登记簿/访客日志/访客簿/考勤表/签到/签退/登记进入/登记离开/登记/登记造册/填写/签名/进场时间/离场时间）、name / company / job title / ID number / passport / badge number / visitor badge / escort / PPE issued / signature / emergency contact / mobile / vehicle plate / purpose of visit / host / department（姓名/单位/职务/证件号/护照/证件编号/访客证/陪同人/劳保发放/签名/紧急联系人/手机/车牌/来访事由/接待人/部门，第 350、409、419、149 期）、reception / lobby / meet and greet / safety induction / HSE / site rules / no photography / restricted area / access control / security / muster point / evacuation / roll call / emergency contact / incident record（前台/大堂/迎候/安全交底/健康安全环境/现场规章/禁止拍照/限制区域/门禁/安保/集合点/疏散/点名/紧急联系人/事故记录，第 66、373、356、165 期）、RSVP / itinerary / delegation / point of contact / no-show / walk-in / factory tour / farewell / thank-you note / welcome kit / hospitality（回复邀约/行程/代表团/对接人/爽约/临时到场/验厂/送别/感谢信/接待资料袋/待客，第 325、5、144、425、388、265、394、383、259、7 期）、data sheet / spec sheet / time sheet / sheet metal / steel sheet / sheet pile / data privacy / retention period / GDPR（数据表/规格表/工时表/薄板/钢板/板桩/数据隐私/留存期限/通用数据保护条例）",
+      "examples": [
+        {
+          "en": "Have every visitor complete the sign-in sheet at reception before we issue visitor badges — in an evacuation the muster-point roll call comes from that sheet, not from the RSVP list.",
+          "zh": "发访客证之前请每位来宾在前台填好签到表：疏散时集合点点名看的是这张表，不是 RSVP 名单。",
+          "audio": "audio/ex/sign-in-sheet-1.mp3"
+        }
+      ],
+      "mnemonic": "sign in 是「签个名进来」，sheet 是「那一张表」——它不是礼仪签到，是安全台账。一句把红线钉住：「A sign-in sheet is a safety record, not a guest book.」再记「字段齐、对 RSVP、一个窗口收表、隐私留存、散场核签退与收证」，并分清 sign in（签到/登录）、sign-off（签认）、signing ceremony（签约仪式）。串本期：「Ductility lets the frame yield, parametric design lets the family update, rules of origin keep the duty down, the sign-in sheet lets the delegation in, and change control prices every surprise.」发音 /ˈsaɪn ɪn ʃiːt/，sign 的 g 不发音，sheet 是长音 /iː/。",
+      "issue": 86,
+      "date": "2026-12-11",
+      "theme": "",
+      "gloss": "签到表；访客登记表",
+      "category": "客户接待",
+      "audio": "audio/sign-in-sheet.mp3"
+    },
+    {
+      "word": "change control",
+      "phonetic": "/tʃeɪndʒ kənˈtrəʊl/",
+      "meaning": "项目基准冻结之后，把任何范围、图纸、材料、工期或价格的改动都先提交、先评估影响、先批准、再执行并留痕的一套流程，中文「变更控制、变更管理、变更管控」，也说 change management（偏组织与人）、change control process / change management procedure。红线口诀：「Change control does not stop change — it prices it before it happens.」为什么它与往期四个「改动类」词必须分清：revision（第 392 期）是图纸升版这个动作与结果，variation order（第 208 期）是变更后签发的合同文件与价款，scope creep（第 370 期）是没走流程、悄悄长出来的范围，change control 是管住前三者的那套闸门；design brief（第 417 期）里的 freeze 冻结与「freeze 后走 change control」正是它的入口。流程六步：一是提交 change request 变更申请，写清谁提、改什么、为什么；二是 impact assessment 影响评估，逐项量化 cost、time、quality、risk 与对其他专业（RCP 第 381 期、plenum 第 350 期、clash detection 第 397 期）的连带；三是 CCB 变更控制委员会或授权人 approve / reject / defer，明确谁有权批、金额分级；四是批准后出 variation order（208）与 revised quotation，同步升 drawing Rev.（392）、更新 cutting list（396）、BOQ（289）与 risk register（415）；五是把决定落进 minutes（320）与 action item（255），由 point of contact（425）统一对外发一个声音；六是归档 change log 变更台账，收尾写成 lessons learned（425）回灌模板。三条红线：一是「No verbal changes」——现场一句话答应的改动不进系统就等于没批；二是先定价后动手，别把「先做着、钱回头再说」当效率；三是改了参数化模型（本期 parametric design）必须重新出图与清单，联动不等于免审批。往期连线：scope creep（370）、variation order（208）、revision（392）、design brief（417）、risk register（415）、lessons learned（425）、minutes（320）、action item（255）、deliverable（275）、sign-off、freeze、baseline、specification（48）、method statement（323）、ITP（241）。一词双场景：change 日常义是「零钱、找零」（keep the change）、「换乘」（change trains）与「换班」，control 单用是「控制、管控、控制器、对照实验」（quality control 质量控制、version control 版本控制、control group 对照组）；职场里 under control / out of control 高频。发音 /tʃeɪndʒ kənˈtrəʊl/，change 单音节双元音 /eɪ/（同 range，别读成 /tʃændʒ/），control 两音节重音在后 /kənˈtrəʊl/（名词动词同重音，首音节弱读 /kən/），短语主重音落在 -TROL。",
+      "collocation": "change control / change control process / change management / change request / CR / change order / change log / change register / change control board / CCB / approve / reject / defer / authorisation / threshold / delegation of authority（变更控制/变更流程/变更管理/变更申请/缩写/变更令/变更台账/变更登记册/变更控制委员会/批准/驳回/暂缓/授权/金额门槛/授权层级）、impact assessment / cost impact / time impact / quality impact / risk impact / knock-on effect / ripple effect / trade-off / contingency / float / critical path / baseline / freeze / no verbal changes（影响评估/成本影响/工期影响/质量影响/风险影响/连带影响/连锁反应/取舍/不可预见费/时差/关键路径/基准/冻结/不接受口头变更，第 375、239 期）、variation order / VO / revised quotation / bill of quantities / drawing revision / Rev. / superseded / drawing register / cutting list / specification / method statement / ITP / hold point / sign-off / transmittal（变更令/修订报价/工程量清单/图纸升版/版本号/作废版/图纸目录/下料清单/技术规格/施工方案/检验试验计划/停止点/签认/发文单，第 208、392、396、289、48、323、241 期）、minutes / action item / follow-up / heads-up / point of contact / stakeholder / RACI / escalation / briefing / kickoff / daily stand-up / retrospective / lessons learned（纪要/行动项/跟进/提前告知/对接人/干系人/职责矩阵/升级上报/简报/启动会/每日站会/复盘会/经验教训，第 320、255、25、340、425、170、184、175、179、385、405 期）、scope creep / design brief / assumption / exclusion / risk register / trigger / deliverable / deadline / milestone / change control template（范围蔓延/设计任务书/假设/除外项/风险登记册/触发条件/可交付成果/截止日/里程碑/变更控制表，第 370、417、415、275、12、115 期）",
+      "examples": [
+        {
+          "en": "Put the client's extra louver opening through change control first — we need the cost and time impact signed off and a variation order issued before the cutting list is revised.",
+          "zh": "客户临时加的百叶洞口先走变更控制：成本与工期影响要签认、变更令要签发，之后才能改下料清单。",
+          "audio": "audio/ex/change-control-1.mp3"
+        }
+      ],
+      "mnemonic": "change（改动）加 control（闸门）＝「不是不许改，是改之前先算钱、算工期、留字据」。一句把红线钉住：「Change control does not stop change — it prices it before it happens.」再记六步「提交 → 评估 cost/time/quality/risk → 授权人批 → 出 VO 与升版 → 进纪要 → 归档台账」，并与 revision（392）是动作、variation order（208）是文件、scope creep（370）是失控分清。串本期：「Ductility lets the frame yield, parametric design lets the family update, rules of origin keep the duty down, the sign-in sheet lets the delegation in, and change control prices every surprise.」发音 /tʃeɪndʒ kənˈtrəʊl/，主重音在 -TROL。",
+      "issue": 86,
+      "date": "2026-12-11",
+      "theme": "",
+      "gloss": "变更控制；变更管理流程",
+      "category": "职场",
+      "audio": "audio/change-control.mp3"
     }
   ]
 }
