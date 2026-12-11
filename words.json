@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11",
-  "total": 430,
+  "updated": "2026-12-12",
+  "total": 435,
   "words": [
     {
       "word": "truss",
@@ -8701,6 +8701,106 @@
       "gloss": "变更控制；变更管理流程",
       "category": "职场",
       "audio": "audio/change-control.mp3"
+    },
+    {
+      "word": "welding procedure specification",
+      "phonetic": "/ˈweldɪŋ prəˈsiːdʒə ˌspesɪfɪˈkeɪʃn/",
+      "meaning": "规定某一类焊缝「怎么焊」的正式受控文件——母材钢号与厚度范围、焊接方法（SMAW 手工电弧焊／GMAW 气保焊／FCAW 药芯焊／SAW 埋弧焊）、焊材牌号与烘干、坡口形式与清根、预热与层间温度、电流电压与焊接速度即热输入、层道布置、焊后热处理 PWHT、焊接位置与衬垫，全部写死，焊工照单执行。中文「焊接工艺规程、焊接工艺卡、焊接工艺说明书」，缩写 WPS。三个文件必须分清：WPS 是「配方」，PQR／WPQR 焊接工艺评定记录是「证明这套参数能焊出合格接头」的试验报告，welder qualification 焊工资格证是「证明这个人能焊」。红线口诀：「The WPS is the recipe; the PQR is the proof; the welder qualification is the hand.」另一条更硬：「No approved WPS, no production weld.」为什么钢结构出口项目必须把它单独立词：它与 fillet weld（第 386 期）、butt weld（第 421 期）、NDT（第 236 期）、ITP（第 241 期）、mill certificate（第 332 期）、steel grade（第 416 期）、surface preparation（第 381 期）、moment connection（第 376 期）连成一条从材质到焊缝的证据链；ITP 里 WPS/PQR 审批与焊工资格是 hold point 停止点，未签认不得开焊。海外项目常按 AWS D1.1、EN ISO 15614／9606 或 GB 50661 报审，标准体系不能混用，而 steel grade（416）里「Q355≈S355」的等效说法也绝不会自动带来一份合格的 WPS——「Equivalent is a claim, not a certificate」在焊接上同样成立。五个专业点：一是 essential variables 重要变数（钢号组别、厚度范围、焊接方法、焊材、预热、热输入、焊接位置、PWHT）一变就得重评或另出 WPS；二是 preheat 预热与 interpass temperature 层间温度按 Ceq 碳当量与板厚定，直接关系 hydrogen-induced cracking 氢致裂纹与 HAZ 热影响区延性（ductility 第 86 期）；三是 heat input 热输入过大烧掉冲击韧性、过小易未熔合，厚板与低温冲击项目要写上限；四是全熔透 CJP 对接焊缝（butt weld 421）配 UT／RT，角焊缝（fillet weld 386）配 MT／PT 与外观，检验比例与验收等级进 ITP；五是现场返修 repair weld 也要按批准的 WPS，且同一位置返修次数通常受限。往期连线：weld（7）、fillet weld（386）、butt weld（421）、NDT（236）、ITP（241）、steel grade（416）、mill certificate（332）、ductility（426）、moment connection（376）、gusset（16）、cleat（376）、bracket（306）、trial assembly（391）、method statement（323）、specification（48）、revision（392）。一词双场景：procedure 单用是「程序、流程、手续」（本期 standard operating procedure、customs procedure 报关手续、legal procedure），specification 单用是「技术规格书、规范」（第 48 期），welding 常作定语（welding consumables 焊材、welding sequence 焊接顺序、welding map 焊缝图、welding booth 焊接工位）。别把 WPS 与 welding procedure qualification（评定这个动作）、WPS 编号与 drawing Rev.（392）混为一谈。发音 /ˈweldɪŋ prəˈsiːdʒə ˌspesɪfɪˈkeɪʃn/，welding 两音节 /ˈweldɪŋ/，procedure 三音节重音在中 /prəˈsiːdʒə/，specification 五音节主重音在 -ca- /ˌspesɪfɪˈkeɪʃn/、词首次重音；短语主重音落在 -CA-tion，口语一律说缩写 W-P-S 逐字母念。",
+      "collocation": "welding procedure specification / WPS / WPS number / PQR / WPQR / procedure qualification record / welding procedure qualification / welder qualification / welder certificate / approved WPS / superseded WPS（焊接工艺规程/缩写/规程编号/工艺评定记录/工艺评定/焊工资格/焊工证/已批准规程/作废规程）、essential variable / supplementary essential variable / non-essential variable / qualified range / base metal group / thickness range / diameter range / welding position / re-qualification（重要变数/附加重要变数/非重要变数/评定覆盖范围/母材组别/厚度范围/管径范围/焊接位置/重新评定，第 416、332 期）、SMAW / GMAW / FCAW / SAW / welding consumable / electrode / flux / shielding gas / electrode baking / filler metal / polarity / amperage / voltage / travel speed / heat input（手工电弧焊/气保焊/药芯焊/埋弧焊/焊材/焊条/焊剂/保护气/焊条烘干/填充金属/极性/电流/电压/焊接速度/热输入）、groove / bevel / root gap / root face / back gouging / backing bar / run-on tab / full penetration / CJP / PJP / weld pass / layer / weaving / stringer bead（坡口/坡口面/根部间隙/钝边/清根/衬垫/引弧板/全熔透/完全熔透/部分熔透/焊道/焊层/摆动/窄道焊，第 421、386 期）、preheat / interpass temperature / PWHT / post-weld heat treatment / carbon equivalent / Ceq / hydrogen-induced cracking / HAZ / heat-affected zone / weldability / impact toughness / Charpy（预热/层间温度/焊后热处理/碳当量/氢致裂纹/热影响区/可焊性/冲击韧性/夏比冲击，第 426、416 期）、ITP / hold point / witness point / NDT / UT / RT / MT / PT / visual inspection / repair weld / welding map / method statement / AWS D1.1 / EN ISO 15614 / GB 50661 / sign-off（检验试验计划/停止点/见证点/无损检测/超声/射线/磁粉/渗透/外观检查/返修焊/焊缝图/施工方案/美标/欧标/国标/签认，第 241、236、323 期）",
+      "examples": [
+        {
+          "en": "Get the WPS and its supporting PQR approved before the first production weld — the ITP hold point is not a formality, and the essential variables must cover the actual plate thickness and welding position.",
+          "zh": "第一道正式焊缝之前先把焊接工艺规程和支撑它的工艺评定报审签认：ITP 停止点不是走形式，重要变数必须覆盖实际板厚与焊接位置。",
+          "audio": "audio/ex/welding-procedure-specification-1.mp3"
+        }
+      ],
+      "mnemonic": "WPS 是「怎么写」的配方，PQR 是「证明这配方能成」的试验报告，焊工证是「谁来做」——一句把红线钉住：「No approved WPS, no production weld.」再记两件事：「重要变数一变就重评」，以及「预热、层间温度、热输入都在保住 HAZ 的延性」，正好接上第 86 期 ductility。串本期：「The WPS tells the welder how, the shading device tells the sun where to stop, payment terms tell the money when, the guest list tells reception who, and the SOP tells the next project what we learned.」发音重音在 -CA-tion，口语说 W-P-S。",
+      "issue": 87,
+      "date": "2026-12-12",
+      "theme": "",
+      "gloss": "焊接工艺规程；焊接工艺卡",
+      "category": "钢结构",
+      "audio": "audio/welding-procedure-specification.mp3"
+    },
+    {
+      "word": "shading device",
+      "phonetic": "/ˈʃeɪdɪŋ dɪˈvaɪs/",
+      "meaning": "为挡住直射阳光、降低太阳得热与眩光而设在建筑外围护上的构件或系统，中文「遮阳构件、遮阳设施、遮阳装置、遮阳系统」，也说 sun shading / solar shading / shading system；固定式叫 fixed shading、brise-soleil 遮阳百叶，可动式叫 operable / dynamic / automated shading，水平板叫 overhang（第 366 期），垂直片叫 vertical fin / vertical louver。红线口诀：「Shade the glass before you size the cooling.」另一条：「A shading device is not decoration — it is the first stage of the cooling load.」为什么海外湿热项目最该在方案阶段先算它：它与 building envelope（第 407 期）、daylighting（第 276 期）、louver（第 306 期）、clerestory（第 236 期）、fenestration（第 236 期）、thermal bridge（第 401 期）、vapour barrier（第 376 期）、insulation（第 31 期）、window-to-wall ratio（第 241 期）、orientation（第 173 期）、glazing（第 97 期）、curtain wall（第 113 期）连成围护四控（thermal 热／moisture 湿／air 气／durability 耐久）里的 thermal 一线。中东与东南亚项目玻璃一晒，冷负荷、眩光与空调选型全被推高；把遮阳放到 massing（293）与 design brief（417）阶段定，比事后贴膜或加大冷机便宜得多。五个专业点：一是按朝向选型，水平遮阳治南向高角度日晒，垂直 fin 治东西向低角度日晒，低纬度项目东西向最难、南北两面都要复核；二是量化指标 SHGC 太阳得热系数／g-value、shading coefficient 遮阳系数、glare index 眩光指数与 daylight factor 采光系数，遮阳要同时保住 daylighting（276）的自然采光，别把房间遮黑再补灯；三是与 louver（306）、canopy（71）、overhang（366）、colonnade（306）、arcade（336）、eaves（148） passive shading 被动遮阳家族分工，并与 curtain wall（113）的 mullion（221）、transom（216）、spandrel（228）结合；四是固定式耐久少维护，可动式要留检修（access panel 351、catwalk 386）、电机与控制，沿海盐雾环境还要核 corrosion（31）、coating（136）、galvanize（7）与 primer（306）；五是遮阳构件与围护的连接点正是 thermal bridge（401）与雨水渗透高发处，节点必须进 building envelope 报审、RCP（381）与 clash detection（397）综合。往期连线：daylighting、louver、clerestory、overhang、eaves、canopy、building envelope、thermal bridge、insulation、ventilation（37）、glazing、curtain wall、window-to-wall ratio、orientation、massing、scale（268）、clear height（263）、parapet（96）。一词双场景：device 单用是「装置、器件、手段」（safety device、measuring device、a rhetorical device 修辞手段、mobile device），shading 在效果图与 rendering（38）里是「明暗、阴影处理」，计算机图形里是「着色」，别混场景。发音 /ˈʃeɪdɪŋ dɪˈvaɪs/，shading 两音节 /ˈʃeɪdɪŋ/ 双元音 /eɪ/，device 两音节重音在后 /dɪˈvaɪs/（名词 device 与动词 devise 同音不同拼写，同 advice／advise），短语主重音落在 -VICE。",
+      "collocation": "shading device / sun shading / solar shading / shading system / shading device schedule / fixed shading / operable shading / dynamic shading / automated shading / brise-soleil / sunshade / solar screen（遮阳构件/遮阳/遮阳系统/遮阳构件表/固定遮阳/可动遮阳/动态遮阳/自动遮阳/遮阳百叶/遮阳板/遮阳屏）、horizontal shading / overhang / vertical fin / vertical louver / egg-crate shading / balcony shading / canopy / colonnade / arcade / eaves / louver / screen / perforated panel（水平遮阳/挑檐/垂直遮阳片/垂直百叶/格栅式遮阳/阳台遮阳/雨篷/柱廊/拱廊/挑檐/百叶/屏风/穿孔板，第 366、306、336 期）、SHGC / solar heat gain coefficient / g-value / shading coefficient / SC / glare / glare index / daylight factor / daylighting / window-to-wall ratio / U-value / solar load / cooling load / peak load / orientation / solar path / sun angle（太阳得热系数/g 值/遮阳系数/眩光/眩光指数/采光系数/自然采光/窗墙比/传热系数/太阳负荷/冷负荷/峰值负荷/朝向/太阳轨迹/太阳高度角，第 276、241、173 期）、building envelope / curtain wall / glazing / fenestration / mullion / transom / insulation / thermal bridge / vapour barrier / condensation / air tightness（建筑围护结构/幕墙/玻璃/门窗/竖梃/横梃/保温/热桥/隔汽层/结露/气密性，第 407、401、376、113 期）、clash detection / RCP / reflected ceiling plan / access panel / catwalk / maintenance / corrosion / coastal environment / coating / galvanize / fixing / bracket / water penetration / drainage / shop drawing（碰撞检查/天花反射图/检修口/检修马道/维护/腐蚀/沿海环境/涂装/镀锌/ fixed 固定/支架/雨水渗透/排水/深化图，第 397、381、351、386、103 期）",
+      "examples": [
+        {
+          "en": "Size the horizontal shading device on the south facade before you fix the chiller capacity — shading cuts the solar gain, keeps the daylight, and still leaves a thermal bridge at every bracket to be detailed.",
+          "zh": "定冷水机组容量之前先把南立面的水平遮阳算出来：遮阳削掉太阳得热、保住采光，但每个支架处的热桥仍要在节点里处理。",
+          "audio": "audio/ex/shading-device-1.mp3"
+        }
+      ],
+      "mnemonic": "shade 是「阴影」，device 是「装置」——「先把太阳挡在玻璃外面，再去算空调」。一句把红线钉住：「Shade the glass before you size the cooling.」再记三件事：水平治南向、垂直治东西向；看 SHGC 与眩光但别把采光一起遮掉；连接点必是热桥与漏水点。串本期：「The WPS tells the welder how, the shading device tells the sun where to stop, payment terms tell the money when, the guest list tells reception who, and the SOP tells the next project what we learned.」发音重音在 -VICE，名词 device 与动词 devise 同音。",
+      "issue": 87,
+      "date": "2026-12-12",
+      "theme": "",
+      "gloss": "遮阳构件；遮阳设施",
+      "category": "建筑设计",
+      "audio": "audio/shading-device.mp3"
+    },
+    {
+      "word": "payment terms",
+      "phonetic": "/ˈpeɪmənt tɜːmz/",
+      "meaning": "合同里约定「付多少、什么时候付、凭什么单据付、用什么币种与通道付」的一组条款，中文「付款条件、付款方式、支付条款、结算条件」，也说 terms of payment / payment conditions / payment schedule。红线口诀：「Payment terms are part of the price.」另一条：「A five percent discount cannot fix ninety-day terms.」为什么外贸钢结构报价必须把它当价格本身来谈：它与 quotation（第 4 期）、proforma invoice（第 19 期）、letter of credit（第 39 期）、telegraphic transfer（第 331 期）、deposit（第 15 期）、advance payment bond（第 266 期）、progress payment（第 236 期）、retention（第 162 期）、final account（第 246 期）、commercial invoice（第 318 期）、bank slip（第 350 期）、SWIFT code（第 341 期）、exchange rate（第 268 期）、discrepancy（第 333 期）、cargo insurance（第 381 期）、Incoterms（第 113 期）、gross margin（第 221 期）连成从报价到收汇的现金链。常见组合：30% T/T 定金＋70% 见 B/L（44）副本付清；或 L/C at sight 即期信用证（usance L/C 远期信用证要算资金成本）；或按 milestone（115）的 progress payment 加 5%~10% retention，缺陷责任期（defects liability period 176）后释放。五个易踩的坑：一是「定金」与「预付款」法律性质不同，advance payment 要配 advance payment bond（266）与 repayment schedule 扣回计划；二是 L/C 下所有单据（commercial invoice 318、packing list 59、bill of lading 44、cargo insurance 381、certificate of origin 128、FORM E 419）必须与信用证条款逐字一致，「The bank deals in documents, not in goods」，一个错字就是 discrepancy（333）；三是 currency 币种、exchange rate（268）波动、汇路 SWIFT code（341）与 bank charges 银行费用谁承担要写清，T/T（331）到账以 bank slip（350）之后的银行对账单为准，「A slip proves payment was instructed, not received」；四是付款节点要挂可验收的 deliverable（275）与 milestone（115），别写「验收合格后付」这种没有客观触发条件的句子；五是税与关税（tariff 119、anti-dumping duty 401、DDP 下由卖方承担）影响 landed cost 落地价，须与 Incoterms（113）一并核。语法注意：恒用复数 terms，谓语用复数（The payment terms are…），单数 term 指其中某一条；term 另有「期限、术语、学期」义（term of validity、technical terms）。发音 /ˈpeɪmənt tɜːmz/，payment 两音节 /ˈpeɪmənt/ 双元音 /eɪ/、词尾 -ment 弱读 /mənt/，terms 单音节 /tɜːmz/（英式不卷舌、美式 /tɜːrmz/），词尾 -s 读 /z/；短语主重音落在 PAY-。",
+      "collocation": "payment terms / terms of payment / payment conditions / payment schedule / payment milestone / payment clause / settlement / currency / invoicing currency / bank charges / exchange rate / hedging（付款条件/支付条款/付款条件/付款计划/付款节点/付款条款/结算/币种/发票币种/银行费用/汇率/套保，第 268 期）、T/T / telegraphic transfer / deposit / down payment / advance payment / advance payment bond / repayment schedule / balance payment / balance against B/L copy / remittance / bank slip / SWIFT code / bank statement / remitting bank / beneficiary（电汇/定金/首付款/预付款/预付款保函/扣回计划/尾款/凭提单副本付尾款/汇款/银行水单/银行识别代码/银行对账单/汇出行/收款人，第 331、15、266、350、341、94 期）、L/C at sight / usance L/C / letter of credit / documentary credit / issuing bank / advising bank / negotiation / discrepancy / documents against payment / D/P / documents against acceptance / D/A / clean on board B/L（即期信用证/远期信用证/信用证/跟单信用证/开证行/通知行/议付/不符点/付款交单/承兑交单/清洁已装船提单，第 39、333、246、44 期）、progress payment / milestone / retention / retention bond / final account / defects liability period / liquidated damages / performance bond / variation order / extension of time / invoice / commercial invoice / proforma invoice / packing list / bill of lading / certificate of origin / FORM E（进度款/里程碑/保留金/保留金保函/最终结算/缺陷责任期/违约金/履约保函/变更令/工期延长/发票/商业发票/形式发票/装箱单/提单/原产地证/中国—东盟优惠原产地证，第 236、115、162、246、176、106、208、208、318、19、59、44、128、419 期）、Incoterms / FOB / CIF / EXW / DAP / DDP / tariff / anti-dumping duty / landed cost / gross margin / net margin / quotation / validity / cash flow / credit period / credit insurance / factoring（国际贸易术语/离岸价/到岸价/工厂交货/目的地交货/完税交货/关税/反倾销税/落地成本/毛利率/净利率/报价/有效期/现金流/账期/信用保险/保理，第 113、119、401、221、4 期）",
+      "examples": [
+        {
+          "en": "Hold the thirty-percent T/T deposit and the balance against the bill of lading in the payment terms, and check the SWIFT code and currency before the proforma invoice goes out.",
+          "zh": "付款条件里写死 30% 电汇定金、余款凭提单付清；形式发票发出前先核 SWIFT 代码和币种。",
+          "audio": "audio/ex/payment-terms-1.mp3"
+        }
+      ],
+      "mnemonic": "terms 在这里不是「术语」，是「条件」——「什么时候付、凭什么付、用什么钱付」全写在里面。一句把红线钉住：「Payment terms are part of the price.」再记三件事：定金≠预付款（配保函与扣回计划）；L/C 下单单一致才不落 discrepancy；付款节点要挂可验收的 deliverable 与 milestone。串本期：「The WPS tells the welder how, the shading device tells the sun where to stop, payment terms tell the money when, the guest list tells reception who, and the SOP tells the next project what we learned.」恒用复数 terms，发音重音在 PAY-。",
+      "issue": 87,
+      "date": "2026-12-12",
+      "theme": "",
+      "gloss": "付款条件；支付条款",
+      "category": "外贸",
+      "audio": "audio/payment-terms.mp3"
+    },
+    {
+      "word": "guest list",
+      "phonetic": "/ˈɡest lɪst/",
+      "meaning": "活动或来访前确认并冻结、逐人列明姓名、单位、职务与角色的名单，是邀请、座次、胸牌、餐饮与安保共用的唯一基准，中文「宾客名单、来宾名单、来访人员名单、代表团名册」，也说 attendee list / invitation list / visitor list / delegation roster。红线口诀：「The guest list is one source of truth, not a spreadsheet someone emailed last week.」更实用的一句：「The guest list is the plan; the sign-in sheet（第 429 期）is the fact.」为什么客户接待第一件事是冻结它：它与 RSVP（第 325 期）、itinerary（第 5 期）、seating arrangement（第 333 期）、place card（第 364 期）、name badge（第 341 期）、job title（第 350 期）、dietary requirement（第 296 期）、sign-in sheet（429）、visitor badge（409）、personal protective equipment（419）、point of contact（425）、opening remarks（411）、protocol（79）、corporate gift（371）、farewell（394）连成接待链的最上游。五个动作要点：一是字段齐——姓名拼写按护照、单位、job title（350）、国籍、抵达／离场时间、dietary requirement（296）、是否需要 interpreter（285）或 visa（176）邀请函、role（决策人／技术／随行）、紧急联系人；二是与 RSVP（325）逐一核，把 no-show（388）、walk-in 临时到场与替补都更新进来，冻版后带版本日期，改动走 change control（430）或至少由 point of contact 单点发布；三是由唯一 point of contact（425）对外收口，商务、HSE、酒店、车队、门卫共用同一份，「One delegation, one name, one channel」，别各存一份；四是从名单直接派生 seating arrangement（333）、place card（364）、name badge（341）、welcome kit（259）、corporate gift（371）的数量，以及 catering（136）份数与特殊餐、dietary requirement、interpreter 与 escort（149）配置；五是隐私与留存——护照号、联系方式只用于邀请与安全，注明留存期限，散场后与 sign-in sheet（429）归档比对。红线二：「If a name is not on the list, it is not on the badge, the place card, or the seat.」与 no-show（388）、sign-in sheet（429）辨析：名单是「预期到场」，签到表是「实际到场」，两者差额正是 walk-in 与 no-show；与 signage（第 340 期 wayfinding）、access control 配套。一词双场景：guest 单用是「客人、嘉宾、客座、客用的」（guest of honour 主宾、guest speaker 特邀演讲人、guest house 招待所、guest user 访客账号、guest room 客房），list 单用是「清单、列表」——往期 list 家族已很热闹：punch list（111）、snag list（186）、packing list（59）、cutting list（396）、bill of quantities（289）、shipping advice 里的清单，别混场景。发音 /ˈɡest lɪst/，guest 单音节 /ɡest/，u 不发音（同 guess、guitar、guide 的 gu- 套路，别读成 /ɡwest/ 或 /ɡuːest/），list 单音节 /lɪst/ 短音 /ɪ/；短语主重音落在 GUEST。",
+      "collocation": "guest list / attendee list / invitation list / visitor list / delegation roster / participant list / final guest list / frozen list / version date / single source of truth / headcount / delegation（宾客名单/参会名单/邀请名单/访客名单/代表团名册/参与人名单/最终名单/冻结名单/版本日期/唯一基准/人数/代表团，第 144 期）、name / spelling / passport name / company / organisation / job title / nationality / arrival / departure / role / decision maker / technical lead / accompanying person / emergency contact / mobile / diet / dietary requirement / interpreter / visa invitation letter（姓名/拼写/护照姓名/单位/机构/职务/国籍/抵达/离场/角色/决策人/技术负责人/随行人员/紧急联系人/手机/饮食/饮食禁忌/口译员/签证邀请函，第 350、296、285、176 期）、RSVP / no-show / walk-in / substitute / last-minute change / change control / point of contact / itinerary / agenda / protocol / opening remarks / courtesy call / meet and greet（回复邀约/爽约/临时到场/替补/临时变动/变更控制/对接人/行程/议程/礼节/开场致辞/礼节性拜访/迎候，第 325、388、430、425、5、20、79、411、401、356 期）、seating arrangement / place card / name badge / visitor badge / welcome kit / corporate gift / souvenir / hospitality / catering / refreshment / banquet / toast / farewell / thank-you note（座次安排/席卡/姓名牌/访客证/接待资料袋/商务礼品/纪念品/待客/餐饮/茶点/宴会/祝酒/送别/感谢信，第 333、364、341、409、259、371、283、7、136、344、44、356、394、383 期）、sign-in sheet / safety induction / PPE / escort / factory tour / access control / signage / data privacy / retention period / archive / RSVP reconciliation / muster point（签到表/安全交底/个人防护装备/陪同/验厂/门禁/导视标识/数据隐私/留存期限/归档/与回复名单核对/集合点，第 429、165、419、149、265、340 期）",
+      "examples": [
+        {
+          "en": "Freeze the guest list with the RSVP replies and the dietary requirements before printing place cards — one point of contact owns it, and the sign-in sheet will tell us who actually arrived.",
+          "zh": "印席卡之前，把宾客名单连同 RSVP 回复和饮食禁忌一起冻版：由唯一对接人维护，实际到了谁则以签到表为准。",
+          "audio": "audio/ex/guest-list-1.mp3"
+        }
+      ],
+      "mnemonic": "guest（客）加 list（单）＝「谁会来」的唯一基准表。一句把红线钉住：「The guest list is the plan; the sign-in sheet is the fact.」再记「姓名按护照拼写、冻版带日期、一个对接人收口、派生席卡胸牌份数、隐私留存」，并与 no-show／sign-in sheet 分清「预期」与「实际」。串本期：「The WPS tells the welder how, the shading device tells the sun where to stop, payment terms tell the money when, the guest list tells reception who, and the SOP tells the next project what we learned.」发音 guest 的 u 不发音，别读成 /ɡwest/。",
+      "issue": 87,
+      "date": "2026-12-12",
+      "theme": "",
+      "gloss": "宾客名单；来访名单",
+      "category": "客户接待",
+      "audio": "audio/guest-list.mp3"
+    },
+    {
+      "word": "standard operating procedure",
+      "phonetic": "/ˈstændəd ˈɒpəreɪtɪŋ prəˈsiːdʒə/",
+      "meaning": "把一项反复发生的工作按步骤、责任、判据与记录写成文件、供所有人照做并可审核的正式流程，中文「标准作业程序、标准操作规程、作业指导书、标准作业流程」，缩写 SOP，也说 standard operating instruction / work instruction / procedure manual。红线口诀：「An SOP is a lesson that survived the project.」另一条：「If it is not version-controlled, it is not a procedure.」为什么它是本期流程线的收口：与 lessons learned（第 425 期）的红线「A lesson is not learned until it changes the next template」正好接上——复盘结论只有落成 SOP 才算沉淀；与 change control（430）、revision（392）、method statement（323）、ITP（241）、specification（48）、本期的 welding procedure specification、shift handover（386）、offboarding（410）、onboarding（150）、quality control、internal audit、risk register（415）、KPI（275）连成「写下来 → 版本化 → 培训 → 审核 → 改版」的闭环。五个动作要点：一是结构齐——purpose 目的、scope 适用范围、roles and responsibilities（配 RACI 184）、step-by-step 步骤、acceptance criteria 判据、forms and records 表单与记录、references 引用文件；二是版本治理——文件编号、Rev.（392）、生效日、审批人签字、superseded 旧版回收，改 SOP 本身要走 change control（430），别让现场留着旧版；三是与「一次性文件」分工：method statement（323）针对某个具体施工活动、ITP（241）针对某批构件的检验计划、WPS（本期）针对某类焊缝、specification（48）说 what，SOP 是公司层面反复执行的通用流程说 how；四是培训与可及性——进 onboarding（150）、toolbox talk、daily stand-up（386），现场放受控副本，offboarding（410）时交接清楚；五是审核与改进——internal audit、non-conformance 不合格项记录、与 KPI（275）／appraisal（125）挂钩，把 retrospective（405）、lessons learned（425）、shift handover（386）的记录回灌成新 Rev.。红线二：「A procedure nobody can find at the point of work is a document, not a control.」一词双场景：standard 单用是「标准、水准、规格」（BS／EN／ASTM standards、standard detail 通用大样、steel grade 416 里也讲标准体系），operating 单用是「运营、操作、运行」（operating cost 运营成本、operating temperature 运行温度、operating theatre 手术室），procedure 单用是「程序、手续」（本期 WPS 里也出现、customs procedure 报关手续、legal procedure 法律程序）；别与 standard 作形容词「普通的、常规的」义（standard size 常规规格、standard module 317）混场景。发音 /ˈstændəd ˈɒpəreɪtɪŋ prəˈsiːdʒə/，standard 两音节 /ˈstændəd/、词尾 -ard 弱读 /əd/，operating 四音节 /ˈɒpəreɪtɪŋ/ 重音在首，procedure 三音节重音在中 /prəˈsiːdʒə/（与本期 WPS 同一个词）；短语主重音落在 STAN- 与 -CE-dure，口语多说缩写 S.O.P. 逐字母念。",
+      "collocation": "standard operating procedure / SOP / work instruction / procedure manual / standard operating instruction / controlled document / document control / document number / revision / Rev. / effective date / approval / sign-off / superseded version / version control / change control（标准作业程序/缩写/作业指导书/程序手册/标准作业指导/受控文件/文件控制/文件编号/升版/版本号/生效日/批准/签认/作废版/版本控制/变更控制，第 392、430 期）、purpose / scope / roles and responsibilities / RACI / step by step / workflow / decision point / acceptance criteria / checklist / form / record / log / reference document / appendix / template（目的/适用范围/职责分工/职责矩阵/逐步步骤/工作流/决策点/验收判据/检查表/表单/记录/台账/引用文件/附录/模板，第 184 期）、method statement / ITP / WPS / welding procedure specification / specification / shop drawing / quality control / QC / QA / hold point / inspection / test plan / non-conformance / corrective action / internal audit / compliance（施工方案/检验试验计划/焊接工艺规程/技术规格/深化图/质量控制/质量保证/停止点/检验/试验计划/不合格项/纠正措施/内审/合规，第 323、241、48、103 期）、onboarding / offboarding / induction / toolbox talk / daily stand-up / shift handover / training / competency / refresher training / controlled copy / point of work（入职/离职交接/入场交底/班前会/每日站会/交接班/培训/能力/复训/受控副本/作业现场，第 150、410、165、386 期）、lessons learned / retrospective / KPI / appraisal / continuous improvement / PDCA / risk register / escalation / bandwidth / work-life balance / best practice / knowledge base（经验教训/复盘会/关键绩效指标/绩效评估/持续改进/计划执行检查处理/风险登记册/升级上报/精力余量/工作生活平衡/最佳实践/知识库，第 425、405、275、125、415、175、55、76 期）",
+      "examples": [
+        {
+          "en": "Turn the three lessons learned from the last shipment into one version-controlled SOP, then reference it in the method statement and the onboarding checklist.",
+          "zh": "把上一批发运复盘出的三条经验教训写成一份受版本控制的标准作业程序，再在施工方案和入职清单里引用它。",
+          "audio": "audio/ex/standard-operating-procedure-1.mp3"
+        }
+      ],
+      "mnemonic": "standard（标准）＋ operating（作业）＋ procedure（程序）＝「同一件事，谁做都按同一套做」。一句把红线钉住：「An SOP is a lesson that survived the project.」再记「目的／范围／职责／步骤／判据／记录」六段式与「编号＋Rev.＋生效日＋审批」版本治理，并分清 SOP 与公司里 method statement／ITP／WPS 这些「一次性文件」的通用 vs 专用分工。串本期：「The WPS tells the welder how, the shading device tells the sun where to stop, payment terms tell the money when, the guest list tells reception who, and the SOP tells the next project what we learned.」发音重音在 STAN- 与 -CE-dure，口语说 S.O.P.。",
+      "issue": 87,
+      "date": "2026-12-12",
+      "theme": "",
+      "gloss": "标准作业程序；SOP",
+      "category": "职场",
+      "audio": "audio/standard-operating-procedure.mp3"
     }
   ]
 }

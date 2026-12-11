@@ -1719,5 +1719,25 @@
   "change control": {
     "gloss": "变更控制；变更管理流程",
     "category": "职场"
+  },
+  "welding procedure specification": {
+    "gloss": "焊接工艺规程；焊接工艺卡",
+    "category": "钢结构"
+  },
+  "shading device": {
+    "gloss": "遮阳构件；遮阳设施",
+    "category": "建筑设计"
+  },
+  "payment terms": {
+    "gloss": "付款条件；支付条款",
+    "category": "外贸"
+  },
+  "guest list": {
+    "gloss": "宾客名单；来访名单",
+    "category": "客户接待"
+  },
+  "standard operating procedure": {
+    "gloss": "标准作业程序；SOP",
+    "category": "职场"
   }
 }
