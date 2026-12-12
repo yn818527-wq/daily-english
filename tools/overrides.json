@@ -1739,5 +1739,25 @@
   "standard operating procedure": {
     "gloss": "标准作业程序；SOP",
     "category": "职场"
+  },
+  "heat affected zone": {
+    "gloss": "热影响区（焊接 HAZ）",
+    "category": "钢结构"
+  },
+  "space planning": {
+    "gloss": "空间规划；功能布局",
+    "category": "建筑设计"
+  },
+  "air waybill": {
+    "gloss": "空运运单（AWB）",
+    "category": "外贸"
+  },
+  "airport transfer": {
+    "gloss": "机场接送；接机送机",
+    "category": "客户接待"
+  },
+  "status update": {
+    "gloss": "进展汇报；状态更新",
+    "category": "职场"
   }
 }
