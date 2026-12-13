@@ -1759,5 +1759,25 @@
   "status update": {
     "gloss": "进展汇报；状态更新",
     "category": "职场"
+  },
+  "shear connection": {
+    "gloss": "剪切连接；铰接连接",
+    "category": "钢结构"
+  },
+  "floor area ratio": {
+    "gloss": "容积率（FAR）；建筑面积密度",
+    "category": "建筑设计"
+  },
+  "shipping instruction": {
+    "gloss": "装船指示；提单补料（SI）",
+    "category": "外贸"
+  },
+  "simultaneous interpretation": {
+    "gloss": "同声传译；同步口译",
+    "category": "客户接待"
+  },
+  "decision log": {
+    "gloss": "决策日志；决策台账",
+    "category": "职场"
   }
 }
