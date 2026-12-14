@@ -1779,5 +1779,25 @@
   "decision log": {
     "gloss": "决策日志；决策台账",
     "category": "职场"
+  },
+  "weld throat": {
+    "gloss": "焊喉；角焊缝有效厚度（a）",
+    "category": "钢结构"
+  },
+  "bubble diagram": {
+    "gloss": "气泡图；功能关系草图",
+    "category": "建筑设计"
+  },
+  "duty drawback": {
+    "gloss": "关税退税；进口税退税",
+    "category": "外贸"
+  },
+  "concierge": {
+    "gloss": "礼宾员；礼宾台；礼宾服务",
+    "category": "客户接待"
+  },
+  "site diary": {
+    "gloss": "施工日志；现场日志",
+    "category": "职场"
   }
 }
