@@ -1799,5 +1799,25 @@
   "site diary": {
     "gloss": "施工日志；现场日志",
     "category": "职场"
+  },
+  "embedded part": {
+    "gloss": "预埋件；预埋板",
+    "category": "钢结构"
+  },
+  "site coverage": {
+    "gloss": "建筑密度；建筑覆盖率",
+    "category": "建筑设计"
+  },
+  "clean bill of lading": {
+    "gloss": "清洁提单；清洁已装船提单",
+    "category": "外贸"
+  },
+  "rooming list": {
+    "gloss": "分房表；住宿安排表",
+    "category": "客户接待"
+  },
+  "exit interview": {
+    "gloss": "离职面谈；离职访谈",
+    "category": "职场"
   }
 }
