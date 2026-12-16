@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16",
-  "total": 455,
+  "updated": "2026-12-17",
+  "total": 460,
   "words": [
     {
       "word": "truss",
@@ -9201,6 +9201,106 @@
       "gloss": "离职面谈；离职访谈",
       "category": "职场",
       "audio": "audio/exit-interview.mp3"
+    },
+    {
+      "word": "tack weld",
+      "phonetic": "/tæk weld/",
+      "meaning": "正式焊接前，为固定构件相对位置、控制装配间隙与焊接变形而施焊的短小、间断、临时性焊缝，中文「定位焊、点固焊、点焊、装配焊」，工艺名 tack welding，施焊动作 tack / tack up；与 fillet weld（386）角焊缝、butt weld（421）对接焊缝、weld throat（446）焊喉、welding procedure specification（431）WPS、heat affected zone（436）HAZ、trial assembly（391）预拼装、shop drawing（103）加工图、ITP（241）检验试验计划连成一条车间线。红线口诀：「A tack weld holds the fit-up; the final weld holds the load.」另一条更贴现场：「A bad tack is not covered up — it is buried inside the final weld.」为什么钢结构线要补这一环：往期已有 weld（31）、fillet weld（386）、butt weld（421）、weld throat（446）、welding procedure specification（431）、heat affected zone（436）、NDT（236）、ITP（241）、mock-up（308）、trial assembly（391）、camber（86）、alignment（147），缺的正是「构件先怎么摆住、后怎么焊死」之间那一道最容易被当成杂活的工序——海外钢构返工里，装配尺寸跑偏、角焊缝底下藏裂纹，多半就出在没人把定位焊当工艺管。五个专业点：一是尺寸与间距——定位焊长度、间距、焊脚由板厚、拘束度与装配精度定，太短或太稀会在吊装、翻身、正式焊接的热输入下开裂，薄板与高强钢更要按 WPS（431）给下限；二是材料与工艺——必须与正式焊缝同钢号、同焊材、同焊接工艺，由合格焊工施焊，preheat 预热、interpass temperature 层间温度、heat input 热输入同样适用，绝不能拿普通焊条随手点几下，否则 HAZ（436）粗晶区与氢致裂纹风险直接埋进接头；三是位置与清除——尽量布置在正式焊缝范围内、便于后续熔合的位置，起弧收弧处不得留在焊趾；有裂纹、夹渣、气孔的定位焊必须打磨清除后再焊，别指望后面的角焊缝盖住，因为 UT/RT 查的是最终焊缝，一道被埋住的缺陷往往到 NDT（236）报告出来才发现不了；四是变形与装配控制——对称施焊、由中间向两端、配 jig 夹具与 strongback，配合 trial assembly（391）核 bolt hole alignment、camber（86）、root gap 与 dimensional report，plumb（366）与 alignment（147）在定位焊后、正式焊前各复测一次，进 ITP（241）hold point；五是商务与证据——定位焊要求写进 shop drawing（103）与 WPS（431），焊材批号、焊工号、预热记录进焊接记录与 site diary（450），因定位焊缺陷返工的人工走 dayworks（247），工期影响挂 extension of time 与 claim（64），别让现场一句「小焊点不算焊」把质量责任糊过去。往期连线：fillet weld（386）、butt weld（421）、weld throat（446）、welding procedure specification（431）、heat affected zone（436）、NDT（236）、ITP（241）、trial assembly（391）、mock-up（308）、shop drawing（103）、camber（86）、alignment（147）、plumb（366）、tolerance（3）、gusset（16）、cleat（371）、bracket（302）、base plate（106）、anchor bolt（26）、site diary（450）、dayworks（247）、claim（64）。一词双场景：tack 单用是「图钉、大头钉」（tin tack），航海里是「抢风调向」，由此有 take a different tack 换一种思路，马具里是「马鞍辔头」；weld 单用是「焊接、焊缝、结合部」。别把 tack weld 与 spot welding 电阻点焊、stitch weld 断续焊、seal weld 密封焊、temporary attachment 临时吊耳混场景。发音 /tæk weld/，tack 的 a 读 /æ/（不是 /tɑːk/），ck 读 /k/，weld 单音节 /weld/；短语主重音落在 TACK 与 WELD 两处，常作可数（a tack weld / tack welds），工艺名不可数（tack welding）。",
+      "collocation": "tack weld / tack welding / tack welder / tack up / tack weld length / tack spacing / tack size / stitch weld / intermittent weld / temporary weld / spot welding / seal weld（定位焊/点固焊/定位焊工/点固/定位焊长度/间距/焊脚/断续焊/临时焊/电阻点焊/密封焊）、fit-up / root gap / alignment / jig / fixture / clamp / strongback / dimensional report / distortion / shrinkage / camber / preheat / interpass temperature / heat input（装配/根部间隙/对齐/夹具/工装/卡具/加强背楞/尺寸报告/变形/收缩/起拱/预热/层间温度/热输入，第 86、391、431 期）、WPS / welder qualification / welding consumable / electrode / batch number / preheat record / hold point / ITP / visual inspection / grinding / remove defective tacks（焊接工艺规程/焊工资格/焊材/焊条/批号/预热记录/停止点/检验试验计划/目视检查/打磨/清除缺陷定位焊，第 431、241 期）、final weld / full weld / fillet weld / butt weld / weld throat / HAZ / NDT / UT / RT / MT / PT / weld defect / crack / slag inclusion / porosity（正式焊缝/满焊/角焊缝/对接焊缝/焊喉/热影响区/无损检测/超声/射线/磁粉/渗透/焊接缺陷/裂纹/夹渣/气孔，第 386、421、446、436、236 期）、trial assembly / mock-up / shop drawing / method statement / dayworks / site diary / variation order / claim（预拼装/实体样板/加工图/施工方案/计日工/施工日志/变更令/索赔，第 391、308、103、323、247、450、64 期）",
+      "examples": [
+        {
+          "en": "Use the same WPS and qualified welder for every tack weld as for the final weld — a cracked tack left under the fillet weld becomes a defect the UT report will never find.",
+          "zh": "每道定位焊都要用与正式焊缝相同的焊接工艺规程和合格焊工：压在角焊缝底下那道开裂的定位焊，会变成超声检测报告永远查不出来的缺陷。",
+          "audio": "audio/ex/tack-weld-1.mp3"
+        }
+      ],
+      "mnemonic": "tack 是「图钉」，先轻轻钉住位置再加固定——「A tack weld holds the fit-up; the final weld holds the load.」再记三件事：与正式焊缝同 WPS（431）、同焊材、同预热；开裂或夹渣的定位焊必须磨掉，别指望后焊盖住；对称、由中间向两端，配 trial assembly（391）与 camber（86）控变形。正好补上 fillet weld（386）之前「先怎么把构件摆住」那一环。串本期：「The tack weld decides the fit-up, cross ventilation decides whether the air moves, the letter of intent decides how far we may go, check-in decides how the delegation lands, and OKR decides what we can prove at the end of the quarter.」口语也说 tack 或 tack welding。",
+      "issue": 92,
+      "date": "2026-12-17",
+      "theme": "",
+      "gloss": "定位焊；点固焊",
+      "category": "钢结构",
+      "audio": "audio/tack-weld.mp3"
+    },
+    {
+      "word": "cross ventilation",
+      "phonetic": "/krɒs ˌventɪˈleɪʃn/",
+      "meaning": "利用建筑相对两侧开口的风压差，让空气横穿室内带走热量与湿气的被动式通风策略，中文「穿堂风、对流通风、交叉通风、贯穿式通风」，也叫 cross flow ventilation / through ventilation；与 single-sided ventilation 单侧通风、stack effect 烟囱效应热压通风（配 atrium（98）中庭、clerestory（232）高侧窗）、mechanical ventilation 机械通风、night purge 夜间通风对举。红线口诀：「Cross ventilation is a plan decision, not an equipment choice.」另一条更值钱：「Shade the glass first, then let the wind through.」为什么建筑设计线要补这一环：往期已有 ventilation（57）、daylighting（278）、shading device（432）、building envelope（407）、thermal bridge（401）、insulation（51）、clerestory（232）、louver（82）、atrium（98）、fenestration（237）、space planning（437）、bubble diagram（447）、design brief（417），缺的正是「湿热地区厂房能不能不靠空调把热排走」的那个方案级判断——它不由风机型号决定，而由进深、开口位置与可开启扇在平面阶段就定死。五个专业点：一是平面与进深——单侧通风有效进深约 2 至 2.5 倍层高，穿堂风可做到约 5 倍；进深、隔断 partition（92）与 load-bearing 墙位置要在 space planning（437）与 bubble diagram（447）阶段一起画，方案一旦定型，后期加风机只是补能耗不是补策略；二是开口与净通风面积——inlet 与 outlet 要相对且错位布置以免气流短路，有效开口面积按房间面积百分比估算，可开启扇、louver（82）百叶、纱窗与防盗格栅要逐层打折，别拿洞口面积当净通风面积；三是与围护和遮阳联动——先用 shading device（432）挡住太阳得热再谈通风，SHGC/g-value 与 daylighting（278）一起平衡，湿热地区配夜间通风与蓄热体 thermal mass 时还要防结露，vapour barrier（377）位置与 building envelope（407）气密性口径要统一；四是与结构和机电打架——portal frame（36）大跨与 curtain wall（113）/fenestration（237）分格决定可开启扇位置，catwalk（387）、plenum（347）与 reflected ceiling plan（382）综合会审时别让风管堵掉穿堂路，防雨百叶的 drainage（67）、虫网与风压下 egress（342）疏散门开启方向都要核；五是交付与验证——写进 design brief（417）与被动式策略说明，用 CFD 或简化风压估算支撑 status update（440），开口面积与可开启扇落到 shop drawing（103）与门窗详图，验收靠实测风速与 CO₂ 浓度，红线「A cross-ventilation arrow on the rendering（38） is not a ventilation strategy.」。往期连线：ventilation（57）、shading device（432）、building envelope（407）、thermal bridge（401）、insulation（51）、louver（82）、clerestory（232）、atrium（98）、fenestration（237）、curtain wall（113）、space planning（437）、bubble diagram（447）、design brief（417）、daylighting（278）、vapour barrier（377）、DPC、plenum（347）、reflected ceiling plan（382）、catwalk（387）、drainage（67）、egress（342）、rendering（38）、status update（440）、clash detection（397）。一词双场景：cross 单用是「穿过、交叉、十字；生气的」（cross the road、cross section 剖面、cross-check 交叉核对），ventilation 单用除「通风换气」还有「把意见公开说出来」（ventilate a grievance）；别把 cross ventilation 与 cross-contamination 交叉污染、cross breeze 口语穿堂微风、forced ventilation 强制通风、air changes per hour 换气次数混场景。发音 /krɒs ˌventɪˈleɪʃn/（美式 /krɔːs/），与 ventilation（57）同重音在 -LA-，cross 带次重音；常作不可数（rely on cross ventilation / provide cross ventilation），形容词用 cross-ventilated。",
+      "collocation": "cross ventilation / cross flow ventilation / through ventilation / single-sided ventilation / stack effect / night purge / passive design / natural ventilation / mechanical ventilation / air change rate（穿堂风/对流通风/贯穿通风/单侧通风/烟囱效应/夜间通风/被动式设计/自然通风/机械通风/换气次数）、inlet / outlet / openable area / effective opening / operable window / louver / jalousie / insect screen / grille / wind pressure / pressure difference / short-circuit / airflow path / depth of room / floor-to-ceiling height（进风口/出风口/可开启面积/有效开口/可开启窗/百叶/百叶窗/纱窗/格栅/风压/压差/气流短路/气流路径/房间进深/层高，第 82、232、437 期）、shading device / solar heat gain / SHGC / g-value / daylighting / glare / thermal mass / night cooling / condensation / vapour barrier / building envelope / insulation / thermal bridge（遮阳构件/太阳得热/得热系数/自然采光/眩光/蓄热体/夜间降温/结露/隔汽层/建筑围护/保温/热桥，第 432、377、407、401 期）、space planning / bubble diagram / design brief / floor plan / master plan / site plan / curtain wall / fenestration / reflected ceiling plan / plenum / catwalk / clash detection / CFD / wind tunnel / CO2 measurement / status update（空间规划/气泡图/设计任务书/平面图/总平面规划/场地平面/幕墙/门窗系统/天花反射图/静压箱/检修马道/碰撞检查/计算流体力学/风洞/二氧化碳实测/进展汇报，第 437、447、417、382、347、387、397、440 期）",
+      "examples": [
+        {
+          "en": "Keep the 18-metre bay open from the louver wall to the clerestory — cross ventilation is decided by the plan and the openable area, not by adding fans after the curtain wall is fixed.",
+          "zh": "把 18 米开间从百叶墙到高侧窗一路留通：穿堂风是平面和可开启面积决定的，不是幕墙定完再加几台风机就能补的。",
+          "audio": "audio/ex/cross-ventilation-1.mp3"
+        }
+      ],
+      "mnemonic": "cross（横穿）＋ ventilation（57）（通风）＝「风从这头进、那头出的那条穿堂路」。一句把红线钉住：「Cross ventilation is a plan decision, not an equipment choice.」再记三件事：开口要相对、别错位短路，净通风面积按百叶与纱窗逐层打折；先 shading device（432）挡太阳再谈风，湿热地区配夜间通风；大跨与幕墙分格在 space planning（437）阶段就得留可开启扇。串本期：「The tack weld decides the fit-up, cross ventilation decides whether the air moves, the letter of intent decides how far we may go, check-in decides how the delegation lands, and OKR decides what we can prove at the end of the quarter.」效果图上的箭头不算策略。",
+      "issue": 92,
+      "date": "2026-12-17",
+      "theme": "",
+      "gloss": "穿堂风；对流通风",
+      "category": "建筑设计",
+      "audio": "audio/cross-ventilation.mp3"
+    },
+    {
+      "word": "letter of intent",
+      "phonetic": "/ˈletər əv ɪnˈtent/",
+      "meaning": "正式合同签订前，由一方或双方签署、表达合作意向并约定后续谈判、排他、保密与前期工作安排的书面文件，中文「意向书、意向函、合作意向书」，缩写 LOI；相关文件还有 memorandum of understanding 谅解备忘录 MOU、heads of agreement 协议要点、expression of interest 意向表达 EOI（投标前用，与 LOI 不同阶段）。红线口诀：「An LOI is a maybe; an LOA is a yes; an L/C is how you get paid.」（收下第 80 期 letter of award（398）埋的「三封 L」伏笔）另一条更防身：「Never cut steel against an LOI.」为什么外贸线要补这一环：往期已有 letter of award（398）、tender（133）、bid bond（234）、negotiation（55）、due diligence（315）、signing ceremony（399）、purchase order（368）、proforma invoice（18）、letter of credit（39）、mobilization（400），缺的正是「客户催着先干起来、合同又没签」时最常签、也最容易被误当成授权的那一页纸。五个实操点：一是法律性质——是否具约束力完全看措辞，标准写法是「non-binding except for confidentiality, exclusivity, governing law, costs and termination」，别让一句 「the parties shall」 把意向书写成事实上的合同，签字人授权范围也要核；二是该写什么——范围 scope、暂定金额与计价口径、时间表与 exclusivity 期限、confidentiality、due diligence（315）资料清单、governing law 与 arbitration（99）条款、终止条件与各自承担费用、no obligation to proceed 免责声明；三是不该写什么——不发开工令、不承诺进场 mobilization（400）与产能、不据此下 cutting list（396）、开 purchase order（368） 或订钢，红线「LOI 只能买时间，不能买钢」；四是外贸与融资场景——买方拿 LOI 去申请信用证额度或外汇额度，卖方拿 LOI 去申请 bid bond（234）/performance bond（213），业主用 LOI 委托前期方案但设计费、知识产权归属与后续 tender（133）资格要写清；与 letter of award（398）分清「还没定 vs 已授标」，与 proforma invoice（18）分清「意向 vs 报价单据」；五是治理——编号、版本 revision（392）、授权签署、进 decision log（445）与 minutes（320），写明失效日期并纳入 change control（430），过期自动作废，别让三年前的一纸 LOI 被翻出来当 claim（64）依据。往期连线：letter of award（398）、tender（133）、bid bond（234）、negotiation（55）、due diligence（315）、signing ceremony（399）、purchase order（368）、proforma invoice（18）、letter of credit（39）、performance bond（213）、mobilization（400）、cutting list（396）、arbitration（99）、revision（392）、decision log（445）、minutes（320）、change control（430）、status update（440）、claim（64）、exchange rate（268）、counteroffer（46）、quotation（1）。一词双场景：letter 单用是「信、函；字母」（letter of credit（39）信用证、letter of award（398）中标通知书、cover letter 附信、letters 文学），intent 单用是「意图、故意」（with intent 蓄意、letter of intent 意向书、intention 名词）；别把 letter of intent 与 letter of credit（39）、letter of award（398）、letter of guarantee 保函、memorandum of understanding 混场景。发音 /ˈletər əv ɪnˈtent/（美式 /ˈletər/ 带 r 化），主重音落在 LET- 与 -TENT 两处，of 弱读 /əv/；缩写 LOI 按字母逐个念 /ˌel əʊ ˈaɪ/，别读成一个词。常作可数（an LOI / a letter of intent / two LOIs）。",
+      "collocation": "letter of intent / LOI / sign an LOI / non-binding LOI / binding provisions / memorandum of understanding / MOU / heads of agreement / expression of interest / EOI / exclusive negotiation / confidentiality / NDA / governing law / no obligation to proceed（意向书/签署意向书/不具约束力/约束性条款/谅解备忘录/协议要点/意向表达/排他谈判/保密/保密协议/适用法/无缔约义务，第 55、315、99 期）、scope of work / indicative price / validity / exclusivity period / due diligence / data room / feasibility study / design fee / IP ownership / termination / costs / authorised signatory（工作范围/暂定价/有效期/排他期/尽职调查/资料室/可研/设计费/知识产权归属/终止/费用/授权签署人，第 315、417 期）、letter of award / tender / bid bond / performance bond / advance payment bond / letter of credit / proforma invoice / purchase order / signing ceremony / mobilization / exchange rate（中标通知书/投标/投标保函/履约保函/预付款保函/信用证/形式发票/采购订单/签约仪式/进场动员/汇率，第 398、133、234、213、39、18、368、399、400、268 期）、cutting list / shop drawing / status update / revision / decision log / minutes / change control / claim / arbitration（下料清单/加工图/进展汇报/图纸升版/决策日志/会议纪要/变更控制/索赔/仲裁，第 396、103、440、392、445、320、430、64、99 期）",
+      "examples": [
+        {
+          "en": "Sign the LOI for the feasibility study, but keep it non-binding and do not issue the purchase order or cut a single tonne of steel until the contract and the L/C are in place.",
+          "zh": "可研阶段的意向书可以签，但要写明不具约束力；合同和信用证没落地之前，别开采购订单，也别下料一吨钢。",
+          "audio": "audio/ex/letter-of-intent-1.mp3"
+        }
+      ],
+      "mnemonic": "letter（函）＋ intent（意向）＝「把『我们有意』写下来、但还没到『我们成交』的那张纸」。一句把红线钉住：「An LOI is a maybe; an LOA is a yes; an L/C is how you get paid.」再记三件事：写清哪些条款有约束力（保密/排他/适用法/费用），其余标 non-binding；绝不凭 LOI 下 cutting list（396）、进场 mobilization（400）或开 performance bond（213）；编号、版本 revision（392）与失效日期进 decision log（445）。正好收下第 80 期 letter of award（398）埋的「三封 L」伏笔。串本期：「The tack weld decides the fit-up, cross ventilation decides whether the air moves, the letter of intent decides how far we may go, check-in decides how the delegation lands, and OKR decides what we can prove at the end of the quarter.」",
+      "issue": 92,
+      "date": "2026-12-17",
+      "theme": "",
+      "gloss": "意向书；意向函（LOI）",
+      "category": "外贸",
+      "audio": "audio/letter-of-intent.mp3"
+    },
+    {
+      "word": "check-in",
+      "phonetic": "/ˈtʃek ɪn/",
+      "meaning": "到达酒店、会场或机场时办理登记、核验身份、领取房卡/证件/登机牌的手续，中文「入住登记、报到、签到、值机、办理登机」；动词短语写 check in（两词），名词与形容词写 check-in（带连字符）。红线口诀：「The sign-in sheet is for safety; the check-in is for the room.」（与第 86 期 sign-in sheet（429）划清）另一条更贴接待：「Check-in is the first ten minutes the delegation actually feels your itinerary.」为什么客户接待线要补这一环：往期已有 rooming list（454）、concierge（449）、airport transfer（439）、itinerary（5）、accommodation（50）、meet and greet（359）、escort（149）、welcome kit（259）、visitor badge（409）、sign-in sheet（429），缺的正是「分房表发过去之后、客人真正拿到房卡之前」那一道最容易排长队的手续。五个实操点：一是时间——酒店 check-in time 通常 14:00 或 15:00，按 airport transfer（439）的 ETA（274）与 jet lag（189）倒排，早到要提前谈 early check-in 或半天房费，晚到 late arrival 要留房并给酒店 guarantee 担保；二是资料——护照拼写与 visa（155）有效期、rooming list（454）的房型与 dietary requirement（299）备注、按 protocol（79）层级排楼层与房型，姓名一律以护照为准（与 name badge（339）、place card（364）、business card 同源），公司付账要写明 bill to company 授权与不含项（minibar/洗衣/电话），押金 deposit（13）由谁付先说清；三是现场动线——机场 meet and greet（359）→ escort（149）→ 酒店 front desk / concierge（449）→ 房卡与 welcome kit（259）分发 → 当次确认次晨早餐时间地点与 itinerary（5），最好由单一 point of contact（424）或 liaison（94）统一收护照代办，别让六位客人在前台各填一张表；四是与证件安全类词分清——sign-in sheet（429）是现场安全记录（配 induction（165）、visitor badge（409）、personal protective equipment（419）），registration 是会议注册，check-in 才是住宿/航班的身份与房间手续，权限归 visitor badge（409）管；五是异常与证据——房型不符、无房、押金争议、提前退房改签都经 point of contact（424）单点收口，变更写进 itinerary（5）并给全组 heads-up（340），费用按 reimbursement（16）或 per diem（345）口径结算，事后 thank-you note（384）里可顺带确认行程。往期连线：rooming list（454）、concierge（449）、airport transfer（439）、itinerary（5）、accommodation（50）、meet and greet（359）、escort（149）、welcome kit（259）、point of contact（424）、liaison（94）、sign-in sheet（429）、visitor badge（409）、induction（165）、personal protective equipment（419）、name badge（339）、place card（364）、protocol（79）、dietary requirement（299）、deposit（13）、visa（155）、jet lag（189）、ETA（274）、heads-up（340）、reimbursement（80）、per diem（345）、thank-you note（384）、no-show、seating arrangement（333）。一词双场景：check 单用是「检查、核对；支票」（check the drawing 审图、bank check 支票、quality check 质检），in 单用是「在里面、进入」；check in 在机场是「值机」（check-in desk 值机柜台、check-in baggage 托运行李、online check-in 网上值机），在酒店是「入住」，在会场是「报到」，社交义 check in with sb 是「问候、确认近况」（与 follow-up（25）、status update（440）呼应）。发音 /ˈtʃek ɪn/，名词/形容词重音在 CHECK，动词短语 check in 两处都重读；连字符别丢（名词 a check-in、动词 check in）。常作可数（a smooth check-in）或不可数（check-in opens at 3 p.m.）。",
+      "collocation": "check-in / check in / check-in time / check-in desk / check-in counter / online check-in / early check-in / late arrival / express check-in / check-out / express check-out / front desk / reception / concierge / room key / key card（入住登记/办理入住/入住时间/值机柜台/网上值机/提前入住/晚到/快速入住/退房/快速退房/前台/接待/礼宾/房卡，第 449、454 期）、rooming list / room type / twin room / suite / passport spelling / visa validity / bill to company / company account / deposit / incidental charges / minibar / guarantee / late check-out（分房表/房型/双床房/套房/护照拼写/签证有效期/公司付账/公司账户/押金/杂费/迷你吧/留房担保/延迟退房，第 454、155、13 期）、airport transfer / meet and greet / escort / welcome kit / itinerary / point of contact / liaison / guest list / RSVP / dietary requirement / protocol / jet lag / ETA（机场接送/迎候/陪同/接待资料袋/行程/对接人/联络人/宾客名单/敬请回复/饮食禁忌/礼宾规程/时差/预计到达时间，第 439、359、149、259、5、424、94、299、79、189、274 期）、sign-in sheet / visitor badge / induction / personal protective equipment / name badge / place card / heads-up / reimbursement / per diem / no-show / thank-you note（签到表/访客证/入场教育/个人防护装备/姓名牌/席卡/提前告知/报销/每日补贴/爽约/感谢信，第 429、409、165、419、339、364、340、80、345、384 期）",
+      "examples": [
+        {
+          "en": "Send the rooming list to the concierge a day ahead and have one point of contact handle the check-in — six delegates filling in six forms at the front desk is not the welcome we promised in the itinerary.",
+          "zh": "提前一天把分房表发给礼宾台，入住登记由单一对接人统一办：六位客人在前台各填一张表，可不是行程里承诺的那个迎接。",
+          "audio": "audio/ex/check-in-1.mp3"
+        }
+      ],
+      "mnemonic": "check（核对）＋ in（进来）＝「核对身份、把人接进房间/会场/航班的那道手续」。一句把红线钉住：「The sign-in sheet is for safety; the check-in is for the room.」再记三件事：按护照拼写与 rooming list（454）核房型，提前谈 early check-in 并给 jet lag（189）留缓冲；机场/酒店/会场三场景分别叫值机、入住、报到；接待动线由 point of contact（424）收口，welcome kit（259）与 itinerary（5）当场交到手上。正好接上第 91 期 rooming list（454）与第 90 期 concierge（449）。串本期：「The tack weld decides the fit-up, cross ventilation decides whether the air moves, the letter of intent decides how far we may go, check-in decides how the delegation lands, and OKR decides what we can prove at the end of the quarter.」",
+      "issue": 92,
+      "date": "2026-12-17",
+      "theme": "",
+      "gloss": "入住登记；值机；报到",
+      "category": "客户接待",
+      "audio": "audio/check-in.mp3"
+    },
+    {
+      "word": "OKR",
+      "phonetic": "/ˌəʊ keɪ ˈɑː/",
+      "meaning": "把「想达成什么」（O，Objective，定性、有方向感）与「怎么证明达成了」（KR，Key Results，定量、可验收）成对写下来的目标管理方法，中文「目标与关键成果法、OKR 目标管理法」，全称 objectives and key results，源自 Intel、经 Google 普及；与 KPI（280）关键绩效指标、milestone（115）里程碑、deliverable（275）可交付成果、appraisal（125）绩效评估、status update（440）进展汇报、daily stand-up（385）站会、retrospective（405）复盘、decision log（445）决策日志构成一条管理线。红线口诀：「KPI measures the run; OKR sets the direction.」另一条更实用：「A key result is an outcome, not an activity.」为什么职场线要补这一环：往期已有 KPI（280）、milestone（115）、deliverable（275）、action item（251）、status update（440）、retrospective（405）、lessons learned、change control（430）、decision log（445）、standard operating procedure，缺的正是「季度初把方向翻译成季末能验收的证据」那一层——不然进展汇报永远在写「加强了、推进了、优化了」。五个实操点：一是写法——每个 O 一句话、配 2 至 4 条 KR，KR 必须有数字或可验收终态（「首批发运 discrepancy（333）为零」「shop drawing（103）一次报审通过率 90%」），动词用 reduce / ship / sign / cut 这类结果动词，别写 hold a meeting 或 strengthen checking 这类活动；二是与 KPI 分工——KPI（280）是持续监控的体检指标（准时交付率、一次合格率），OKR 是这一季度要撬动的那点变化；KPI 常挂考核与奖金，OKR 原则上不直接挂钩薪酬，一挂钩就没人敢写有挑战的目标；三是节奏——季度设定、周或双周 status update（440）更新置信度（0~1 或红黄绿）、季末自评打分 0.7 左右属健康，配 daily stand-up（385）暴露 blocker、retrospective（405）复盘后回写下一轮；四是对齐与治理——公司→部门→个人逐层对齐但不要求逐字承接，跨部门 KR 必须在 RACI（184）与 stakeholder（170）上写明 owner，进 kickoff（179）、minutes（320）与 decision log（445），与 change control（430）的变更流程口径一致；五是海外项目语境——把「clean bill of lading（453）零不符点」「cutting list（396）出图周期降到 3 天」「trial assembly（391）一次通过」写成 KR 才有意义，红线「A KR you cannot verify at the end of the quarter is a wish, not a key result.」（与 risk register（415）的「A risk without an owner and a review date is a wish」同款）。往期连线：KPI（280）、milestone（115）、deliverable（275）、action item（251）、status update（440）、daily stand-up（385）、retrospective（405）、decision log（445）、appraisal（125）、RACI（184）、stakeholder（170）、kickoff（179）、minutes（320）、change control（430）、risk register（415）、lessons learned、work-life balance、bandwidth、priority、scope creep（370）、discrepancy（333）、clean bill of lading（453）、cutting list（396）、shop drawing（103）、trial assembly（391）。一词双场景：objective 单用是「目标；客观的」（objectivity 客观性、object 物体/反对），key 单用是「钥匙、关键、答案、琴键」（key result 关键成果、key account 大客户），result 单用是「结果、成绩」；缩写 OKR 按字母逐个念 /ˌəʊ keɪ ˈɑː(r)/（英式）/ˌoʊ keɪ ˈɑːr/（美式），别读成一个词，也别与 OCR 光学字符识别、OK 混淆。常作可数（an OKR / our Q1 OKRs / the OKR cycle）。",
+      "collocation": "objectives and key results / OKR / objective / key result / OKR cycle / quarterly OKRs / set OKRs / align OKRs / confidence score / 0 to 1 scoring / red-amber-green / stretch goal / committed goal / outcome vs output / activity trap（目标与关键成果法/目标/关键成果/OKR 周期/季度 OKR/设定 OKR/对齐 OKR/置信度/0-1 打分/红黄绿/挑战性目标/承诺型目标/结果 vs 产出/活动陷阱）、KPI / metric / performance indicator / appraisal / performance review / milestone / deliverable / action item / status update / daily stand-up / blocker / retrospective / lessons learned / decision log / RACI / stakeholder / kickoff / minutes（关键绩效指标/度量/绩效指标/绩效评估/绩效面谈/里程碑/可交付成果/行动项/进展汇报/每日站会/阻塞项/复盘/经验教训/决策日志/责任分配矩阵/相关方/启动会/会议纪要，第 280、125、115、275、251、440、385、405、445、184、170、179、320 期）、change control / risk register / scope creep / work-life balance / bandwidth / priority / follow-up / heads-up / escalation（变更控制/风险登记册/范围蔓延/工作生活平衡/精力余量/优先级/跟进/提前告知/升级上报，第 430、415、370、25、340、175 期）、zero discrepancies / on-time submission / first-pass approval / cycle time / throughput / defect rate / verify at quarter end / measurable / verifiable / owner（零不符点/按时报审/一次通过率/周期时间/吞吐量/缺陷率/季末可验收/可度量/可验证/责任人，第 333、103、396、391 期）",
+      "examples": [
+        {
+          "en": "Make \"zero discrepancies on the first L/C presentation\" a key result, not \"improve document checking\" — a KR you cannot verify at the end of the quarter is a wish, not a goal.",
+          "zh": "把「首次信用证交单零不符点」写成关键成果，而不是「加强单证审核」：季末无法验收的 KR，是愿望，不是目标。",
+          "audio": "audio/ex/okr-1.mp3"
+        }
+      ],
+      "mnemonic": "O（Objective 去哪）＋ KR（Key Results 怎么证明到了）＝「一句话的方向 + 几条带数字的证据」。一句把红线钉住：「KPI measures the run; OKR sets the direction.」再记三件事：KR 写结果不写动作、必须可验收；KPI（280）挂考核、OKR 别直接挂奖金；季度设、status update（440）更新置信度、retrospective（405）收口下一轮。串本期：「The tack weld decides the fit-up, cross ventilation decides whether the air moves, the letter of intent decides how far we may go, check-in decides how the delegation lands, and OKR decides what we can prove at the end of the quarter.」字母词按字母逐个念 /ˌəʊ keɪ ˈɑː/。",
+      "issue": 92,
+      "date": "2026-12-17",
+      "theme": "",
+      "gloss": "目标与关键成果法；OKR",
+      "category": "职场",
+      "audio": "audio/okr.mp3"
     }
   ]
 }

@@ -1819,5 +1819,25 @@
   "exit interview": {
     "gloss": "离职面谈；离职访谈",
     "category": "职场"
+  },
+  "tack weld": {
+    "gloss": "定位焊；点固焊",
+    "category": "钢结构"
+  },
+  "cross ventilation": {
+    "gloss": "穿堂风；对流通风",
+    "category": "建筑设计"
+  },
+  "letter of intent": {
+    "gloss": "意向书；意向函（LOI）",
+    "category": "外贸"
+  },
+  "check-in": {
+    "gloss": "入住登记；值机；报到",
+    "category": "客户接待"
+  },
+  "okr": {
+    "gloss": "目标与关键成果法；OKR",
+    "category": "职场"
   }
 }
