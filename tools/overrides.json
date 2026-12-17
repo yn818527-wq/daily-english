@@ -1839,5 +1839,25 @@
   "okr": {
     "gloss": "目标与关键成果法；OKR",
     "category": "职场"
+  },
+  "welding procedure qualification record": {
+    "gloss": "焊接工艺评定记录；PQR",
+    "category": "钢结构"
+  },
+  "room schedule": {
+    "gloss": "房间表；房间功能面积表",
+    "category": "建筑设计"
+  },
+  "bill of exchange": {
+    "gloss": "汇票；押汇汇票",
+    "category": "外贸"
+  },
+  "invitation letter": {
+    "gloss": "邀请函；商务邀请函",
+    "category": "客户接待"
+  },
+  "parking lot": {
+    "gloss": "待议事项清单；议题暂存区",
+    "category": "职场"
   }
 }
