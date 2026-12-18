@@ -1859,5 +1859,25 @@
   "parking lot": {
     "gloss": "待议事项清单；议题暂存区",
     "category": "职场"
+  },
+  "hot work permit": {
+    "gloss": "动火作业许可证；动火证",
+    "category": "钢结构"
+  },
+  "title block": {
+    "gloss": "图签；标题栏",
+    "category": "建筑设计"
+  },
+  "ddp": {
+    "gloss": "完税后交货（Incoterms）",
+    "category": "外贸"
+  },
+  "hospitality suite": {
+    "gloss": "贵宾接待室；贵宾休息室",
+    "category": "客户接待"
+  },
+  "critical path": {
+    "gloss": "关键路径；关键线路",
+    "category": "职场"
   }
 }
