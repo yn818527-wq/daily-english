@@ -1879,5 +1879,25 @@
   "critical path": {
     "gloss": "关键路径；关键线路",
     "category": "职场"
+  },
+  "fit-up": {
+    "gloss": "组对；装配贴合；组对间隙",
+    "category": "钢结构"
+  },
+  "universal design": {
+    "gloss": "通用设计；无障碍通用设计",
+    "category": "建筑设计"
+  },
+  "certificate of conformity": {
+    "gloss": "符合性证书；合格证明（CoC）",
+    "category": "外贸"
+  },
+  "welcome address": {
+    "gloss": "欢迎致辞；欢迎词",
+    "category": "客户接待"
+  },
+  "resource levelling": {
+    "gloss": "资源平衡；资源均衡",
+    "category": "职场"
   }
 }
