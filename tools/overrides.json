@@ -1899,5 +1899,25 @@
   "resource levelling": {
     "gloss": "资源平衡；资源均衡",
     "category": "职场"
+  },
+  "cold-formed steel": {
+    "gloss": "冷弯型钢；冷弯薄壁型钢",
+    "category": "钢结构"
+  },
+  "schematic design": {
+    "gloss": "方案设计；方案阶段",
+    "category": "建筑设计"
+  },
+  "landed cost": {
+    "gloss": "落地成本；到岸总成本",
+    "category": "外贸"
+  },
+  "guest of honour": {
+    "gloss": "主宾；主客",
+    "category": "客户接待"
+  },
+  "scope of work": {
+    "gloss": "工作范围；承包范围",
+    "category": "职场"
   }
 }

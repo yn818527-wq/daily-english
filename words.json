@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20",
-  "total": 475,
+  "updated": "2026-12-21",
+  "total": 480,
   "words": [
     {
       "word": "truss",
@@ -9601,6 +9601,106 @@
       "gloss": "资源平衡；资源均衡",
       "category": "职场",
       "audio": "audio/resource-levelling.mp3"
+    },
+    {
+      "word": "cold-formed steel",
+      "phonetic": "/ˌkoʊld ˈfɔːrmd stiːl/",
+      "meaning": "在常温下把薄钢板或带钢经辊压、折弯成 C、Z、U、L 等截面，不加热、不经热轧成型的钢材与构件体系，中文「冷弯型钢、冷弯薄壁型钢、冷成型钢、冷弯薄壁型钢结构」，也叫 cold-formed section、light-gauge steel（LGS）、cold-rolled section，缩写 CFS；典型用途是 purlin（6）、girt（261）、轻钢龙骨、模块化箱体骨架与夹芯板支承。红线口诀：「Cold-formed steel is thin on purpose — do not design it like a hot-rolled beam.」另一条更贴计算书：「A cold-formed section fails locally long before it fails globally.」为什么钢结构线要补这一环：往期已有 purlin（6）、girt（261）、sandwich panel（126）、cladding（47）、galvanize（7）、steel grade（416）、yield strength（341）、slenderness ratio（401）、buckling（281）、beam（141）、web、flange、cutting list（396）、shop drawing（103），讲的是热轧主结构与围护分层，缺的正是「薄板靠形状而不是靠厚度换刚度」这一整套体系——海外轻钢安置房与模块化营房出口，最常出问题的不是主刚架，而是 1.5 毫米的檩条按热轧梁的思路选小了。五个实操点：一是与热轧分工，热轧 H/I 型钢壁厚、按截面屈服设计，CFS 通常 0.8～3 毫米、宽厚比大，先出现 local buckling 局部屈曲、distortional buckling 畸变屈曲与 lateral-torsional buckling，规范走 AISI S100、EN 1993-1-3、AS/NZS 4600 的有效宽度 effective width 法，不能直接套 slenderness ratio（401）与 buckling（281）的热轧算法；二是截面与标注，C 型做檩条墙梁、Z 型可搭接做连续檩、lipped channel 卷边提高局部稳定、hat 与 sigma 用于特定收边，规格必须写清厚度、屈服强度、镀层三项，只写「C200」等于没写，加工含 roll forming 辊压、punching 冲孔、springback 回弹与冷弯残余应力；三是连接与防腐，self-drilling screw 自钻自钻螺钉、bolt、rivet 为主，薄板焊接易烧穿，镀层按 galvanize（7）、Zn-Al-Mg、coating（136）、primer（301）体系走，切割面必须补漆，与 sandwich panel（126）、cladding（47）组成围护时要同时核 thermal bridge（402）与 vapour barrier（377）；四是深化与证据链，孔位、搭接长度与 nesting 排料进 shop drawing（103）与 cutting list（396），按 tolerance（3）验收、按 mill certificate（332）与 steel grade（416）核对材质，ITP（241）里设材质与镀层的 hold point；五是海外语境，AISI S100（美）、EN 1993-1-3（欧）、AS/NZS 4600、GB 50018 口径不同，轻钢构件体积占优但怕磕碰变形，packing list（59）、dunnage（304）与装柜方案要防压弯，薄壁升温快，fire rating（132）与 fireproofing（356）不能照热轧钢构经验估。往期连线：purlin（6）、girt（261）、sandwich panel（126）、cladding（47）、galvanize（7）、coating（136）、primer（301）、steel grade（416）、yield strength（341）、slenderness ratio（401）、buckling（281）、beam（141）、cutting list（396）、shop drawing（103）、tolerance（3）、mill certificate（332）、ITP（241）、thermal bridge（402）、vapour barrier（377）、module（317）、fireproofing（356）、packing list（59）、dunnage（304）。",
+      "collocation": "cold-formed steel / cold-formed section / cold-rolled section / light-gauge steel / LGS / CFS / cold-formed steel framing / roll forming / roll-formed / press braking（冷弯型钢/冷弯截面/冷轧成型截面/轻钢/轻钢龙骨体系/冷成型钢/辊压成型/辊压成型的/折弯成型，第 6、261 期）、C section / Z section / Zed purlin / lipped channel / hat section / sigma section / gauge / wall thickness / yield strength / coating weight / galvanized / Zn-Al-Mg（C 型/Z 型/Z 型檩条/卷边槽钢/帽形截面/几字截面/板厚规格/壁厚/屈服强度/镀层重量/镀锌/锌铝镁，第 7、416、341 期）、local buckling / distortional buckling / lateral-torsional buckling / effective width / effective section / width-to-thickness ratio / AISI S100 / EN 1993-1-3 / AS/NZS 4600（局部屈曲/畸变屈曲/弯扭屈曲/有效宽度/有效截面/宽厚比/美标冷弯规范/欧标冷弯规范/澳新冷弯规范，第 401、281 期）、self-drilling screw / self-tapping screw / blind rivet / bolted connection / lap / splice / springback / residual stress / punching / nesting / cutting list / shop drawing / mill certificate / ITP / hold point（自钻螺钉/自攻螺钉/抽芯铆钉/螺栓连接/搭接/拼接/回弹/残余应力/冲孔/套料排料/下料清单/深化图/材质证明书/检验试验计划/停止点，第 396、103、332、241 期）",
+      "examples": [
+        {
+          "en": "Never size a cold-formed purlin by yield strength alone — at 1.5 mm the section loses its lip to local buckling long before the steel yields.",
+          "zh": "别只按屈服强度选冷弯檩条：1.5 毫米的截面往往先局部屈曲丢掉卷边，钢材还没屈服。",
+          "audio": "audio/ex/cold-formed-steel-1.mp3"
+        }
+      ],
+      "mnemonic": "cold（不加热）＋ formed（辊压折弯成型）＋ steel ＝「常温下把薄板折出刚度的钢」。一句把红线钉住：「Cold-formed steel is thin on purpose — do not design it like a hot-rolled beam.」再记三件事：薄壁先算局部屈曲再谈强度；规格要写厚度、屈服、镀层三项；别拿热轧 H 型钢的算法套它。正好接第 2 期 purlin（6）、第 53 期 girt（261）与第 26 期 sandwich panel（126），给轻钢模块房补上材料体系那一层，也别和 cold-rolled 冷轧板卷的贸易口径混。串本期：「Cold-formed steel decides what the frame is made of, schematic design decides when the idea is frozen, landed cost decides what the offer really costs, the guest of honour decides who the day is built around, and the scope of work decides where our responsibility stops.」",
+      "issue": 96,
+      "date": "2026-12-21",
+      "theme": "",
+      "gloss": "冷弯型钢；冷弯薄壁型钢",
+      "category": "钢结构",
+      "audio": "audio/cold-formed-steel.mp3"
+    },
+    {
+      "word": "schematic design",
+      "phonetic": "/skiːˈmætɪk dɪˈzaɪn/",
+      "meaning": "建筑与工程设计流程中最早的正式阶段，把业主需求转成体量、功能关系、流线与主要结构机电体系的选择，供决策与报规，中文「方案设计、概念设计、方案阶段、SD 阶段」，也叫 concept design、SD；后续依次为 design development（DD，扩初/技术设计）与 construction documents（CD，施工图），国内常对应方案、初设、施工图三段，海外常说 IFC（issued for construction）为施工版。红线口诀：「Schematic design is where the expensive decisions are still cheap.」另一条更值钱：「Freeze the concept before you dimension the walls.」为什么建筑设计线要补这一环：往期已有 design brief（417）、space planning（437）、bubble diagram（447）、room schedule（462）、massing（293）、floor plan（138）、rendering（38）、floor area ratio（442）、site coverage（452）、setback（173）、zoning（297）、parametric design（427）、change control（430）、revision（392）、title block（467）、clash detection（397），把「需求→关系→清单→图纸→变更」逐段补齐了，缺的正是统摄这些动作的阶段概念与 freeze 闸门——海外项目争议常不在某张图画错，而在方案尚未冻结就发了加工图。五个实操点：一是输入与输出，输入 design brief（417）、room schedule（462）与 floor area ratio（442）、site coverage（452）、setback（173）、zoning（297）等指标，输出 massing（293）、bubble diagram（447）、space planning（437）、floor plan（138）草案、rendering（38）、outline specification 与方案估算，红线「If it is not in the room schedule, it will not be in the BOQ」（第 93 期）；二是阶段闸门，SD→DD→CD/IFC 各段 freeze 后走 change control（430）、revision（392）、title block（467）与 decision log（445），签认要留痕，红线「Accessibility added after IFC is a variation order, not a design feature」（第 95 期）；三是结构机电同步，方案期就要定 grid line（127）、bay（321）、clear height（262）、moment connection（376）体系、building envelope（407）、shading device（432）、cross ventilation（457）与 plenum（347）、reflected ceiling plan（382）的预留，否则 clash detection（397）在施工图阶段必爆；四是造价与报审，SD 阶段用 bill of quantities（289）、provisional sum（294）、parametric design（427）、module（317）做方案比选，估算精度低却锁定大部分成本，报审要 code compliance matrix、fire rating（132）、egress（342）与 universal design（472）；五是海外语境，业主常按 AIA/FIDIC 阶段付费，SD 交付物清单写进 scope of work（本期）与 payment terms（433），中东、非洲审图周期按 lead time（9）倒排，别把国内「方案过了就开工」的习惯带出去。往期连线：design brief（417）、space planning（437）、bubble diagram（447）、room schedule（462）、massing（293）、floor plan（138）、rendering（38）、floor area ratio（442）、site coverage（452）、setback（173）、zoning（297）、parametric design（427）、change control（430）、revision（392）、title block（467）、decision log（445）、clash detection（397）、grid line（127）、bay（321）、clear height（262）、building envelope（407）、shading device（432）、cross ventilation（457）、plenum（347）、reflected ceiling plan（382）、bill of quantities（289）、provisional sum（294）、module（317）、egress（342）、universal design（472）、payment terms（433）、lead time（9）。",
+      "collocation": "schematic design / concept design / SD / design development / DD / construction documents / CD / issued for construction / IFC / design stage / design freeze / freeze the concept / stage gate / sign-off（方案设计/概念设计/方案阶段/技术设计/扩初阶段/施工图文件/施工图阶段/施工版图纸/施工版/设计阶段/设计冻结/冻结概念/阶段闸门/签认，第 430、392 期）、design brief / room schedule / space planning / bubble diagram / massing / floor plan / rendering / outline specification / site analysis / adjacency matrix / stacking / circulation（设计任务书/房间表/空间规划/气泡图/体量/平面图/效果图/概要规格/场地分析/邻接矩阵/竖向叠合/流线，第 417、462、437、447、293、138、38 期）、floor area ratio / site coverage / setback / zoning / building envelope / shading device / cross ventilation / plenum / reflected ceiling plan / clash detection / grid line / bay / clear height（容积率/建筑密度/退线/分区/建筑围护/遮阳构件/穿堂风/吊顶空腔/天花反射图/碰撞检查/轴线/柱距/净高，第 442、452、173、297、407、432、457、347、382、397、127、321、262 期）、design rationale / code compliance matrix / cost estimate / bill of quantities / provisional sum / change control / variation order / revision / decision log / payment terms / scope of work（设计说明/规范符合性矩阵/估算/工程量清单/暂列金额/变更控制/变更令/图纸升版/决策日志/付款条件/工作范围，第 289、294、430、208、392、445、433 期）",
+      "examples": [
+        {
+          "en": "Freeze the schematic design before you issue the cutting list — a bay moved at concept stage costs a sketch, the same bay moved at IFC costs a variation order.",
+          "zh": "下料清单发出前先把方案设计冻结：概念阶段挪一个柱距只是一笔草图，施工图之后挪同一个柱距就是一张变更令。",
+          "audio": "audio/ex/schematic-design-1.mp3"
+        }
+      ],
+      "mnemonic": "schematic（示意、纲要）＋ design ＝「还只画关系与体量、却已经把钱定下来的那一阶段」。一句把红线钉住：「Schematic design is where the expensive decisions are still cheap.」再记三件事：SD→DD→CD/IFC 三段各有 freeze 闸门；冻结之后改方案走 change control（430）与 variation order（208）；它与 shop drawing（103）、as-built drawing（246）分属图纸家族的首尾。串本期：「Cold-formed steel decides what the frame is made of, schematic design decides when the idea is frozen, landed cost decides what the offer really costs, the guest of honour decides who the day is built around, and the scope of work decides where our responsibility stops.」",
+      "issue": 96,
+      "date": "2026-12-21",
+      "theme": "",
+      "gloss": "方案设计；方案阶段",
+      "category": "建筑设计",
+      "audio": "audio/schematic-design.mp3"
+    },
+    {
+      "word": "landed cost",
+      "phonetic": "/ˈlændɪd kɒst/",
+      "meaning": "一批货从出厂到买方指定地点可投入使用为止的全部成本，含货值、运保费、关税与税费、清关、港杂、内陆运输、检验认证、汇率与资金占用，中文「落地成本、到岸总成本、完税到货成本、总到货成本」，也叫 total landed cost、landed price、delivered cost。红线口诀：「FOB is a price; landed cost is the decision.」另一条更贴报价会：「A quotation is not competitive until it is landed.」为什么外贸线要补这一环：往期已有 quotation（4）、proforma invoice（18）、commercial invoice（318）、EXW（139）、FOB（104）、CIF（114）、DAP（279）、DDP（468）、Incoterms（123）、freight（24）、cargo insurance（383）、surcharge（154）、tariff（119）、anti-dumping duty（403）、HS code（109）、customs broker（408）、certificate of conformity（473）、demurrage（148）、detention（169）、gross margin（223）、exchange rate（269），把「价格条款→运输→税费→单证」逐段补齐，缺的正是把这些加总到「到场口径」的那一笔账——客户拿两份报价来砍价时，离岸价便宜 3% 而落地成本贵 8% 的情形在非洲、南美项目里极常见。五个实操点：一是构成清单，ex-works 货值→内陆运输与装箱（packing list（59）、dunnage（304））→海空运 freight（24）与 cargo insurance（383）、surcharge（154）→tariff（119）、anti-dumping duty（403）、VAT/GST→customs broker（408）与 certificate of conformity（473）/PVoC 检验费→demurrage（148）、detention（169）→目的港到现场内陆运输与卸货→exchange rate（269）与 letter of credit（39）资金成本；二是按 Incoterms 分摊，EXW（139）→FOB（104）→CIF（114）→DAP（279）→DDP（468）逐段把成本与风险从买方移到卖方，只有 DDP 由卖方付进口税并须做 importer of record，报价前先按 HS code（109）算税，红线「Delivered does not mean unloaded」（第 94 期）；三是报价与毛利，quotation（4）、proforma invoice（18）、commercial invoice（318）、payment terms（433）、gross margin（223）都要挂同一版 landed cost，duty drawback（448）、bonded warehouse（388）、FORM E（418）与 rules of origin（428）是把它合法降下来的工具，红线「You cannot negotiate a tariff — you can only price it」；四是敏感性与合同，汇率、燃油附加费、旺季附加费、滞期、认证重验与税率调整按 contingency（375）留缓冲，写清由谁承担，否则事后走 variation order（208）与 claim（64）；五是海外语境，非洲、南美内陆段常比海运还贵，中东 SASO/SABER 认证、南美清关时效都要让客户看到「到现场」的口径，与 pre-shipment inspection（378）、shipping advice（413）、delivery order（353）单据链保持一致。往期连线：quotation（4）、proforma invoice（18）、commercial invoice（318）、EXW（139）、FOB（104）、CIF（114）、DAP（279）、DDP（468）、Incoterms（123）、freight（24）、cargo insurance（383）、surcharge（154）、tariff（119）、anti-dumping duty（403）、HS code（109）、customs broker（408）、certificate of conformity（473）、demurrage（148）、detention（169）、gross margin（223）、exchange rate（269）、letter of credit（39）、packing list（59）、dunnage（304）、duty drawback（448）、bonded warehouse（388）、FORM E（418）、rules of origin（428）、payment terms（433）、contingency（375）、variation order（208）、claim（64）、pre-shipment inspection（378）、shipping advice（413）、delivery order（353）。",
+      "collocation": "landed cost / total landed cost / landed price / delivered cost / door-to-door cost / cost, insurance and freight breakdown / cost build-up / to-site cost（落地成本/总落地成本/落地价/到货成本/门到门成本/到岸价拆解/成本构成/到场成本，第 114、468 期）、ex-works price / inland haulage / ocean freight / air freight / cargo insurance / surcharge / BAF / port charges / customs clearance / tariff / anti-dumping duty / VAT / GST / inspection fee / demurrage / detention / unloading / crane（出厂价/内陆运输/海运/空运/货运险/附加费/燃油附加费/港杂费/清关/关税/反倾销税/增值税/商品服务税/检验费/滞期费/滞箱费/卸货/吊车，第 24、383、154、119、403、408、148、169 期）、Incoterms / EXW / FOB / CIF / DAP / DDP / importer of record / HS code / rules of origin / FORM E / duty drawback / bonded warehouse / certificate of conformity / PVoC（贸易术语通则/工厂交货/离岸价/到岸价/目的地交货/完税后交货/进口申报主体/海关编码/原产地规则/东盟优惠原产地证/关税退税/保税仓/符合性证书/出口前符合性评定，第 123、139、104、114、279、468、109、428、418、448、388、473、378 期）、quotation / proforma invoice / commercial invoice / gross margin / payment terms / exchange rate / contingency / letter of credit / discrepancy / variation order / claim（报价/形式发票/商业发票/毛利率/付款条件/汇率/不可预见费/信用证/不符点/变更令/索赔，第 4、18、318、223、433、269、375、39、333、208、64 期）",
+      "examples": [
+        {
+          "en": "Compare the two quotations on landed cost, not on FOB — the cheaper offer adds an anti-dumping duty, a CoC fee and eleven days of demurrage before it reaches the site.",
+          "zh": "两份报价要按落地成本比，不要按离岸价比：便宜的那份在到场之前还要加反倾销税、符合性证书费和十一天滞期费。",
+          "audio": "audio/ex/landed-cost-1.mp3"
+        }
+      ],
+      "mnemonic": "landed（货真正落到买方场地）＋ cost（一路所有花费）＝「客户最终付的那笔钱」。一句把红线钉住：「FOB is a price; landed cost is the decision.」再记三件事：先按 Incoterms（123）划清责任再逐项加；DDP（468）报价必须先算进口税；duty drawback（448）与 FORM E（418）是降本工具，不是给客户的折扣。正好收下第 94 期 DDP 埋的伏笔，也把 EXW（139）→FOB（104）→CIF（114）→DAP（279）→DDP（468）这条链收口成一笔账。串本期：「Cold-formed steel decides what the frame is made of, schematic design decides when the idea is frozen, landed cost decides what the offer really costs, the guest of honour decides who the day is built around, and the scope of work decides where our responsibility stops.」",
+      "issue": 96,
+      "date": "2026-12-21",
+      "theme": "",
+      "gloss": "落地成本；到岸总成本",
+      "category": "外贸",
+      "audio": "audio/landed-cost.mp3"
+    },
+    {
+      "word": "guest of honour",
+      "phonetic": "/ˌɡest əv ˈɒnə/",
+      "meaning": "一场正式活动里以最高礼遇对待、其姓名与职务决定其余全部安排的那位客人，中文「主宾、主客、首席贵宾、贵宾」，美式拼 guest of honor，也叫 honoured guest、chief guest；与 VIP、guest list（434）、protocol（79）配套使用，是礼宾排序的锚点。红线口诀：「Protocol is one question answered correctly: who is the guest of honour?」另一条更实用：「Everything else on the guest list is a consequence of that one name.」为什么客户接待线要补这一环：往期已有 guest list（434）、rooming list（454）、invitation letter（464）、check-in、airport transfer（439）、concierge（449）、hospitality suite（469）、escort（149）、meet and greet（359）、sign-in sheet（429）、visitor badge（409）、place card（364）、seating arrangement（334）、welcome address（474）、opening remarks（414）、courtesy call（404）、toast（354）、thank-you note（384）、protocol（79）、etiquette（110）、delegation（144），把接待全流程铺满了，缺的正是「排序从谁开始」这个人——海外业主代表团来访，把副手当主宾致欢迎辞，后面一整天的座次、译员稿与合影顺序都得推倒重排。五个实操点：一是先定人再排一切，按 delegation（144）名单与 job title（349）确认主宾，之后 place card（364）、seating arrangement（334）、name badge（339）、business card（329）、rooming list（454）房型、airport transfer（439）车辆、catering（134）与 dietary requirement（299）、dress code（270）全跟着这一行字走；二是礼宾顺序，welcome address（474）先致主宾、courtesy call（404）只拜会主宾、toast（354）先敬主宾、opening remarks（414）点名按 protocol（79）与 etiquette（110），译员稿与钢号 glossary 提前给 interpreter（290）或 simultaneous interpretation（444）；三是姓名与职务，护照拼写与 invitation letter（464）、sign-in sheet（429）、visitor badge（409）、place card（364）全链路一致（第 93 期红线），尊称与政府、部族头衔按国别核对，不要自作主张简化；四是现场动线，hospitality suite（469）落座、escort（149）陪同、concierge（449）处理临时需求、factory tour（265）前的 induction（165）与 personal protective equipment（419）安全交底，主宾走中位，合影与公司礼品 corporate gift（369）时机按 protocol 定；五是收口，thank-you note（384）与 minutes（320）抬头、action item（255）承诺对象、corporate gift（369）级别与 reimbursement（80）口径都由主宾级别派生，no-show（389）、reschedule（330）变更要经单一 point of contact（424）同步。往期连线：guest list（434）、rooming list（454）、invitation letter（464）、airport transfer（439）、concierge（449）、hospitality suite（469）、escort（149）、meet and greet（359）、sign-in sheet（429）、visitor badge（409）、place card（364）、seating arrangement（334）、name badge（339）、business card（329）、job title（349）、delegation（144）、welcome address（474）、opening remarks（414）、courtesy call（404）、toast（354）、thank-you note（384）、protocol（79）、etiquette（110）、interpreter（290）、simultaneous interpretation（444）、catering（134）、dietary requirement（299）、dress code（270）、induction（165）、personal protective equipment（419）、factory tour（265）、corporate gift（369）、reimbursement（80）、minutes（320）、no-show（389）、reschedule（330）、point of contact（424）。",
+      "collocation": "guest of honour / guest of honor / honoured guest / chief guest / guest of honour's party / VIP / dignitary / head of delegation（主宾/主宾美式拼写/贵宾/首席贵宾/主宾一行/贵宾/要员/代表团团长，第 144、434 期）、protocol / order of precedence / seating arrangement / place card / name badge / business card / job title / guest list / rooming list / dietary requirement / dress code（礼宾规程/位次顺序/座次安排/席卡/姓名牌/名片/职务/宾客名单/分房表/饮食禁忌/着装要求，第 79、334、364、339、329、349、434、454、299、270 期）、welcome address / opening remarks / toast / courtesy call / vote of thanks / address the guest of honour / by name / interpreter's script / glossary（欢迎致辞/开场致辞/祝酒/礼节性拜访/致谢词/向主宾致辞/点名/译员稿/术语表，第 474、414、354、404、290、444 期）、meet and greet / escort / concierge / hospitality suite / airport transfer / sign-in sheet / visitor badge / induction / personal protective equipment / group photo / corporate gift / thank-you note / point of contact（迎候/陪同/礼宾员/贵宾接待室/机场接送/签到表/访客证/入场教育/个人防护装备/合影/商务礼品/感谢信/对接人，第 359、149、449、469、439、429、409、165、419、369、384、424 期）",
+      "examples": [
+        {
+          "en": "Confirm the guest of honour before printing the place cards — protocol, seating, the welcome address and the interpreter's script all hang on that one name.",
+          "zh": "印席卡之前先确认主宾：礼宾顺序、座次、欢迎致辞和译员稿全都挂在这一个名字上。",
+          "audio": "audio/ex/guest-of-honour-1.mp3"
+        }
+      ],
+      "mnemonic": "guest（客人）＋ of honour（受最高礼遇的那位）＝「名单上第一个被念到、其余安排都由他派生的人」。一句把红线钉住：「Protocol is one question answered correctly: who is the guest of honour?」再记三件事：先定主宾再印 place card（364）与 rooming list（454）；美式拼 honor，英式 honour，材料里要统一；姓名拼写按护照全链路一致。与 VIP 的区别：VIP 说的是身份，guest of honour 说的是「这一场」的角色。串本期：「Cold-formed steel decides what the frame is made of, schematic design decides when the idea is frozen, landed cost decides what the offer really costs, the guest of honour decides who the day is built around, and the scope of work decides where our responsibility stops.」",
+      "issue": 96,
+      "date": "2026-12-21",
+      "theme": "",
+      "gloss": "主宾；主客",
+      "category": "客户接待",
+      "audio": "audio/guest-of-honour.mp3"
+    },
+    {
+      "word": "scope of work",
+      "phonetic": "/ˌskoʊp əv ˈwɜːrk/",
+      "meaning": "合同、任务书或订单里写明「要交付什么、做到什么程度、以及明确不做什么」的那一段，用来界定供方责任、验收口径与付款节点，中文「工作范围、承包范围、工作说明书、任务范围、服务范围」，缩写 SOW，也叫 statement of work、scope statement、terms of reference（TOR）。红线口诀：「The exclusions are the most important lines in a scope of work.」另一条更狠：「If it is not in the scope, it is in the variation order.」为什么职场线要补这一环：往期已有 deliverable（275）、design brief（417）、purchase order（368）、method statement（323）、bill of quantities（289）、payment terms（433）、RACI（184）、change control（430）、scope creep（370）、variation order（208）、revision（392）、decision log（445）、status update（440）、critical path（470）、resource levelling（475），把「交付、分工、变更、进度」逐块补齐，缺的正是把责任边界一次写死的那份母文件——海外项目里最贵的争议，往往不是进度或质量，而是「这活儿到底该谁干」。五个实操点：一是结构，inclusions 范围、exclusions 除外项、deliverable（275）清单、适用规范与 acceptance criteria、assumptions、interface/battery limits 界面划分、milestone 与 payment terms（433）；与 design brief（417）（业主要什么）、bill of quantities（289）（多少量）、purchase order（368）（下单指令）、method statement（323）（怎么做）分工清楚；二是变更链，change control（430）→variation order（208）→revision（392）→cutting list（396）与 bill of quantities（289）重算→claim（64）与 extension of time（218），scope creep（370）就是「没走流程的范围长大」，红线「No verbal changes」（第 86 期）；三是除外项写法，turnkey（143）要写清 exclusions，DDP（468）写清 importer of record，erection（27）、commissioning（83）、fireproofing（356）、as-built drawing（246）、培训、备件与当地税费谁承担，按 Incoterms（123）与 landed cost（本期）口径对齐，别留「等现场再说」；四是验收与证据，deliverable 挂 ITP（241）的 hold point、method statement（323）、punch list（108）、snag list（185）、handover（58）、site diary（450）、decision log（445）与 minutes（320），progress payment（238）按范围节点放款；五是海外语境，FIDIC 下 Employer's Requirements 与 Contractor's Proposal 的优先顺序、nominated subcontractor、语言与计量单位、时区与 RACI（184）、visa（155）与 mobilization（400）由谁负责，都要在 SOW 里落字，且与 invitation letter（464）、agenda（20）里对外承诺的口径一致。往期连线：deliverable（275）、design brief（417）、purchase order（368）、method statement（323）、bill of quantities（289）、payment terms（433）、RACI（184）、change control（430）、scope creep（370）、variation order（208）、revision（392）、decision log（445）、status update（440）、critical path（470）、resource levelling（475）、cutting list（396）、claim（64）、extension of time（218）、turnkey（143）、DDP（468）、Incoterms（123）、erection（27）、commissioning（83）、fireproofing（356）、as-built drawing（246）、ITP（241）、punch list（108）、snag list（185）、handover（58）、site diary（450）、progress payment（238）、minutes（320）、visa（155）、mobilization（400）。",
+      "collocation": "scope of work / SOW / statement of work / scope statement / terms of reference / TOR / scope document / scope boundary / battery limits / interface matrix（工作范围/工作范围缩写/工作说明书/范围说明/任务大纲/任务大纲缩写/范围文件/范围边界/责任界面/界面矩阵，第 417、184 期）、inclusions / exclusions / deliverable / acceptance criteria / applicable standard / assumption / milestone / payment terms / by others / excluded from this package / employer's requirements / contractor's proposal（包含项/除外项/交付成果/验收标准/适用规范/前提假定/里程碑/付款条件/由他方负责/不在此包范围内/业主要求/承包商建议书，第 275、433、115 期）、design brief / bill of quantities / purchase order / method statement / ITP / hold point / punch list / snag list / handover / site diary / progress payment / decision log / minutes（设计任务书/工程量清单/采购订单/施工方案/检验试验计划/停止点/尾项清单/缺陷清单/移交/施工日志/进度款/决策日志/会议纪要，第 417、289、368、323、241、108、185、58、450、238、445、320 期）、change control / variation order / revision / scope creep / claim / extension of time / turnkey / Incoterms / DDP / mobilization / visa / RACI（变更控制/变更令/图纸升版/范围蔓延/索赔/工期延长/交钥匙/贸易术语/完税后交货/进场动员/签证/责任分工矩阵，第 430、208、392、370、64、218、143、123、468、400、155、184 期）",
+      "examples": [
+        {
+          "en": "Write the exclusions into the scope of work now — \"erection and fireproofing by others\" is one line today and a variation order worth six weeks after the steel ships.",
+          "zh": "现在就把除外项写进工作范围：「吊装与防火涂料由他方负责」今天只是一行字，钢构件发运之后就是一张值六周工期的变更令。",
+          "audio": "audio/ex/scope-of-work-1.mp3"
+        }
+      ],
+      "mnemonic": "scope（范围）＋ of work（要干的活）＝「把边界和除外项写成可验收、可付款的那一段」。一句把红线钉住：「The exclusions are the most important lines in a scope of work.」再记三件事：exclusions 比 inclusions 更要紧；不在范围内就走 variation order（208）；与 design brief（417）、bill of quantities（289）、purchase order（368）、method statement（323）分清「需求、量、指令、做法」。串本期：「Cold-formed steel decides what the frame is made of, schematic design decides when the idea is frozen, landed cost decides what the offer really costs, the guest of honour decides who the day is built around, and the scope of work decides where our responsibility stops.」",
+      "issue": 96,
+      "date": "2026-12-21",
+      "theme": "",
+      "gloss": "工作范围；承包范围",
+      "category": "职场",
+      "audio": "audio/scope-of-work.mp3"
     }
   ]
 }
