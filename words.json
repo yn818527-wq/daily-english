@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21",
-  "total": 480,
+  "updated": "2026-12-22",
+  "total": 485,
   "words": [
     {
       "word": "truss",
@@ -9701,6 +9701,106 @@
       "gloss": "工作范围；承包范围",
       "category": "职场",
       "audio": "audio/scope-of-work.mp3"
+    },
+    {
+      "word": "welding sequence",
+      "phonetic": "/ˈweldɪŋ ˈsiːkwəns/",
+      "meaning": "在焊接工艺规程里规定各条焊缝、各道焊层与各构件的先后次序与方向，用来控制焊接变形、残余应力与装配精度，中文「焊接顺序、施焊顺序、焊接次序、焊接工艺流程」，常写作 weld sequence、welding sequence plan，是 welding procedure specification（431）里的一节，也落在 shop drawing（103）与 ITP（241）的 hold point 上。红线口诀：「The WPS says how to weld; the welding sequence says which weld comes first.」另一条更贴现场：「You cannot straighten a distortion that the sequence already built in.」为什么钢结构线要补这一环：往期已有 fillet weld（386）、butt weld（421）、weld throat（446）、tack weld（456）、fit-up（476）、welding procedure specification（431）、welding procedure qualification record（461）、heat affected zone（436）、NDT（236）、hot work permit（466）、trial assembly（391）、ITP（241），把「焊什么、焊多厚、怎么摆住、凭什么开火、怎么验」逐段补齐，缺的正是「按什么次序焊」这一层——海外钢结构厂房里，构件尺寸合格却整体扭曲返工，多数不是焊工手艺问题，而是顺序没写。五个实操点：一是顺序原则，先焊收缩量大的对接焊缝、后焊角焊缝，先焊主受力构件、后焊次要加劲件，对称布置的焊缝由中间向两端、由两名焊工同速对称施焊，长焊缝分段退焊 backstep、跳焊 skip welding，避免热量单边堆积；二是与 fit-up（476）和 tack weld（456）衔接，组对验收 root gap / bevel angle / hi-lo 之后点固，再按序施焊，点固焊本身也要计入顺序，变形监测点事先标在构件上，超标时靠调整后续顺序而非火焰校正硬掰；三是工艺参数联动，WPS（431）里的 preheat、interpass temperature、heat input 与层间清理按同一份顺序表执行，厚板多层多道焊要规定每层起弧方向与层间温度上限，HAZ（436）韧性靠 heat input 控制，顺序一乱这些参数就失去意义；四是证据链，顺序表随 method statement（323）报审、进 shop drawing（103）与 ITP（241）的 hold point，焊后按 NDT（236）与 dimensional report 复核，结果记入 site diary（450），返工须走 change control（430）而不是现场口头改；五是海外语境，AISC、EN 1090、AWS D1.1 对顺序文件要求不同，业主常要求提交 welding sequence drawing 与 welder qualification 一并批准，动火还须 hot work permit（466），试拼装 trial assembly（391）阶段就要把顺序演练一遍。往期连线：welding procedure specification（431）、welding procedure qualification record（461）、fit-up（476）、tack weld（456）、fillet weld（386）、butt weld（421）、weld throat（446）、heat affected zone（436）、NDT（236）、ITP（241）、hot work permit（466）、trial assembly（391）、shop drawing（103）、method statement（323）、site diary（450）、change control（430）、tolerance（3）、alignment（146）、camber（86）。",
+      "collocation": "welding sequence / weld sequence / welding sequence plan / welding sequence drawing / deposition sequence / weld pass sequence / backstep welding / skip welding / symmetrical welding / balanced welding（焊接顺序/施焊顺序/顺序方案/顺序图/熔敷顺序/焊道顺序/分段退焊/跳焊/对称焊/均衡焊）、fit-up / tack weld / root gap / bevel angle / hi-lo / preheat / interpass temperature / heat input / multi-pass / layer / distortion / residual stress / shrinkage（组对/定位焊/根部间隙/坡口角度/错边/预热/层间温度/热输入/多层多道/焊层/变形/残余应力/收缩，第 476、456、431、436 期）、welding procedure specification / WPS / PQR / welder qualification / ITP / hold point / method statement / shop drawing / dimensional report / NDT（焊接工艺规程/工艺规程缩写/工艺评定记录/焊工资格/检验试验计划/停止点/施工方案/深化图/尺寸报告/无损检测，第 431、461、241、323、103、236 期）、hot work permit / trial assembly / site diary / change control / EN 1090 / AWS D1.1（动火许可证/预拼装/施工日志/变更控制/欧标钢构认证/美标焊接规范，第 466、391、450、430 期）",
+      "examples": [
+        {
+          "en": "Submit the welding sequence with the WPS — welding the stiffeners before the butt welds is the cheapest way to twist a straight frame.",
+          "zh": "焊接顺序要随焊接工艺规程一起报审：先焊加劲肋再焊对接缝，是把一根直构件拧弯最省事的办法。",
+          "audio": "audio/ex/welding-sequence-1.mp3"
+        }
+      ],
+      "mnemonic": "welding（焊接）＋ sequence（先后次序）＝「不是焊得好不好，而是先焊哪一道」。一句把红线钉住：「The WPS says how to weld; the welding sequence says which weld comes first.」再记三件事：先对接后角焊、从中间向两端对称退焊；顺序表要进 ITP（241）的 hold point；变形靠顺序预防，别指望焊后火焰校正。正好接第 87 期 WPS（431）与第 95 期 fit-up（476），给焊接链补上「时间维度」。串本期：「The welding sequence decides in which order the frame is put together, design development decides when the idea gets dimensions, the customs declaration decides what the shipment is declared as, the company presentation decides what the delegation believes, and the work breakdown structure decides what the team can actually price and own.」",
+      "issue": 97,
+      "date": "2026-12-22",
+      "theme": "",
+      "gloss": "焊接顺序",
+      "category": "钢结构",
+      "audio": "audio/welding-sequence.mp3"
+    },
+    {
+      "word": "design development",
+      "phonetic": "/dɪˈzaɪn dɪˈveləpmənt/",
+      "meaning": "方案设计之后、施工图文件之前的正式设计阶段，把已冻结的概念转成带尺寸、带体系、带主要材料与设备选型的成套技术文件，供造价估算、报审与专业协调，中文「扩初设计、技术设计、设计深化阶段、初步设计深化、DD 阶段」，简称 DD；前端为 schematic design（SD，477），后端为 construction documents（CD）与 issued for construction（IFC）。红线口诀：「Schematic design decides; design development proves.」另一条更值钱：「Design development is where the concept gets dimensions — and where a cheap change becomes an expensive one.」为什么建筑设计线要补这一环：往期已有 design brief（417）、space planning（437）、bubble diagram（447）、room schedule（462）、massing（293）、floor plan（138）、schematic design（477）、rendering（38）、parametric design（427）、clash detection（397）、change control（430）、revision（392）、title block（467）、bill of quantities（289）、floor area ratio（442）、site coverage（452），把「需求→关系→清单→方案→施工图→变更」铺满，缺的正是 SD 与 CD 之间那道把关系图变成尺寸图的闸门——海外项目里最常踩的坑，就是 SD 一冻结就直接发 IFC，机电与结构预留全部在 DD 阶段被省掉。五个实操点：一是输入与输出，输入 schematic design（477）冻结版、design brief（417）、room schedule（462）、floor area ratio（442）、site coverage（452）、setback（173）等指标，输出带 grid line（127）、bay（321）、clear height（262）的尺寸平面、section（53）、elevation（11）、outline specification、结构体系 moment connection（376）与 building envelope（407）选型、reflected ceiling plan（382）与 plenum（347）预留，以及方案估算与 bill of quantities（289）初版；二是专业协调，DD 阶段必须让 structure、MEP、fire rating（132）、egress（342）、shading device（432）、cross ventilation（457）、accessibility（412）与 universal design（472）在同一版模型上对齐，clash detection（397）在这里跑第一轮，否则到 CD 阶段碰撞全是变更；三是闸门与留痕，SD→DD→CD/IFC 各有 freeze，冻结后走 change control（430）、revision（392）、title block（467）与 decision log（445），红线「No verbal changes」（第 86 期），阶段交付物清单写进 scope of work（480）与 payment terms（433）；四是造价与报审，DD 估算精度高于 SD，provisional sum（294）、parametric design（427）、module（317）与 exploded view（421）在此定案，报审要 code compliance matrix、fire rating（132）与 egress（342），若此时改 massing（293），variation order（208）与 claim（64）就跟着来；五是海外语境，AIA/FIDIC 按阶段付费，DD 交付物常与 tender（133）、bill of quantities（289）绑定，中东、非洲审图周期按 lead time（7）倒排，别把国内「方案过了就出施工图」的习惯带出去。往期连线：schematic design（477）、design brief（417）、space planning（437）、bubble diagram（447）、room schedule（462）、massing（293）、floor plan（138）、rendering（38）、parametric design（427）、clash detection（397）、change control（430）、revision（392）、title block（467）、bill of quantities（289）、floor area ratio（442）、site coverage（452）、setback（173）、zoning（297）、grid line（127）、bay（321）、clear height（262）、section（53）、elevation（11）、building envelope（407）、reflected ceiling plan（382）、plenum（347）、decision log（445）、scope of work（480）、payment terms（433）、universal design（472）、variation order（208）。",
+      "collocation": "design development / DD / detailed design / design development phase / SD-DD-CD / issued for construction / IFC / design freeze / stage gate / sign-off（扩初设计/技术设计缩写/详细设计/扩初阶段/三阶段/施工版图纸/施工版/设计冻结/阶段闸门/签认，第 477、430、392 期）、outline specification / dimensional plan / grid line / bay / clear height / section / elevation / reflected ceiling plan / plenum / room schedule / adjacency matrix（概要规格/带尺寸平面/轴线/柱距/净高/剖面/立面/天花反射图/吊顶空腔/房间表/邻接矩阵，第 127、321、262、53、11、382、347、462 期）、clash detection / code compliance matrix / cost estimate / bill of quantities / provisional sum / tender / change control / variation order / revision / decision log（碰撞检查/规范符合性矩阵/估算/工程量清单/暂列金额/投标/变更控制/变更令/图纸升版/决策日志，第 397、289、294、133、430、208、392、445 期）、schematic design / construction documents / design brief / massing / parametric design / exploded view / module / fire rating / egress / building envelope（方案设计/施工图文件/设计任务书/体量/参数化设计/分解图/模块/耐火等级/疏散/建筑围护，第 477、417、293、427、421、317、132、342、407 期）",
+      "examples": [
+        {
+          "en": "Fix the plenum depth during design development — once the drawings are issued for construction, the same 150 mm becomes a variation order and a dropped ceiling.",
+          "zh": "吊顶空腔深度要在扩初阶段定下来：施工图一旦发出，同样这 150 毫米就变成一张变更令和一遍拆改吊顶。",
+          "audio": "audio/ex/design-development-1.mp3"
+        }
+      ],
+      "mnemonic": "design（设计）＋ development（把概念发育成尺寸）＝「SD 决定方向、DD 证明它做得出、CD 才交给工地」。一句把红线钉住：「Schematic design decides; design development proves.」再记三件事：DD 是 clash detection（397）第一轮与报审材料定案的阶段；冻结之后一律走 change control（430）；交付物清单写进 scope of work（480）与 payment terms（433）。正好收下第 96 期 schematic design（477）埋的 SD→DD→CD/IFC 伏笔。串本期：「The welding sequence decides in which order the frame is put together, design development decides when the idea gets dimensions, the customs declaration decides what the shipment is declared as, the company presentation decides what the delegation believes, and the work breakdown structure decides what the team can actually price and own.」",
+      "issue": 97,
+      "date": "2026-12-22",
+      "theme": "",
+      "gloss": "扩初设计",
+      "category": "建筑设计",
+      "audio": "audio/design-development.mp3"
+    },
+    {
+      "word": "customs declaration",
+      "phonetic": "/ˈkʌstəmz ˌdekləˈreɪʃn/",
+      "meaning": "进出口时向海关提交的法定申报文件与申报行为，载明收发货人、货物描述、HS code、数量、价值、原产地、贸易方式与运输信息，是计征关税、统计与放行的依据，中文「报关单、报关申报、海关申报、申报单」，也叫 customs entry、entry declaration、import declaration / export declaration、bill of entry；电子口岸里常称 declaration form，海关回执为 customs release。红线口诀：「The HS code decides the rate; the customs declaration decides the bill.」另一条更贵：「A clean B/L gets the goods to the port; a correct declaration gets them out of it.」为什么外贸线要补这一环：往期已有 customs clearance（32）、customs broker（408）、HS code（109）、tariff（119）、anti-dumping duty（401）、rules of origin（428）、certificate of origin（128）、FORM E（418）、commercial invoice（318）、packing list（59）、bill of lading（44）、manifest（73）、delivery order（353）、pre-shipment inspection（378）、certificate of conformity（473）、landed cost（479）、DDP（468），把「价格→运输→单证→税费」逐段补齐，缺的正是把这一切汇总成向海关那一句正式申报的动作——非洲、南美项目里滞港最久的往往不是船期，而是一张货描与发票不一致的报关单。五个实操点：一是申报要素，consignee（96）、shipper、货描、HS code（109）、数量与计量单位、单价与总值、currency、origin（128）、Incoterms（123）、贸易方式、container number 与 VGM（343），红线「三单一致」：commercial invoice（318）、packing list（59）、bill of lading（44）与报关单的货描、唛头 shipping mark（286）、件数必须逐字对齐，否则触发 discrepancy（333）或海关查验；二是计税与放行，申报价值按成交价加运保费核定，配合 tariff（119）、anti-dumping duty（401）、VAT/GST、FORM E（418）与 rules of origin（428）享受优惠税率，缴税后出 customs release，再凭 delivery order（353）提货，逾期产生 demurrage（148）与 detention（169），整段都计入 landed cost（479）；三是单证链顺序，booking note（194）→VGM（343）→bill of lading（44）→manifest（73）→shipping advice（413）→customs declaration→customs release→delivery order（353）→customs clearance（32），提前申报 advance declaration 与到港后申报口径不同，shipping instruction（443）里的提单补料是报关货描的上游来源；四是合规与查验，customs broker（408）代理申报但责任仍在 importer of record，DDP（468）下由卖方承担进口税，PVoC / SONCAP / SASO 的 certificate of conformity（473）、pre-shipment inspection（378）报告须随单，低报货值、错归 HS code 会引来 penalty、扣货与后续 audit，改单要走 amendment 并留 decision log（445）；五是海外语境，各国电子口岸字段、语言、认证与估价方法不同，中东常要求发票认证，非洲部分国家须 pre-arrival declaration，单证正本走 courier（154）时要按 lead time（7）倒排，与 invitation letter（464）、visa（155）的来访节奏分开管理。往期连线：customs clearance（32）、customs broker（408）、HS code（109）、tariff（119）、anti-dumping duty（401）、rules of origin（428）、certificate of origin（128）、FORM E（418）、commercial invoice（318）、packing list（59）、bill of lading（44）、manifest（73）、delivery order（353）、pre-shipment inspection（378）、certificate of conformity（473）、landed cost（479）、DDP（468）、shipping instruction（443）、shipping advice（413）、shipping mark（286）、VGM（343）、booking note（194）、discrepancy（333）、demurrage（148）、detention（169）、Incoterms（123）、courier（154）、decision log（445）。",
+      "collocation": "customs declaration / customs entry / bill of entry / import declaration / export declaration / declaration form / advance declaration / amend the declaration / declaration number / customs release（报关单/报关申报/进口报关单/进口申报/出口申报/申报单/提前申报/改单/报关单号/海关放行，第 32、408 期）、HS code / commodity description / declared value / quantity / unit price / country of origin / Incoterms / trade term / container number / VGM / shipping mark（海关编码/商品描述/申报价值/数量/单价/原产国/贸易术语/贸易方式/箱号/核实总重/唛头，第 109、428、123、343、286 期）、customs broker / customs clearance / customs release / customs inspection / customs audit / penalty / duty payment / importer of record / consignee（报关行/清关/海关放行/查验/后续稽查/处罚/缴税/进口申报主体/收货人，第 408、32、468、96 期）、commercial invoice / packing list / bill of lading / manifest / delivery order / shipping advice / shipping instruction / certificate of conformity / pre-shipment inspection / FORM E（商业发票/装箱单/提单/舱单/提货单/装船通知/装船指示/符合性证书/装运前检验/东盟优惠原产地证，第 318、59、44、73、353、413、443、473、378、418 期）",
+      "examples": [
+        {
+          "en": "Check the commodity description on the customs declaration against the commercial invoice — one word of difference can hold a 40-tonne shipment at the port for a week.",
+          "zh": "报关单上的商品描述要逐字核对商业发票：一个词的差别，就能让 40 吨货在港口压上一周。",
+          "audio": "audio/ex/customs-declaration-1.mp3"
+        }
+      ],
+      "mnemonic": "customs（海关）＋ declaration（把事实正式申报出来）＝「把货值、编码与原产地翻译成税单的那张纸」。一句把红线钉住：「The HS code decides the rate; the customs declaration decides the bill.」再记三件事：三单一致（commercial invoice（318）、packing list（59）、bill of lading（44））是防查验的第一道；放行 customs release 之后才有 delivery order（353）；低报价值省下的税，往往不够赔 demurrage（148）。正好接第 82 期 customs broker（408）与本期 landed cost（479）那条税账。串本期：「The welding sequence decides in which order the frame is put together, design development decides when the idea gets dimensions, the customs declaration decides what the shipment is declared as, the company presentation decides what the delegation believes, and the work breakdown structure decides what the team can actually price and own.」",
+      "issue": 97,
+      "date": "2026-12-22",
+      "theme": "",
+      "gloss": "报关单",
+      "category": "外贸",
+      "audio": "audio/customs-declaration.mp3"
+    },
+    {
+      "word": "company presentation",
+      "phonetic": "/ˈkʌmpəni ˌpreznˈteɪʃn/",
+      "meaning": "接待、展会或投标时向客户系统介绍公司资质、产能、项目案例、质量体系与服务能力的一段正式演示，通常配 slides / deck，中文「公司介绍、企业演示、公司宣讲、公司简介演示」，也叫 corporate presentation、company profile presentation、capability presentation；与 brochure（123）、showroom（238）、elevator pitch（378）、opening remarks（414）、welcome address（474）配套但分工不同。红线口诀：「A company presentation is not a company profile — it is an answer to the buyer's risk.」另一条更现场：「The deck earns the factory tour; the factory tour earns the order.」为什么客户接待线要补这一环：往期已有 elevator pitch（378）、opening remarks（414）、welcome address（474）、courtesy call（401）、brochure（123）、showroom（238）、factory tour（265）、site visit（39）、hospitality suite（469）、guest of honour（479）、signing ceremony（398）、business card（329）、small talk（103）、icebreaker（293）、rapport（88），把「从车门到签约」全流程铺满，缺的正是会议室里那二十分钟正式演示——海外业主代表团来访，寒暄与欢迎辞都到位，却用一份只讲成立年份与厂区照片的模板 PPT 回答不了「你们凭什么按时交付 8000 吨」。五个实操点：一是内容结构，红线「Answer the buyer's risk, not your own history」：cover→who we are 一句话→capacity 产能与生产线→relevant references 同气候同规模案例→quality system（ISO 3834 / EN 1090、mill certificate（332）、NDT（236）、ITP（241））→project team 与 RACI（184）→schedule 与 milestone（113）→after-sales service（303）→one ask，把 quotation（4）与 scope of work（480）的口径对齐，别在演示里承诺合同没写的范围；二是与相邻动作分工，elevator pitch（378）是 30 秒争取下一次会面、welcome address（474）是当天的地图、opening remarks（414）三分钟点名定调、courtesy call（401）不带 deck 不带 ask、company presentation 才是带数据的正式说明，之后接 showroom（238）与 factory tour（265）实物举证；三是人员与语言，按 guest list（434）与 guest of honour（479）定座次与抬头，interpreter（290）或 simultaneous interpretation（444）提前拿到 deck 与钢号 glossary，姓名拼写与 job title（349）全链路一致，语速比平时慢三成，单位与标准注明 GB/EN/ASTM 避免误会；四是材料与版本，brochure（123）、showroom 样品、mock-up（308）、rendering（38）、case photo 与 mill certificate（332）样本作为佐证，deck 按 revision（392）标版本号与日期，禁止临时改数字，涉及价格一律回 quotation（4）与 proforma invoice（18）；五是收口，问答进 minutes（320）与 action item（255），承诺转 follow-up（5）与 thank-you note（384），代表团提出的定制要求按 change control（430）评估而非当场答应，corporate gift（369）与合影安排在演示之后。往期连线：elevator pitch（378）、opening remarks（414）、welcome address（474）、courtesy call（401）、brochure（123）、showroom（238）、factory tour（265）、site visit（39）、hospitality suite（469）、guest of honour（479）、signing ceremony（398）、business card（329）、small talk（103）、icebreaker（293）、rapport（88）、interpreter（290）、simultaneous interpretation（444）、guest list（434）、job title（349）、rendering（38）、mock-up（308）、revision（392）、minutes（320）、action item（255）、follow-up（5）、thank-you note（384）、corporate gift（369）、scope of work（480）。",
+      "collocation": "company presentation / corporate presentation / company profile / capability presentation / sales deck / slide deck / presentation slides / pitch deck / to give a presentation / Q and A session（公司介绍/企业演示/公司简介/能力说明/销售演示/演示文稿/幻灯片/推介文稿/做演示/问答环节）、capacity / production line / workshop / relevant references / case study / track record / quality system / ISO 3834 / EN 1090 / certification / mill certificate / NDT / ITP（产能/生产线/车间/同类业绩/案例/履约记录/质量体系/焊接质量体系/欧标钢构认证/认证/材质证明书/无损检测/检验试验计划，第 138、332、236、241 期）、elevator pitch / welcome address / opening remarks / courtesy call / brochure / showroom / factory tour / hospitality suite / guest of honour / interpreter / simultaneous interpretation / glossary（电梯演讲/欢迎致辞/开场致辞/礼节性拜访/宣传册/展厅/工厂参观/贵宾接待室/主宾/口译员/同声传译/术语表，第 378、474、414、401、123、238、265、469、479、290、444 期）、minutes / action item / follow-up / thank-you note / quotation / scope of work / change control / revision / corporate gift（会议纪要/行动项/跟进/感谢信/报价/工作范围/变更控制/图纸升版/商务礼品，第 320、255、5、384、4、480、430、392、369 期）",
+      "examples": [
+        {
+          "en": "Keep the company presentation to twenty minutes and lead with two projects in a similar climate — the delegation will believe a reference case, not a list of years in business.",
+          "zh": "公司介绍控制在二十分钟，先讲两个气候相近的同类项目：代表团相信的是案例，不是成立年份。",
+          "audio": "audio/ex/company-presentation-1.mp3"
+        }
+      ],
+      "mnemonic": "company（公司）＋ presentation（当众正式讲一遍）＝「不是公司简介的图文版，而是回答客户『你凭什么交付』的那二十分钟」。一句把红线钉住：「A company presentation is not a company profile — it is an answer to the buyer's risk.」再记三件事：与 elevator pitch（378）30 秒、welcome address（474）当天地图分清；deck 按 revision（392）标版本，价格回 quotation（4）；问答进 minutes（320）与 action item（255），当场别加范围。串本期：「The welding sequence decides in which order the frame is put together, design development decides when the idea gets dimensions, the customs declaration decides what the shipment is declared as, the company presentation decides what the delegation believes, and the work breakdown structure decides what the team can actually price and own.」",
+      "issue": 97,
+      "date": "2026-12-22",
+      "theme": "",
+      "gloss": "公司介绍",
+      "category": "客户接待",
+      "audio": "audio/company-presentation.mp3"
+    },
+    {
+      "word": "work breakdown structure",
+      "phonetic": "/ˌwɜːrk ˈbreɪkdaʊn ˈstrʌktʃər/",
+      "meaning": "把项目全部交付成果逐层拆成可管理、可估算、可排期、可指派责任的工作包与任务的树状结构，中文「工作分解结构、工作分解、项目工作分解」，缩写 WBS，最小单元为 work package，配套 WBS dictionary 与 numbering code。红线口诀：「If it is not in the WBS, it cannot be priced, scheduled or owned.」另一条更贴管控：「A WBS is a deliverable tree, not a to-do list.」为什么职场线要补这一环：往期已有 scope of work（480）、deliverable（275）、bill of quantities（289）、critical path（470）、resource levelling（475）、milestone（113）、action item（255）、RACI（184）、status update（440）、change control（430）、decision log（445）、risk register（415）、progress payment（238）、payment terms（433），把「范围、进度、分工、变更、汇报」逐块补齐，缺的正是把这些挂到同一棵可交付成果树上的那份底图——海外项目里最常见的失控，不是某人偷懒，而是范围里有一块活没人认领、也没进任何计划与报价。五个实操点：一是拆法，按 deliverable（275）而非按部门拆，逐层 project→phase→work package→task，100% rule 要求子层之和恰好等于父层（不多不少），每个 work package 有唯一编号、说明书、验收标准 acceptance criteria、owner 与估算，编号与 bill of quantities（289）、cutting list（396）、shop drawing（103）的编号体系可映射；二是三大挂钩，挂 cost：工作包汇成 bill of quantities（289）与 estimate，支撑 progress payment（238）按包放款；挂 time：任务进 schedule 形成 critical path（470）与 milestone（113），resource levelling（475）在这里配人；挂 responsibility：每个包在 RACI（184）里指定 A，与 scope of work（480）的 inclusions/exclusions 逐条核对，红线「One work package, one accountable owner」；三是变更链，scope creep（370）就是「树上多了一根没编号的枝」，change control（430）→variation order（208）→revision（392）→WBS 与 bill of quantities（289）重算→claim（64）与 extension of time（218），决策背景进 decision log（445）；四是监控与汇报，每个工作包按 status update（440）的 on track / at risk / off track 报状态，风险进 risk register（415），会议结论进 minutes（320）与 action item（255），红线「You cannot report progress on a task that has no baseline」；五是海外语境，FIDIC/AIA 下 WBS 常与 payment terms（433）、method statement（323）、ITP（241）的 hold point 对应，跨时区团队靠 WBS dictionary 而非口头理解工作包边界，SOP（435）与 lessons learned（425）最终也落到这棵树的模板里。往期连线：scope of work（480）、deliverable（275）、bill of quantities（289）、critical path（470）、resource levelling（475）、milestone（113）、action item（255）、RACI（184）、status update（440）、change control（430）、decision log（445）、risk register（415）、progress payment（238）、payment terms（433）、scope creep（370）、variation order（208）、revision（392）、claim（64）、extension of time（218）、minutes（320）、method statement（323）、ITP（241）、cutting list（396）、shop drawing（103）、standard operating procedure（435）、lessons learned（425）。",
+      "collocation": "work breakdown structure / WBS / WBS dictionary / work package / 100 percent rule / deliverable tree / numbering code / control account / decomposition / rolling wave planning（工作分解结构/工作分解缩写/分解词典/工作包/百分之百规则/成果树/编码/控制账户/逐层分解/滚动式规划）、deliverable / acceptance criteria / scope of work / inclusions / exclusions / bill of quantities / cost estimate / progress payment / payment terms / baseline（交付成果/验收标准/工作范围/包含项/除外项/工程量清单/成本估算/进度款/付款条件/基准，第 275、480、289、238、433 期）、critical path / milestone / resource levelling / schedule / status update / on track / at risk / off track / risk register / action item / minutes（关键路径/里程碑/资源平衡/进度计划/进展汇报/正常/有风险/偏离/风险登记册/行动项/会议纪要，第 470、113、475、440、415、255、320 期）、RACI / change control / variation order / revision / scope creep / claim / extension of time / decision log / method statement / standard operating procedure / lessons learned（责任分配矩阵/变更控制/变更令/图纸升版/范围蔓延/索赔/工期延长/决策日志/施工方案/标准作业程序/经验教训，第 184、430、208、392、370、64、218、445、323、435、425 期）",
+      "examples": [
+        {
+          "en": "Build the work breakdown structure before the schedule — a work package with no owner shows up later as a variation order and a missed milestone.",
+          "zh": "先做工作分解结构再排进度：一个没人认领的工作包，最后会以变更令和误掉的里程碑的形式冒出来。",
+          "audio": "audio/ex/work-breakdown-structure-1.mp3"
+        }
+      ],
+      "mnemonic": "work（全部要干的活）＋ breakdown（逐层拆开）＋ structure（有编号的树）＝「把范围拆成能报价、能排期、能派人的那一棵成果树」。一句把红线钉住：「If it is not in the WBS, it cannot be priced, scheduled or owned.」再记三件事：100% rule 与「按成果不按部门拆」；每个 work package 唯一 owner，与 RACI（184）对齐；没进 WBS 的活就是 scope creep（370），要走 change control（430）。正好收下第 96 期 scope of work（480）与第 94 期 critical path（470）埋的线。串本期：「The welding sequence decides in which order the frame is put together, design development decides when the idea gets dimensions, the customs declaration decides what the shipment is declared as, the company presentation decides what the delegation believes, and the work breakdown structure decides what the team can actually price and own.」",
+      "issue": 97,
+      "date": "2026-12-22",
+      "theme": "",
+      "gloss": "工作分解结构",
+      "category": "职场",
+      "audio": "audio/work-breakdown-structure.mp3"
     }
   ]
 }

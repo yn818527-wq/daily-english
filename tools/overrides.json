@@ -1919,5 +1919,25 @@
   "scope of work": {
     "gloss": "工作范围；承包范围",
     "category": "职场"
+  },
+  "welding sequence": {
+    "gloss": "焊接顺序",
+    "category": "钢结构"
+  },
+  "design development": {
+    "gloss": "扩初设计",
+    "category": "建筑设计"
+  },
+  "customs declaration": {
+    "gloss": "报关单",
+    "category": "外贸"
+  },
+  "company presentation": {
+    "gloss": "公司介绍",
+    "category": "客户接待"
+  },
+  "work breakdown structure": {
+    "gloss": "工作分解结构",
+    "category": "职场"
   }
 }
