@@ -1939,5 +1939,25 @@
   "work breakdown structure": {
     "gloss": "工作分解结构",
     "category": "职场"
+  },
+  "weld map": {
+    "gloss": "焊缝编号图",
+    "category": "钢结构"
+  },
+  "construction documents": {
+    "gloss": "施工图文件",
+    "category": "建筑设计"
+  },
+  "sales contract": {
+    "gloss": "销售合同",
+    "category": "外贸"
+  },
+  "cultural briefing": {
+    "gloss": "跨文化简报",
+    "category": "客户接待"
+  },
+  "gantt chart": {
+    "gloss": "甘特图",
+    "category": "职场"
   }
 }
