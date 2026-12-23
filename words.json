@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23",
-  "total": 490,
+  "updated": "2026-12-24",
+  "total": 495,
   "words": [
     {
       "word": "truss",
@@ -9901,6 +9901,106 @@
       "gloss": "甘特图",
       "category": "职场",
       "audio": "audio/gantt-chart.mp3"
+    },
+    {
+      "word": "weld spatter",
+      "phonetic": "/weld ˈspætə/",
+      "meaning": "电弧焊时熔融金属或熔渣被电弧力、气体逸出或熔滴爆裂甩出、未进入熔池而粘附在母材与焊缝两侧的小颗粒，中文「焊接飞溅、飞溅物、焊渣飞溅」，也叫 spatter、weld spatter、spatter deposit，动词搭配 throw spatter / spatter on。红线口诀：「Spatter is not dirt; it is a parameter you can read.」另一条更值钱：「Clean the spatter before you blame the paint.」为什么钢结构线要补这一环：往期已有 surface preparation（381）、coating（136）、primer（301）、corrosion（61）、galvanize（7）、fireproofing（356）、fillet weld（386）、butt weld（421）、weld throat（446）、tack weld（456）、fit-up（471）、welding procedure specification（431）、welding procedure qualification record（461）、welding sequence（481）、weld map（486）、heat affected zone（436）、NDT（236）、ITP（241）、hot work permit（466）、personal protective equipment（419）、site diary（450），把「焊什么、焊多厚、怎么摆住、怎么焊、按什么次序、是哪一条、怎么验、怎么涂」逐段补齐，缺的正是焊缝两侧那层最不起眼、却直接决定涂层附着力与外观验收的残留物——海外 EN 1090 / ISO 5817 / AWS D1.1 项目里，业主拒收常常不是焊缝强度不够，而是飞溅没清就报了涂装检验。五个实操点：一是成因即参数，电流过大、电弧过长、极性或焊丝干伸长不对、气保焊短路过渡不稳、焊条受潮、母材有氧化皮与油污、风把保护气吹散，飞溅量就是 WPS（431）参数与 fit-up（471）清洁度的一次免费体检，红线「More spatter means a parameter drifted, not a lazy welder」；二是危害三层，涂层层：飞溅下方有空隙与氧化皮，primer（301）与 coating（136）附着力掉、corrosion（61）从边缘起；动火层：飞溅本身是点火源，hot work permit（466）的 exclusion zone 与 fire watch 按它能飞多远划；安全层：personal protective equipment（419）面罩手套与 catwalk（387）下方通行区；三是验收与清理，按 ISO 5817 质量等级与 EN 1090 执行等级做外观检验 VT，进 ITP（241）的 hold point：飞溅须在 surface preparation（381）喷砂抛丸 Sa 2½ 之前用铲刀、钢丝刷或打磨去除，打磨不得伤母材、不得把 weld throat（446）磨薄，清完再报 coating（136）；四是追溯与闭环，反复出现飞溅的构件按 weld map（486）ID 回溯 WPS（431）号、焊工代号、设备与焊材批号（mill certificate（332）），走 change control（430）调参数并留 decision log（445），记进 site diary（450），NDT（236）查的是内部缺陷、飞溅靠 VT，两者别混；五是海外语境，中东、非洲项目常把「spatter removed before blast cleaning」写进 method statement（323）与 ITP（241），正本与 NDT 报告按 lead time（9）随 courier（153）走，竣工版进 as-built drawing（246）与 handover（58）资料袋，日后 claim（64）与 defects liability period（190）争议靠照片与检验记录自证。往期连线：weld map（486）、welding sequence（481）、welding procedure specification（431）、welding procedure qualification record（461）、fit-up（471）、tack weld（456）、weld throat（446）、surface preparation（381）、coating（136）、NDT（236）、ITP（241）、hot work permit（466）、site diary（450）、change control（430）。",
+      "collocation": "weld spatter / spatter / spatter deposit / spatter removal / anti-spatter spray / welding spatter / to throw spatter（焊接飞溅/飞溅/飞溅附着物/飞溅清除/防飞溅喷剂/焊接飞溅/产生飞溅）、welding current / arc length / polarity / stick-out / shielding gas / short-circuit transfer / damp electrode / mill scale / mill certificate（焊接电流/弧长/极性/干伸长/保护气/短路过渡/焊条受潮/氧化皮/材质证明书，第 431、471、332 期）、visual testing / VT / ISO 5817 / EN 1090 / acceptance criteria / hold point / sign-off / ITP（外观检验/外观检测/焊缝质量等级/欧标钢构/验收标准/停止点/签认/检验试验计划，第 236、241 期）、surface preparation / blast cleaning / Sa 2½ / primer / coating / corrosion / galvanize / fireproofing（表面处理/喷砂除锈/清洁度等级/底漆/涂层/腐蚀/镀锌/防火涂料，第 381、301、136、61、7、356 期）、weld map / WPS / welding sequence / NDT / hot work permit / PPE / site diary / change control / decision log / method statement（焊缝编号图/工艺规程/焊接顺序/无损检测/动火证/劳保/施工日志/变更控制/决策日志/施工方案，第 486、431、481、236、466、419、450、430、445、323 期）",
+      "examples": [
+        {
+          "en": "Chip off the weld spatter before blast cleaning — paint over a spatter particle is a rust spot with a delivery date.",
+          "zh": "喷砂前先把焊接飞溅铲掉：盖在飞溅颗粒上的油漆，就是一处已经排好期的锈点。",
+          "audio": "audio/ex/weld-spatter-1.mp3"
+        }
+      ],
+      "mnemonic": "weld（焊）＋ spatter（溅、飞洒，读起来像 spit 喷）＝「不是脏，是参数在说话」。一句把红线钉住：「Clean the spatter before you blame the paint.」再记三件事：飞溅量先查 WPS（431）的电流、弧长、保护气与 fit-up（471）清洁度；在 surface preparation（381）之前清干净再报 coating（136），且别磨薄 weld throat（446）；反复出现按 weld map（486）ID 回溯并走 change control（430）。正好接第 98 期 weld map（486）与第 77 期 surface preparation（381），给焊接链补上「焊完之后、涂装之前」的收口一环。串本期：「Weld spatter decides whether the coating survives, site analysis decides what the ground allows, the export licence decides whether the steel may leave, the group photo decides what the delegation takes home, and the baseline decides what a delay can be measured against.」",
+      "issue": 99,
+      "date": "2026-12-24",
+      "theme": "",
+      "gloss": "焊接飞溅",
+      "category": "钢结构",
+      "audio": "audio/weld-spatter.mp3"
+    },
+    {
+      "word": "site analysis",
+      "phonetic": "/saɪt əˈnæləsɪs/",
+      "meaning": "在动笔做方案之前，对用地及其周边的自然、法规、交通、市政与文脉条件做系统调查与判断，输出约束清单与机会点，中文「场地分析、基地分析、用地分析、现状分析」，也叫 site appraisal、site assessment、context analysis、site study，是 design brief（417）之前或与之配套的那一步。红线口诀：「Site analysis decides what the site allows before a single line is drawn.」另一条更贵：「You cannot brief a building you have not read the ground for.」为什么建筑设计线要补这一环：往期已有 survey（152）、master plan（253）、site plan（288）、orientation（158）、setback（173）、zoning（297）、site coverage（452）、floor area ratio（442）、drainage（67）、excavation（156）、foundation（42）、design brief（417）、bubble diagram（447）、space planning（437）、room schedule（462）、massing（293）、schematic design（477）、design development（482）、construction documents（487），把「从关系清单到施工图」铺满，却缺了最前面「这块地到底允许什么」的读地环节——海外项目里 FAR（442）与 site coverage（452）算得再准，若没先查清地界、退线、洪水位与进场道路，方案第一轮就会被审图打回。五个实操点：一是五张底图，地形与高程（survey（152）的等高线、坡度、填挖方）、地界与权属（boundary、easement 地役权）、气候与日照（orientation（158）、太阳轨迹、主导风向，接 daylighting（278）与 shading device（432））、市政与地质（drainage（67）、地勘承载力与 foundation（42）、洪水位与地下水位）、法规与文脉（zoning（297）、setback（173）、site coverage（452）、floor area ratio（442）、周边道路与消防车道、egress（342）），输出一张 constraints + opportunities 图；二是与相邻文件分工，survey（152）给数据、site analysis 给判断、design brief（417）给需求与可验收目标、master plan（253）给总体布局、site plan（288）给落位坐标，红线「Analysis is not a drawing package — it is a list of what you may not do」；三是量化到指标，把「能不能建」翻译成 floor area ratio（442）、site coverage（452）、setback（173）、clear height（262）、grid line（127）走向与 bay（321）模数，问清地下室、雨棚、挑檐计不计容计不计基底，退线余量留给消防车道与 egress（342），这一步省掉后面 clash detection（397）一半的返工；四是决策与版本，结论按编号写进 design brief（417）与 decision log（445），冻结后走 change control（430）→variation order（208）→升 revision（392），业主提供的地勘与红线图按 title block（467）的 Rev./date/status 核版本，红线「Never design from a superseded survey」；五是海外语境，非洲、东南亚常见地界不清、市政资料缺失与雨季洪水，须补现场踏勘、核对 accessibility（412）与当地规范，进场道路宽度与转弯半径决定构件运输与吊装方案，结论最终落到 bill of quantities（289）与 scope of work（480）。往期连线：survey（152）、design brief（417）、schematic design（477）、master plan（253）、site plan（288）、orientation（158）、setback（173）、zoning（297）、site coverage（452）、floor area ratio（442）、massing（293）、clash detection（397）、change control（430）。",
+      "collocation": "site analysis / site appraisal / site assessment / context analysis / site study / constraints and opportunities / feasibility study / due diligence（场地分析/基地评估/场地评价/文脉分析/场地研究/约束与机会点/可行性研究/尽职调查，第 63 期）、topographic survey / contour / boundary / easement / sun path / prevailing wind / flood level / geotechnical report / soil bearing capacity / drainage（地形测量/等高线/地界/地役权/太阳轨迹/主导风向/洪水位/地勘报告/地基承载力/排水，第 152、67、42 期）、zoning / setback / site coverage / floor area ratio / building line / fire lane / egress / accessibility / orientation / daylighting（区划/退线/建筑密度/容积率/建筑控制线/消防车道/疏散/无障碍/朝向/天然采光，第 297、173、452、442、342、412、158、278 期）、design brief / bubble diagram / space planning / room schedule / massing / schematic design / master plan / site plan / grid line / bay / clear height（设计任务书/气泡图/空间规划/房间表/体量/方案设计/总平面/总图/轴线/柱距/净高，第 417、447、437、462、293、477、253、288、127、321、262 期）、decision log / change control / variation order / revision / title block / bill of quantities / scope of work / clash detection（决策日志/变更控制/变更令/图纸升版/图签/工程量清单/工作范围/碰撞检查，第 445、430、208、392、467、289、480、397 期）",
+      "examples": [
+        {
+          "en": "Finish the site analysis before the first massing option — a three-metre flood level and a six-metre setback are cheaper to discover on paper than after IFC.",
+          "zh": "做第一轮体量方案前先把场地分析做完：三米洪水位和六米退线，在纸上发现比盖了施工版章之后便宜得多。",
+          "audio": "audio/ex/site-analysis-1.mp3"
+        }
+      ],
+      "mnemonic": "site（场地）＋ analysis（把条件拆开读）＝「先读地，再画线」。一句把红线钉住：「Site analysis decides what the site allows before a single line is drawn.」再记三件事：五张底图（地形/地界/气候/市政/法规）输出 constraints + opportunities；量化成 floor area ratio（442）、site coverage（452）、setback（173）；结论写进 design brief（417）并冻结版本走 change control（430）。正好补上第 96 期 schematic design（477）之前「读地」那一环。串本期：「Weld spatter decides whether the coating survives, site analysis decides what the ground allows, the export licence decides whether the steel may leave, the group photo decides what the delegation takes home, and the baseline decides what a delay can be measured against.」",
+      "issue": 99,
+      "date": "2026-12-24",
+      "theme": "",
+      "gloss": "场地分析",
+      "category": "建筑设计",
+      "audio": "audio/site-analysis.mp3"
+    },
+    {
+      "word": "export licence",
+      "phonetic": "/ˈekspɔːt ˈlaɪsns/",
+      "meaning": "由政府主管部门签发、准许特定货物出口到特定目的地的行政许可文件，中文「出口许可证、出口批文、出口许可」，英式名词 licence、美式常写 license，也叫 export permit、export authorization、export control licence，与 certificate of origin（128）、FORM E（418）、certificate of conformity（473）一字之差却完全不是一回事。红线口诀：「A certificate proves where it came from or that it conforms; a licence permits it to leave.」另一条更实操：「A licence is checked at the border; a certificate is checked for the saving.」为什么外贸线要补这一环：往期已有 customs declaration（483）、customs broker（408）、HS code（109）、certificate of origin（128）、FORM E（418）、certificate of conformity（473）、rules of origin（428）、landed cost（478）、DDP（468）、tariff（119）、anti-dumping duty（403）、commercial invoice（318）、packing list（59）、bill of lading（44）、shipping instruction（443）、sales contract（488）、customs clearance（34），把「归类→申报→放行→交单→完税」铺满，缺的正是「这批货根本准不准出去」的前置闸门——钢结构出口里，某些高强度钢材、涂层材料或含受控技术的成套设备会撞上两用物项与制裁清单，等船到港才发现缺证，滞期费与索赔一起回来。五个实操点：一是先判要不要证，按 HS code（109）与目的国查监管条件（出口许可证管理货物目录、两用物项管制清单、最终用户与最终用途声明 end-use statement），按 sales contract（488）的货描与收货人核对，红线「Licence follows the goods and the destination, not the customer's name」；二是与三类证书分工，certificate of origin（128）/ FORM E（418）证明产地、用于 rules of origin（428）与关税减免，certificate of conformity（473）/ 装运前检验证明可销售、用于 PVoC / SONCAP / SASO，export licence 证明可以出口、用于 customs declaration（483）与海关放行，三者常同时要、但签发机关、有效期与抬头都不同，红线「A CO is not a licence」；三是办理节奏，先证后货：按 lead time（9）在 booking note（194）之前倒排申请，材料常含 sales contract（488）、proforma invoice（18）、commercial invoice（318）、packing list（59）、最终用户声明与技术资料，一份一证、一批一证、不得转让，商品名、数量、金额、目的港须与 letter of credit（39）、shipping instruction（443）、bill of lading（44）三单一致，改动走 amendment 与 change control（430），否则 discrepancy（333）；四是清关与风险，customs broker（408）凭许可证号填 customs declaration（483），海关放行后才装船；缺证或过期即滞港，接 demurrage（30）、customs clearance（34）、cargo insurance（383）与 DDP（468）下的 landed cost（478）重算，红线「Never book a vessel against a licence you do not hold」；五是海外语境，中东、非洲、南美常见最终用户证明、领事认证与制裁筛查，目的地变更须重新申请，正本按 courier（153）随单证走并留扫描件，归档进 decision log（445）与 handover（58）资料袋，claim（64）与 arbitration（99）时它是「已尽责」的证据。往期连线：customs declaration（483）、customs broker（408）、HS code（109）、certificate of origin（128）、FORM E（418）、certificate of conformity（473）、shipping instruction（443）、sales contract（488）、discrepancy（333）、landed cost（478）。",
+      "collocation": "export licence / export license / export permit / export authorization / export control / dual-use item / end-use statement / end-user certificate / licensing authority / validity period（出口许可证/美式拼写/出口许可/出口核准/出口管制/两用物项/最终用途声明/最终用户证明/发证机关/有效期）、HS code / commodity description / destination / consignee / controlled list / sanctions screening / quota / licence number / one licence per shipment / non-transferable（海关编码/货描/目的地/收货人/管制清单/制裁筛查/配额/许可证号/一批一证/不得转让，第 109、83 期）、certificate of origin / FORM E / rules of origin / certificate of conformity / pre-shipment inspection / tariff / anti-dumping duty（原产地证/中国东盟优惠原产地证/原产地规则/符合性证书/装运前检验/关税/反倾销税，第 128、418、428、473、378、119、403 期）、booking note / shipping instruction / bill of lading / commercial invoice / packing list / letter of credit / discrepancy / customs declaration / customs broker / customs clearance（订舱单/装船指示/提单/商业发票/装箱单/信用证/不符点/报关单/报关行/清关，第 194、443、44、318、59、39、333、483、408、34 期）、sales contract / proforma invoice / lead time / courier / amendment / change control / decision log / demurrage / cargo insurance / DDP（销售合同/形式发票/交货期/快递/改证/变更控制/决策日志/滞期费/货运险/完税后交货，第 488、18、9、153、430、445、30、383、468 期）",
+      "examples": [
+        {
+          "en": "Do not book the vessel until the export licence is in hand — a certificate of origin proves where the steel was made, but only the licence lets it leave.",
+          "zh": "出口许可证没到手别订舱：原产地证只证明这批钢在哪造的，只有许可证才准它出境。",
+          "audio": "audio/ex/export-licence-1.mp3"
+        }
+      ],
+      "mnemonic": "export（出口）＋ licence（许可，英式名词 licence、美式 license，动词 license）＝「证书说它从哪来，许可证说它能不能走」。一句把红线钉住：「A licence is checked at the border; a certificate is checked for the saving.」再记三件事：按 HS code（109）与目的国先判要不要证，按 lead time（9）在 booking note（194）前倒排；与 certificate of origin（128）、certificate of conformity（473）分清机关与用途；商品名、数量、目的港须与 L/C（39）、shipping instruction（443）、B/L（44）三单一致。正好接第 97 期 customs declaration（483），把报关链往前补上「准不准出口」那一环。串本期：「Weld spatter decides whether the coating survives, site analysis decides what the ground allows, the export licence decides whether the steel may leave, the group photo decides what the delegation takes home, and the baseline decides what a delay can be measured against.」",
+      "issue": 99,
+      "date": "2026-12-24",
+      "theme": "",
+      "gloss": "出口许可证",
+      "category": "外贸",
+      "audio": "audio/export-licence.mp3"
+    },
+    {
+      "word": "group photo",
+      "phonetic": "/ɡruːp ˈfəʊtəʊ/",
+      "meaning": "代表团来访、签约或验厂环节按礼宾次序安排的正式集体留影，中文「合影、集体照、合照、大合照」，也叫 group photograph、official photo、photo call、commemorative photo，是 protocol（79）在镜头前的一次落地动作。红线口诀：「The group photo is the one deliverable the delegation will actually keep.」另一条更实用：「Who stands where is protocol, not photography.」为什么客户接待线要补这一环：往期已有 guest of honour（479）、protocol（79）、etiquette（110）、dress code（270）、guest list（434）、place card（364）、seating arrangement（334）、signing ceremony（399）、hospitality suite（469）、welcome address（474）、company presentation（484）、cultural briefing（489）、souvenir（284）、corporate gift、thank-you note（384）、follow-up（25）、itinerary（5）、agenda（20）、point of contact（424）、escort（149）、concierge（449），把「从车门到签约再到送别」的动作铺满，缺的正是全组站定那三分钟——海外项目里，合影既是关系资产，也是最容易踩文化红线的一分钟：位次排错、拍了不该拍的车间、照片未经授权上了公众号，都比语言失误更难补救。五个实操点：一是位次与名单，按 guest of honour（479）定中心与左右（国际惯例以右为尊，主人居主宾左侧或按对方国别习惯，须在 cultural briefing（489）里先问清），按 guest list（434）核姓名与职务、按 place card（364）/ seating arrangement（334）同一套排序口径，站位图先画好再叫人，交给单一 point of contact（424）收口；二是时机与场地，最稳的三个窗口：hospitality suite（469）迎宾后、signing ceremony（399）签字换文本时、验厂结束前，写进 itinerary（5）与 agenda（20）并留十到十五分钟缓冲，背景选公司标识或项目模型，避开白板、安全告示与杂乱车间，jet lag（189）与 refreshment（344）也要照顾；三是授权与红线，按 cultural briefing（489）的拍照与社交媒体边界确认 consent，车间禁拍、涉及专利节点与劳保穿戴不合规的人员不入镜，dress code（270）统一（安全帽、反光背心、visitor badge（409）是否佩戴由现场规定），红线「No photo consent, no post」；四是交付与跟进，当场定一位摄影与一处统一收集点，二十四小时内由 point of contact（424）把原图与精修图发对方单一收件人，附 thank-you note（384）与 follow-up（25）一并送达，配 souvenir（284）或印好日期的相框更稳妥，姓名拼写与职务按 guest list（434）逐字核，红线「A photo with a misspelled name is worse than no photo」；五是沉淀与归档，按 decision log（445）记授权范围、用途与留存期限，进 lessons learned（425）与 standard operating procedure（435）的接待模板，下次同国别复用。往期连线：cultural briefing（489）、guest of honour（479）、guest list（434）、protocol（79）、etiquette（110）、seating arrangement（334）、place card（364）、signing ceremony（399）、hospitality suite（469）、thank-you note（384）、point of contact（424）、itinerary（5）。",
+      "collocation": "group photo / group photograph / official photo / photo call / commemorative photo / line-up / group shot / to take a group photo（合影/集体照/官方照/拍照环节/纪念照/站位/合照/拍合影）、guest of honour / protocol / precedence / place card / seating arrangement / guest list / job title / name spelling（主宾/礼宾规程/位次/席卡/座次安排/宾客名单/职务头衔/姓名拼写，第 479、79、364、334、434、349 期）、itinerary / agenda / point of contact / escort / concierge / hospitality suite / signing ceremony / factory tour / welcome address / refreshment（行程/议程/对接人/陪同/礼宾员/贵宾接待室/签约仪式/工厂参观/欢迎致辞/茶歇，第 5、20、424、149、449、469、399、474、344 期）、photo consent / no-photo zone / social media / dress code / visitor badge / PPE / induction（拍照授权/禁拍区/社交媒体/着装要求/访客证/劳保/入场教育，第 270、409、419、165 期）、thank-you note / follow-up / souvenir / corporate gift / decision log / lessons learned / standard operating procedure（感谢信/跟进/纪念品/商务礼品/决策日志/经验教训/标准作业程序，第 384、25、284、445、425、435 期）",
+      "examples": [
+        {
+          "en": "Fix the line-up from the guest list before you call everyone over — in the group photo, who stands next to the guest of honour is protocol, not photography.",
+          "zh": "把人叫过来之前先按宾客名单把站位定好：合影里谁站在主宾旁边，是礼宾问题不是摄影问题。",
+          "audio": "audio/ex/group-photo-1.mp3"
+        }
+      ],
+      "mnemonic": "group（整组）＋ photo（留影）＝「客户真正会带走的那一份交付物」。一句把红线钉住：「Who stands where is protocol, not photography.」再记三件事：按 guest of honour（479）与 guest list（434）定站位、由单一 point of contact（424）收口；写进 itinerary（5）与 agenda（20），先问拍照授权、车间禁拍；二十四小时内连同 thank-you note（384）发出并核姓名拼写。正好把第 98 期 cultural briefing（489）的一页纸须知落到镜头前。串本期：「Weld spatter decides whether the coating survives, site analysis decides what the ground allows, the export licence decides whether the steel may leave, the group photo decides what the delegation takes home, and the baseline decides what a delay can be measured against.」",
+      "issue": 99,
+      "date": "2026-12-24",
+      "theme": "",
+      "gloss": "合影",
+      "category": "客户接待",
+      "audio": "audio/group-photo.mp3"
+    },
+    {
+      "word": "baseline",
+      "phonetic": "/ˈbeɪslaɪn/",
+      "meaning": "项目首次批准并冻结、作为后续衡量与对比基准的计划版本，中文「基准、基准计划、基线、基准版本」，也叫 schedule baseline、baseline schedule、performance measurement baseline、approved baseline，动词搭配 set / freeze / approve / re-baseline 某版计划。红线口诀：「A baseline is not the plan you hope for — it is the plan you signed.」另一条更硬：「You cannot claim a delay without a baseline to deviate from.」为什么职场线要补这一环：往期已有 Gantt chart（490）、work breakdown structure（485）、scope of work（480）、critical path（470）、resource levelling（475）、milestone（115）、status update（440）、progress payment（238）、extension of time（218）、liquidated damages（221）、claim（64）、change control（430）、variation order（208）、risk register（415）、decision log（445）、action item（255）、lessons learned（425）、standard operating procedure（435），把「范围→分解→时间轴→汇报→索赔」铺满，缺的正是「跟哪一版比」的那把尺——第 98 期 Gantt chart（490）埋了「首版批准为 baseline」的伏笔，海外项目里工期延长与索赔被驳回，最常见的原因不是没延期，而是拿不出双方签认的基准计划。五个实操点：一是三把尺，进度 baseline（批准的 Gantt chart（490）含逻辑链与数据日期 data date）、范围 baseline（scope of work（480）＋work breakdown structure（485）工作包与验收标准）、成本 baseline（bill of quantities（289）＋progress payment（238）放款曲线），三者同一版本号、同一批准日、同一签署人，红线「A baseline without a signature is a draft」；二是怎么立，第一次批准版即 baseline，之后每版标 revision（392）与 data date，变更一律走 change control（430）→variation order（208）→extension of time（218）→重算 liquidated damages（221）与 claim（64），背景进 decision log（445），红线「The critical path moves」（第 94 期）但基准不跟着天天动，只有正式 re-baseline 才能换尺；三是怎么用，status update（440）的 on track / at risk / off track 是相对基准说的，偏差按 critical path（470）与 float 归因，resource levelling（475）用 float 换平顺日历不必改基准，赶工 crashing / fast tracking 只压零 float 那条链，风险进 risk register（415）、结论进 minutes（320）与 action item（255）；四是索赔与付款，progress payment（238）按基准节点计量，延误以基准完成日与实际完成日之差计算 extension of time（218），无基准即无「偏离」，FIDIC 与 AIA 下常要求开工后一定天数内提交并获批 baseline schedule，红线「No approved baseline, no payable delay」；五是海外语境，跨时区团队靠 baseline + data date 而非口头理解，mobilization（400）的开工日是起算点，模板沉淀进 standard operating procedure（435）与 lessons learned（425），竣工进 handover（58）与 as-built drawing（246）资料袋。往期连线：Gantt chart（490）、work breakdown structure（485）、scope of work（480）、critical path（470）、resource levelling（475）、change control（430）、extension of time（218）、claim（64）、status update（440）、decision log（445）、progress payment（238）。",
+      "collocation": "baseline / schedule baseline / baseline schedule / performance measurement baseline / approved baseline / data date / re-baseline / freeze the baseline / set a baseline（基准/进度基准/基准进度计划/绩效测量基准/已批准基准/数据日期/重设基准/冻结基准/设立基准）、Gantt chart / dependency link / duration / milestone / float / critical path / crashing / fast tracking / resource levelling（甘特图/逻辑关联/工期/里程碑/浮动时间/关键路径/赶工/快速跟进/资源平衡，第 490、470、475、115 期）、work breakdown structure / work package / scope of work / acceptance criteria / deliverable / bill of quantities / progress payment（工作分解结构/工作包/工作范围/验收标准/交付成果/工程量清单/进度款，第 485、480、275、289、238 期）、status update / on track / at risk / off track / risk register / minutes / action item / decision log / change control / variation order（进展汇报/正常/有风险/偏离/风险登记册/会议纪要/行动项/决策日志/变更控制/变更令，第 440、415、320、255、445、430、208 期）、extension of time / liquidated damages / claim / revision / mobilization / commencement date / lessons learned / standard operating procedure / as-built drawing（工期延长/误期违约金/索赔/图纸升版/进场动员/开工日/经验教训/标准作业程序/竣工图，第 218、221、64、392、400、425、435、246 期）",
+      "examples": [
+        {
+          "en": "Get the baseline signed before the first status update — six months later, saying we are three weeks late means nothing without the plan we agreed to be late against.",
+          "zh": "第一次进展汇报之前先把基准签下来：半年后一句「我们晚了三周」，若没有当初约定对照的那版计划，什么也说明不了。",
+          "audio": "audio/ex/baseline-1.mp3"
+        }
+      ],
+      "mnemonic": "base（底座、基准）＋ line（那条线）＝「不是你盼望的计划，是你签过字的那版计划」。一句把红线钉住：「You cannot claim a delay without a baseline to deviate from.」再记三件事：进度/范围/成本三把尺同一版本号与批准日（Gantt chart（490）/ scope of work（480）/ bill of quantities（289））；变更走 change control（430）与 extension of time（218），只有正式 re-baseline 才换尺；status update（440）的偏差与 progress payment（238）的计量都相对基准说。正好收下第 98 期 Gantt chart（490）埋的「首版批准为 baseline」伏笔。串本期：「Weld spatter decides whether the coating survives, site analysis decides what the ground allows, the export licence decides whether the steel may leave, the group photo decides what the delegation takes home, and the baseline decides what a delay can be measured against.」",
+      "issue": 99,
+      "date": "2026-12-24",
+      "theme": "",
+      "gloss": "基准计划",
+      "category": "职场",
+      "audio": "audio/baseline.mp3"
     }
   ]
 }

@@ -1959,5 +1959,25 @@
   "gantt chart": {
     "gloss": "甘特图",
     "category": "职场"
+  },
+  "weld spatter": {
+    "gloss": "焊接飞溅",
+    "category": "钢结构"
+  },
+  "site analysis": {
+    "gloss": "场地分析",
+    "category": "建筑设计"
+  },
+  "export licence": {
+    "gloss": "出口许可证",
+    "category": "外贸"
+  },
+  "group photo": {
+    "gloss": "合影",
+    "category": "客户接待"
+  },
+  "baseline": {
+    "gloss": "基准计划",
+    "category": "职场"
   }
 }
