@@ -1979,5 +1979,25 @@
   "baseline": {
     "gloss": "基准计划",
     "category": "职场"
+  },
+  "welding distortion": {
+    "gloss": "焊接变形",
+    "category": "钢结构"
+  },
+  "value engineering": {
+    "gloss": "价值工程 VE",
+    "category": "建筑设计"
+  },
+  "forward contract": {
+    "gloss": "远期外汇合约/锁汇",
+    "category": "外贸"
+  },
+  "business dinner": {
+    "gloss": "商务晚宴",
+    "category": "客户接待"
+  },
+  "project closeout": {
+    "gloss": "项目收尾",
+    "category": "职场"
   }
 }
