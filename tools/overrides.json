@@ -1999,5 +1999,25 @@
   "project closeout": {
     "gloss": "项目收尾",
     "category": "职场"
+  },
+  "dry film thickness": {
+    "gloss": "干膜厚度 DFT",
+    "category": "钢结构"
+  },
+  "typical detail": {
+    "gloss": "标准节点详图",
+    "category": "建筑设计"
+  },
+  "sea waybill": {
+    "gloss": "海运单",
+    "category": "外贸"
+  },
+  "shuttle bus": {
+    "gloss": "接驳班车",
+    "category": "客户接待"
+  },
+  "blocker": {
+    "gloss": "阻塞项/卡点",
+    "category": "职场"
   }
 }

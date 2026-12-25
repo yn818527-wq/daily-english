@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25",
-  "total": 500,
+  "updated": "2026-12-26",
+  "total": 505,
   "words": [
     {
       "word": "truss",
@@ -10101,6 +10101,106 @@
       "gloss": "项目收尾",
       "category": "职场",
       "audio": "audio/project-closeout.mp3"
+    },
+    {
+      "word": "dry film thickness",
+      "phonetic": "/draɪ fɪlm ˈθɪknəs/",
+      "meaning": "涂料固化后留在钢材表面的涂层厚度，以微米 μm 计量，中文「干膜厚度、干膜、漆膜厚度」，缩写 DFT，也叫 dry film、coating thickness，与 wet film thickness（WFT 湿膜厚度）相对；动词搭配 specify / measure / check / achieve the DFT，量具是 coating thickness gauge（磁性或涡流测厚仪）。红线口诀：「You cannot warrant what you did not measure.」另一条更值钱：「The specification says microns; the invoice says litres.」为什么钢结构线要补这一环：往期已有 coating（28）、primer（61）、surface preparation（76）、galvanize（2）、corrosion（13）、varnish（35）、weld spatter（99）、fireproofing（72）、warranty（14）、ITP（49）、NDT（48）、mill certificate（67）、site diary（90），把「用什么漆、怎么处理表面、焊后清什么」铺满，缺的正是防腐体系从「写了什么牌号」到「到底留了多少膜厚」的那道量测闸门——海外 EN ISO 12944 / ISO 19840 / SSPC-PA2 项目里，业主拒收常常不是漆买错了，而是 DFT 不够或超厚，且这类缺陷肉眼几乎看不出来。五个实操点：一是定义与换算，DFT 是固化后的干膜，WFT 按体积固体份换算（WFT = DFT ÷ volume solids），多道体系的总 DFT 是底漆＋中间漆＋面漆之和，红线「Total DFT is a system, not one coat」，镀锌件 galvanize（2）上的体系还要算 sweep blast 与 etch primer；二是规范从哪来，按腐蚀等级与耐久年限定体系与名义 DFT（如 80＋120＋60 μm），写进 coating specification、shop drawing（21）附注与 ITP（49）的 hold point，与 specification（10）互相引用，红线「Never let the painter choose the microns」；三是测量与判定，按 ISO 19840 或 SSPC-PA2 取点读数，先校准并修正基材粗糙度、曲率与焊道影响，判据常用「平均值不低于名义值、最小值不低于名义值的 80%」，过薄会锈、过厚会开裂流挂并浪费，还会影响 fireproofing（72）厚度与高强螺栓摩擦面，红线「Too thin rusts; too thick cracks」；四是前处理与施工条件，surface preparation（76）的清洁度 Sa 2½ 与锚纹深度、weld spatter（99）清除、自由边 stripe coat 预涂、环境温湿度与露点（钢材温度须高于露点约 3℃）、重涂间隔、稀释量与 curing（51）条件，任一失守测出来也不算数，红线「Preparation is half the microns」；五是海外语境与证据，测厚记录与照片进涂装检验报告、ITP（49）与 site diary（90），随 mill certificate（67）、packing list（12）进 handover（12）资料袋，warranty（14）与 defects liability period（38）争议靠记录自证，返工走 change control（86）并留 decision log（89）。往期连线：coating（28）、surface preparation（76）、weld spatter（99）、primer（61）、galvanize（2）、corrosion（13）、warranty（14）、ITP（49）、shop drawing（21）、handover（12）。",
+      "collocation": "dry film thickness / DFT / WFT / wet film thickness / volume solids / nominal DFT / total DFT / coating thickness gauge / stripe coat / microns（干膜厚度/干膜厚度缩写/湿膜厚度/湿膜厚度全称/体积固体份/名义干膜厚度/总干膜厚度/涂层测厚仪/预涂/微米）、coating specification / corrosion category / durability / coating system / primer / intermediate coat / topcoat / varnish / galvanize / fireproofing（涂装规范/腐蚀等级/耐久年限/涂装体系/底漆/中间漆/面漆/清漆/镀锌/防火保护，第 28、61、35、2、72 期）、surface preparation / blast cleaning / anchor profile / Sa 2½ / weld spatter / dew point / recoat interval / curing / dilution（表面处理/喷砂除锈/锚纹/喷砂等级/焊接飞溅/露点/重涂间隔/养护/稀释，第 76、99、51 期）、ITP / hold point / visual testing / NDT / ITP hold point / inspection report / mill certificate / site diary / as-built drawing（检验试验计划/停止点/外观检验/无损检测/检验报告/材质证明书/施工日志/竣工图，第 49、48、67、90、50 期）、warranty / defects liability period / claim / change control / decision log / handover / packing list（质保/缺陷责任期/索赔/变更控制/决策日志/移交/装箱单，第 14、38、13、86、89、12 期）",
+      "examples": [
+        {
+          "en": "Check the dry film thickness against the coating specification before you sign the ITP hold point — the primer you paid for is only as good as the microns left on the steel.",
+          "zh": "在检验试验计划的停止点签字前，先按涂装规范核干膜厚度：你付了钱的底漆，值不值全看钢材上最后留下多少微米。",
+          "audio": "audio/ex/dry-film-thickness-1.mp3"
+        }
+      ],
+      "mnemonic": "dry（干）＋ film（膜）＋ thickness（厚度）＝「固化后留在钢上的那层膜有多厚」，缩写 DFT 别和 DDP（94）、D/P（51）混。一句把红线钉住：「You cannot warrant what you did not measure.」再记三件事：规范给名义 DFT 与体系道数，WFT 按体积固体份换算；按 ISO 19840 取点判定，过薄生锈、过厚开裂；露点、surface preparation（76）与 stripe coat 先过关再测。正好接第 76 期 surface preparation（76）与第 99 期 weld spatter（99），给涂装链补上「用量说话」的放行一环。串本期：「Dry film thickness decides whether the coating may be signed off, typical details decide whether the drawing can be built, the sea waybill decides whether the consignee needs a paper, the shuttle bus decides whether the delegation ever has to ask, and the blocker decides whether the week moves at all.」",
+      "issue": 101,
+      "date": "2026-12-26",
+      "theme": "",
+      "gloss": "干膜厚度 DFT",
+      "category": "钢结构",
+      "audio": "audio/dry-film-thickness.mp3"
+    },
+    {
+      "word": "typical detail",
+      "phonetic": "/ˈtɪpɪkl ˈdiːteɪl/",
+      "meaning": "图纸中把反复出现的构造做法（柱脚、屋脊、墙板收边、门窗洞口）画成大比例、带尺寸与材料标注的通用节点图，中文「标准节点详图、通用详图、典型节点、标准大样」，也叫 standard detail、typical section、detail drawing，与 shop drawing（21）的构件加工图、construction documents（98）的施工图文件配套使用。红线口诀：「A typical detail is where the drawing becomes buildable.」另一条更扎心：「If it is not detailed, it will be decided on site by whoever holds the torch.」为什么建筑设计线要补这一环：往期已有 site analysis（99）、design brief（84）、schematic design（96）、design development（97）、construction documents（98）、room schedule（93）、floor plan（28）、section（11）、elevation（2）、reflected ceiling plan（76）、grid line（26）、massing（59）、clash detection（80）、exploded view（85）、parametric design（86）、bill of quantities（58）、scope of work（96），把「从读地到出施工图、从算量到定范围」铺满，缺的正是从空间与体量落到「这一刀怎么收口」的那张放大图——海外项目里，最贵的返工往往不在平面布局，而在没人画过的女儿墙泛水与柱脚二次灌浆。五个实操点：一是定义与分工，typical 是「同类型通用」，不是「大概」；detail 是 1:5、1:10 的大比例节点，与 section（11）、elevation（2）的剖立关系、shop drawing（21）的加工尺寸、specification（10）的文字规范三者互相引用而不重复，红线「A detail repeats the spec, it does not argue with it」；二是清单从哪来，把围护与结构的接口逐项列成 detail schedule：base plate（22）与 anchor bolt（6）柱脚、eaves（30）、gutter（31）、ridge（27）屋面、parapet（20）、flashing（41）、sealant（20）收边、curtain wall（23）与 glazing（22）、expansion joint（55）、canopy（16）、jamb（40）、thermal bridge（81）与 vapour barrier（76），红线「Count the interfaces before you draw the details」；三是必须标清的四件事，尺寸与 tolerance（1）、材料与 steel grade（84）及 coating（28）、连接与 fastener（5）及 weld throat（90）、防水与 drainage（14）及 weep hole（40），缺一项现场就会自行发明，红线「No dimension, no detail」；四是版本与放行，详图号与 title block（94）、revision（79）、drawing register 绑定，IFC（98）之后改详图就是 change control（86）→variation order（42）→重出 cutting list（80），并复核 clash detection（80）与 mock-up（62），红线「A superseded detail is the most expensive one on site」；五是海外语境，EN 1090、AISC 与业主标准常要求 typical detail 随 shop drawing（21）与 method statement（65）一起报审，进 ITP（49）与 as-built drawing（50）归档，日后 claim（13）与 extension of time（44）争议靠「当时批的是哪一版详图」自证。往期连线：construction documents（98）、title block（94）、shop drawing（21）、revision（79）、clash detection（80）、mock-up（62）、cutting list（80）、bill of quantities（58）。",
+      "collocation": "typical detail / standard detail / detail drawing / typical section / detail schedule / large-scale detail / 1:10 detail / general arrangement（标准节点详图/标准详图/节点大样图/典型剖面/详图清单/大比例详图/十分之一详图/总图）、base plate / anchor bolt / eaves / gutter / ridge / parapet / flashing / sealant / curtain wall / glazing / expansion joint / thermal bridge（柱底板/地脚螺栓/檐口/天沟/屋脊/女儿墙/泛水板/密封胶/幕墙/玻璃装配/伸缩缝/热桥，第 22、6、30、31、27、20、41、23、55、81 期）、section / elevation / floor plan / reflected ceiling plan / grid line / massing / exploded view / parametric design / room schedule / specification（剖面图/立面图/平面图/天花反射图/轴线/体量/分解图/参数化设计/房间表/技术规范，第 11、2、28、76、26、59、85、86、93、10 期）、title block / revision / drawing register / IFC / construction documents / change control / variation order / cutting list / mock-up / clash detection（图签/升版/图纸目录/施工版/施工图文件/变更控制/变更令/下料清单/样板/碰撞检测，第 94、79、98、86、42、80、62 期）、method statement / ITP / as-built drawing / handover / claim / extension of time / steel grade / coating / weld throat（施工方案/检验试验计划/竣工图/移交/索赔/工期延长/钢号/涂装/焊喉，第 65、49、50、12、13、44、84、28、90 期）",
+      "examples": [
+        {
+          "en": "Issue the typical details with the IFC set — if a parapet flashing is left undetailed, the site will invent one and you will pay for it in a variation order.",
+          "zh": "把标准节点详图随施工版一起发出去：女儿墙泛水要是没画详图，现场就会自己发明一种，最后以变更令的形式由你买单。",
+          "audio": "audio/ex/typical-detail-1.mp3"
+        }
+      ],
+      "mnemonic": "typical（同类型通用的）＋ detail（放大到能施工的节点）＝「同一类收口，画一次，全楼通用」。一句把红线钉住：「If it is not detailed, it will be decided on site by whoever holds the torch.」再记三件事：先列接口清单再画，四件套（尺寸公差、材料钢号、连接做法、防水排水路径）缺一不可；详图号挂 title block（94）与 revision（79），IFC（98）后改就是 change control（86）；与 shop drawing（21）、specification（10）互相引用不打架。正好接第 98 期 construction documents（98）与第 94 期 title block（94），给设计链补上「从体量到收口」的落地一环。串本期：「Dry film thickness decides whether the coating may be signed off, typical details decide whether the drawing can be built, the sea waybill decides whether the consignee needs a paper, the shuttle bus decides whether the delegation ever has to ask, and the blocker decides whether the week moves at all.」",
+      "issue": 101,
+      "date": "2026-12-26",
+      "theme": "",
+      "gloss": "标准节点详图",
+      "category": "建筑设计",
+      "audio": "audio/typical-detail.mp3"
+    },
+    {
+      "word": "sea waybill",
+      "phonetic": "/siː ˈweɪbɪl/",
+      "meaning": "承运人签发的、不可转让的海运单据，证明已收妥货物并载明运输合同，收货人凭身份提货而无需出示正本单据，中文「海运单、不可转让海运单」，也叫 non-negotiable sea waybill、ocean waybill，缩写 SWB，与 bill of lading（9）（B/L，物权凭证 document of title）、air waybill（88）（AWB 空运运单）、telex release（79）（电放）配套辨析。红线口诀：「A sea waybill is a receipt, not a title.」另一条更硬：「You cannot pledge what you cannot endorse.」为什么外贸线要补这一环：往期已有 bill of lading（9）、telex release（79）、shipping instruction（89）、clean bill of lading（91）、air waybill（88）、consignee（17）、letter of credit（8）、discrepancy（67）、documents against payment（51）、telegraphic transfer（66）、sales contract（98）、payment terms（87），把「订舱→补料→出单→交单收汇」铺满，缺的正是「不出正本提单也能提货」的那条快速通道——短航程与已收款的补件发运里，正本 B/L 寄单比船还慢，而选错出单方式等于把货权提前交出去。五个实操点：一是本质与辨别，B/L（9）有三个功能（货物收据、运输合同、物权凭证），sea waybill 只有前两个；不可转让、不可背书，不能作 L/C（8）议付或 D/P（51）的质押物，红线「No document of title, no bank collateral」，与第 88 期 air waybill（88）的「AWB is never a document of title」同源；二是何时用，已收款或 T/T（66）预付、母子公司之间、样品与售后补件、短航程赶交付；未收款、需控货、需 L/C（8）议付时绝不用，红线「Never use a sea waybill before the money is safe」，与 telex release（79）的区别是：电放是「先签了 B/L 再放弃凭正本」，海运单是「一开始就不签 B/L」；三是收货人与改单，consignee（17）必须具名且拼写与 commercial invoice（64）、packing list（12）一致，身份证明手续按船公司要求办，改收货人须在 shipping instruction（89）的 SI cut-off 之前书面申请，船开后几乎改不动，红线「A waybill is easy to issue and hard to unsay」；四是单证链与风险，VGM（69）、customs declaration（97）、manifest（73）、shipping advice（83）、cargo insurance（77）一样不少，clean bill of lading（91）项下的 claused B/L 与 discrepancy（67）风险转移为「货描件数三单一致」，货权控制只能靠 payment terms（87）与 sales contract（98）条款，红线「The waybill removes the paper, not the risk」；五是海外语境，部分国家海关与信用证仍要求正本 B/L（9），DDP（94）与 customs broker（82）需提前确认能否凭 waybill 清关，缩写 SWB 别与 SWIFT code（68）混，与 letter of intent（92）、letter of award（80）的「三封 L」无关。往期连线：bill of lading（9）、air waybill（88）、telex release（79）、shipping instruction（89）、clean bill of lading（91）、consignee（17）、letter of credit（8）、payment terms（87）、sales contract（98）、shipping advice（83）。",
+      "collocation": "sea waybill / SWB / non-negotiable sea waybill / ocean waybill / express release / straight bill of lading / document of title / endorse / negotiate（海运单/海运单缩写/不可转让海运单/远洋运单/电放/记名提单/物权凭证/背书/议付转让）、bill of lading / air waybill / telex release / clean bill of lading / claused bill of lading / discrepancy / letter of credit / documents against payment（提单/空运运单/电放/清洁提单/不洁提单/不符点/信用证/付款交单，第 9、88、79、91、67、8、51 期）、shipping instruction / SI cut-off / booking note / consignee / commercial invoice / packing list / shipping mark / VGM / manifest / customs declaration（装船指示/补料截止/订舱单/收货人/商业发票/装箱单/唛头/集装箱重量验证/舱单/报关单，第 89、39、17、64、12、57、69、73、97 期）、telegraphic transfer / SWIFT code / bank slip / payment terms / sales contract / gross margin / cargo insurance / shipping advice / customs broker / DDP（电汇/SWIFT 代码/银行水单/付款条件/销售合同/毛利率/货运险/装运通知/报关行/完税后交货，第 66、68、70、87、98、45、77、83、82、94 期）、letter of intent / letter of award / rules of origin / certificate of origin / pre-shipment inspection / freight forwarder（意向书/中标通知书/原产地规则/原产地证/装运前检验/货运代理，第 92、80、86、26、76、62 期）",
+      "examples": [
+        {
+          "en": "Use a sea waybill only after the T/T has landed — it speeds up delivery because the consignee needs an identity, not an original bill of lading.",
+          "zh": "只有在电汇到账之后才用海运单：它让提货变快，因为收货人凭身份即可，不需要正本提单。",
+          "audio": "audio/ex/sea-waybill-1.mp3"
+        }
+      ],
+      "mnemonic": "sea（海运）＋ waybill（运单）＝「海运版的 AWB，不是简版 B/L」，缩写 SWB 别混 SWIFT code（68）。一句把红线钉住：「A sea waybill is a receipt, not a title.」再记三件事：只有收据与运输合同两功能，不能背书、不能押汇；款没到账别用，与 telex release（79）分清「从来不签」与「签了再放」；consignee（17）具名且三单一致，改单赶在 SI cut-off 之前。正好接第 88 期 air waybill（88）与第 79 期 telex release（79），给外贸链补上「不出正本也能提货」的放行一环。串本期：「Dry film thickness decides whether the coating may be signed off, typical details decide whether the drawing can be built, the sea waybill decides whether the consignee needs a paper, the shuttle bus decides whether the delegation ever has to ask, and the blocker decides whether the week moves at all.」",
+      "issue": 101,
+      "date": "2026-12-26",
+      "theme": "",
+      "gloss": "海运单",
+      "category": "外贸",
+      "audio": "audio/sea-waybill.mp3"
+    },
+    {
+      "word": "shuttle bus",
+      "phonetic": "/ˈʃʌtl bʌs/",
+      "meaning": "在固定短距离两点或多点之间按班次循环往返、由主办方统一安排与结算的接送车辆，中文「接驳班车、摆渡车、短驳车」，也叫 shuttle、shuttle service、shuttle coach，动词可说 shuttle someone between A and B；与 airport transfer（88）的一次性机场接送、escort（30）的人员陪同、pick-up（4）的接机动作各管一段。红线口诀：「A shuttle is a schedule, not a car on call.」另一条更贴体感：「The visit is only as smooth as its shuttle.」为什么客户接待线要补这一环：往期已有 itinerary（1）、agenda（4）、airport transfer（88）、meet and greet（72）、jet lag（38）、concierge（90）、check-in（92）、rooming list（91）、hospitality suite（94）、welcome address（95）、factory tour（53）、visitor badge（82）、personal protective equipment（84）、point of contact（85）、cultural briefing（98）、group photo（99）、business dinner（100）、farewell（79），把「从车门到签约再到送别」的动作铺满，缺的正是把这些点串起来的那段路——海外代表团来访，最常出岔子的不是会场，而是酒店门口没人知道上哪辆车。五个实操点：一是定义与分工，airport transfer（88）管机场到酒店的一次性接送，shuttle bus 管酒店→厂区→餐厅→酒店的循环；与包车、出租车、escort（30）陪同人员不同，红线「A shuttle runs to a timetable even when nobody is in it」；二是班次与动线，按 itinerary（1）与 agenda（4）倒排发车时刻、车程、上下客点与停车位置，写清车号、司机电话、备用车与迟到预案，交单一 point of contact（85）收口，红线「Two vehicles, one timetable, one owner」；三是人车匹配，按 guest list（87）与 rooming list（91）核人数、按 guest of honour（96）定首车与座次，visitor badge（82）与 personal protective equipment（84）在车上发放并做 induction（33）安全交底，红线「The safety briefing starts in the shuttle, not at the gate」；四是体验细节，jet lag（38）决定首日班次别太早，车上备水、Wi-Fi、伞与名牌，司机语言能力写进 escort（30）安排，晚宴后加开一班并与 farewell（79）送机衔接，cultural briefing（98）里的禁忌同样适用于车上闲聊，红线「Nobody should have to ask how to get back」；五是海外与费用，车队资质与保险、厂区门禁与 visitor badge（82）、天气与 contingency（75）、团体结算区别于 per diem（69）与 reimbursement（16），变更班次同步 agenda（4）与 status update（88）并留 decision log（89），复盘写进 standard operating procedure（87）的接待模板。往期连线：airport transfer（88）、itinerary（1）、agenda（4）、guest list（87）、guest of honour（96）、rooming list（91）、visitor badge（82）、jet lag（38）、point of contact（85）、cultural briefing（98）、farewell（79）、meet and greet（72）。",
+      "collocation": "shuttle bus / shuttle / shuttle service / shuttle coach / hotel shuttle / shuttle timetable / departure point / pick-up point / loop / run every twenty minutes（接驳班车/摆渡车/接驳服务/接驳大巴/酒店班车/班次时刻表/发车点/上车点/循环线路/每二十分钟一班）、airport transfer / meet and greet / pick-up / escort / concierge / check-in / rooming list / hospitality suite / farewell / itinerary（机场接送/迎接/接机/陪同/礼宾员/入住登记/分房表/贵宾接待室/送别/行程，第 88、72、4、30、90、92、91、94、79、1 期）、guest list / guest of honour / place card / seating arrangement / protocol / cultural briefing / dietary requirement / dress code / business dinner / group photo（宾客名单/主宾/席卡/座次安排/礼宾规程/跨文化简报/饮食要求/着装要求/商务晚宴/合影，第 87、96、73、67、16、98、60、54、100、99 期）、visitor badge / personal protective equipment / induction / factory tour / site visit / contingency / status update / decision log（访客证/个人防护装备/入场安全教育/工厂参观/现场考察/不可预见费/进展汇报/决策日志，第 82、84、33、53、8、75、88、89 期）、per diem / reimbursement / standard operating procedure / lessons learned / point of contact / refreshment（差旅补贴/报销/标准作业程序/经验教训/对接人/茶歇，第 69、16、87、85、85、69 期）",
+      "examples": [
+        {
+          "en": "Put the shuttle timetable in the itinerary, not in a text message — the delegation should never have to ask how to get from the hotel to the factory tour.",
+          "zh": "把接驳班次写进行程表，别只发条短信：代表团不该还要问「从酒店怎么去厂区参观」。",
+          "audio": "audio/ex/shuttle-bus-1.mp3"
+        }
+      ],
+      "mnemonic": "shuttle（织布梭子，来回穿）＋ bus＝「像梭子一样来回跑的班车」，动词 shuttle someone between A and B 也常用。一句把红线钉住：「A shuttle is a schedule, not a car on call.」再记三件事：与 airport transfer（88）分工「一次接送 vs 循环往返」；按 itinerary（1）与 agenda（4）倒排班次，单一 point of contact（85）收口；按 guest list（87）配车、车上发 visitor badge（82）做安全交底，jet lag（38）决定首日别太早。正好接第 88 期 airport transfer（88）与第 92 期 check-in（92），给接待链补上「点与点之间那段路」的衔接一环。串本期：「Dry film thickness decides whether the coating may be signed off, typical details decide whether the drawing can be built, the sea waybill decides whether the consignee needs a paper, the shuttle bus decides whether the delegation ever has to ask, and the blocker decides whether the week moves at all.」",
+      "issue": 101,
+      "date": "2026-12-26",
+      "theme": "",
+      "gloss": "接驳班车",
+      "category": "客户接待",
+      "audio": "audio/shuttle-bus.mp3"
+    },
+    {
+      "word": "blocker",
+      "phonetic": "/ˈblɒkə/",
+      "meaning": "使某项工作无法继续推进、必须先由他人或外部条件解决的具体障碍，中文「阻塞项、卡点、拦路问题、阻碍」，也叫 impediment、blocking issue，动词搭配 raise / log / unblock / escalate a blocker，敏捷 daily stand-up（77）三问里的「有什么 blocker」即此。红线口诀：「A blocker with no owner and no date is just a complaint.」另一条更实用：「Escalate the blocker, not the mood.」为什么职场线要补这一环：往期已有 status update（88）的 done / doing / blockers / next 四段式、daily stand-up（77）、action item（51）、decision log（89）、escalation（35）、risk register（83）、critical path（94）、bottleneck（67）、Gantt chart（98）、baseline（99）、resource levelling（95）、parking lot（93）、push back（84）、heads-up（68）、retrospective（81）、lessons learned（85），把「从汇报到复盘」铺满，缺的正是把「不顺」变成可派工、可追踪、可上报的那一个名词——海外跨时区项目里，一句「在等图纸」拖三天不说，就能吃掉 critical path（94）上全部 float。五个实操点：一是定义与辨别，blocker 是「现在不能继续」，risk register（83）里的 risk 是「将来可能发生」，parking lot（93）是「本次不议」，action item（51）是「谁去做」，红线「A risk is a maybe；a blocker is a now」；二是写清楚才叫 blocker，四要素齐备：卡住哪条 deliverable（55）或 work breakdown structure（97）任务、卡在什么条件（图纸未批、材料未到、L/C（8）未开、visa（31）未下）、谁能解（owner 常常不在本团队）、何时必须解（due date），缺一不可，红线「Name the task, the condition, the owner, the date」；三是上报路径，daily stand-up（77）提出→status update（88）记 blockers 段并标 on track / at risk / off track→超阈值走 escalation（35）→结论进 decision log（89）与 minutes（64），若影响 critical path（94）与 baseline（99)，同步 Gantt chart（98) 并留 extension of time（44）与 claim（64）证据链，红线「Escalate the blocker, not the mood」；四是解阻塞的手法，先分依赖类型（外部审批、跨部门、资源冲突→resource levelling（95）、技术未决→decision log（89）），能绕就重排次序或用临时替代方案走 change control（86），不能绕就替 owner 把选择题备好，红线「Bring the decision, not just the problem」；五是海外与远程语境，跨时区团队用异步 status update（88）写清阻塞的时间窗，shift handover（78）必须交接未解阻塞项，客户侧阻塞（invitation letter（93）、visa（31））按 point of contact（85）与 itinerary（1）倒排，解完在 retrospective（81）与 lessons learned（85）追问「为什么第三天才被说出来」，沉淀进 standard operating procedure（87）。往期连线：status update（88）、daily stand-up（77）、escalation（35）、risk register（83）、action item（51）、decision log（89）、critical path（94）、Gantt chart（98）、baseline（99）、retrospective（81）、lessons learned（85）、shift handover（78）。",
+      "collocation": "blocker / blocking issue / impediment / raise a blocker / log a blocker / unblock / escalate a blocker / dependency / on track / at risk / off track（阻塞项/卡点问题/障碍/提出阻塞项/登记阻塞项/解卡/上报阻塞项/依赖/按计划/有风险/已偏离）、daily stand-up / status update / minutes / action item / decision log / parking lot / escalation / heads-up / push back（每日站会/进展汇报/会议纪要/行动项/决策日志/待议事项清单/升级上报/提前告知/推回，第 77、88、64、51、89、93、35、68、84 期）、risk register / contingency / bottleneck / critical path / float / Gantt chart / baseline / resource levelling / work breakdown structure / deliverable（风险登记册/不可预见费/瓶颈/关键路径/时差/甘特图/基准计划/资源平衡/工作分解结构/交付物，第 83、75、67、94、98、99、95、97、55 期）、change control / variation order / extension of time / claim / point of contact / shift handover / retrospective / lessons learned / standard operating procedure（变更控制/变更令/工期延长/索赔/对接人/班次交接/复盘/经验教训/标准作业程序，第 86、42、44、13、85、78、81、85、87 期）、invitation letter / visa / letter of credit / lead time / itinerary / per diem / out of office（邀请函/签证/信用证/交货期/行程/差旅补贴/不在岗，第 93、31、8、2、1、69、79 期）",
+      "examples": [
+        {
+          "en": "Log the blocker with an owner and a date in the status update — \"waiting for the drawings\" is a mood, not a task anyone can unblock.",
+          "zh": "在进展汇报里把阻塞项连同负责人和期限记下来：「等图纸」只是情绪，不是谁都能去解掉的任务。",
+          "audio": "audio/ex/blocker-1.mp3"
+        }
+      ],
+      "mnemonic": "block（堵住）＋ -er（那个东西）＝「把活儿卡住的那件事」，反过来动词是 unblock（解卡）。一句把红线钉住：「A blocker with no owner and no date is just a complaint.」再记三件事：与 risk register（83）的「或许」、parking lot（93）的「以后再说」分清；四要素（卡哪条任务、卡什么条件、谁能解、何时解）齐了才算；daily stand-up（77）提、status update（88）记、超阈值 escalation（35），影响 critical path（94）就动 Gantt chart（98）。正好接第 88 期 status update（88）与第 77 期 daily stand-up（77），给职场链补上「把不顺变成可派工」的上报一环。串本期：「Dry film thickness decides whether the coating may be signed off, typical details decide whether the drawing can be built, the sea waybill decides whether the consignee needs a paper, the shuttle bus decides whether the delegation ever has to ask, and the blocker decides whether the week moves at all.」",
+      "issue": 101,
+      "date": "2026-12-26",
+      "theme": "",
+      "gloss": "阻塞项/卡点",
+      "category": "职场",
+      "audio": "audio/blocker.mp3"
     }
   ]
 }
