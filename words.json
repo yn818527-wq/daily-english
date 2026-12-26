@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "total": 505,
+  "updated": "2026-12-27",
+  "total": 510,
   "words": [
     {
       "word": "truss",
@@ -10201,6 +10201,106 @@
       "gloss": "阻塞项/卡点",
       "category": "职场",
       "audio": "audio/blocker.mp3"
+    },
+    {
+      "word": "shot blasting",
+      "phonetic": "/ʃɒt ˈblɑːstɪŋ/",
+      "meaning": "用高速抛射的钢丸、钢砂等磨料冲击钢材表面，清除氧化皮、锈层与旧涂层并形成一定锚纹深度的表面处理工艺，中文「抛丸除锈、喷丸清理、抛丸处理、打砂」，也叫 abrasive blast cleaning、shot blasting，与手工钢丝刷、酸洗、sweep blast（扫砂，镀锌件表面轻扫）并列；验收常写清洁度等级 Sa 2½（近白级）与 anchor profile（锚纹深度），缩写常见 SB。红线口诀：「The coating system is only as good as the surface under it.」另一条更扎心：「You can measure the microns, but you cannot measure a surface you never prepared.」为什么钢结构线要补这一环：往期已有 surface preparation（77）、coating（28）、primer（61）、galvanize（2）、corrosion（13）、dry film thickness（101）、weld spatter（99）、ITP（49）、mill certificate（67）、fireproofing（72）、warranty（14），把「除完锈、上什么漆、量多少膜厚」铺满，缺的正是「除锈这道活本身叫什么、验什么」——海外 EN ISO 12944、ISO 8501、SSPC 项目里，业主与油漆厂商拒签涂装报检，最常见的不是漆买错，而是清洁度等级、锚纹与磨料污染没留下记录。五个实操点：一是定义与辨别，shot 是钢丸（球形，强化与清理），grit 是钢砂（棱角，切出锚纹），两者都属于 abrasive blast cleaning；与 weld spatter（99）清除、自由边倒角、溶剂清洗脱脂是前后不同工序，红线「Blasting removes rust, not grease —— degrease first」；二是验收三件套，清洁度按 ISO 8501-1 的 Sa 2½ / Sa 3 目视比对样片，锚纹深度按 ISO 8503 用比较样块或拓片纸量（常取 40 至 75 μm，与体系 DFT 匹配），表面灰尘与可溶性盐按 ISO 8502 检测，红线「No profile, no adhesion」；三是施工条件与污染控制，钢材温度须高于露点约 3℃（与 dry film thickness（101）里的 dew point 同一条红线）、相对湿度与磨料清洁度、压缩空气无油无水、喷砂后 4 小时内上底漆防返锈，磨料不得混进高强螺栓摩擦面与机加工面（须遮蔽），红线「Freshly blasted steel starts rusting the moment you stop」；四是证据与放行，清洁度、锚纹、盐分、环境记录进涂装检验报告与 ITP（49）的 hold point，配合 surface preparation（77）、coating（28）与 dry film thickness（101）形成「处理→涂装→量膜」完整证据链，未签 hold point 不得进入下道，红线「An unsigned blast report is an unsigned coating system」；五是海外语境，喷砂房与现场喷砂的环保与 PPE 要求、磨料回收与粉尘、废渣处置写进 method statement（65），返工与超期报验走 change control（86）并留 site diary（90），warranty（14）与 defects liability period（38）争议时靠这批记录自证。往期连线：surface preparation（77）、dry film thickness（101）、coating（28）、primer（61）、weld spatter（99）、ITP（49）、galvanize（2）、corrosion（13）、method statement（65）、site diary（90）。",
+      "collocation": "shot blasting / abrasive blast cleaning / blast cleaning / grit blasting / sweep blast / steel shot / steel grit / abrasive / blast room（抛丸除锈/磨料喷射清理/喷砂除锈/钢砂喷砂/扫砂/钢丸/钢砂/磨料/喷砂房）、Sa 2½ / Sa 3 / ISO 8501 / ISO 8503 / anchor profile / surface profile / dust rating / soluble salt / degrease（近白级/白级/清洁度标准/粗糙度标准/锚纹深度/表面轮廓/灰尘等级/可溶盐/脱脂，第 77、101 期）、dew point / relative humidity / flash rust / recoat interval / pot life / stripe coat / dry film thickness / DFT（露点/相对湿度/返锈/重涂间隔/适用期/预涂/干膜厚度，第 101、28 期）、coating specification / primer / galvanize / fireproofing / weld spatter / corrosion / mill certificate（涂装规范/底漆/镀锌/防火保护/焊接飞溅/腐蚀/材质证明书，第 28、61、2、72、99、13、67 期）、ITP / hold point / inspection report / surface preparation / method statement / site diary / warranty / defects liability period / change control（检验试验计划/停止点/检验报告/表面处理/施工方案/施工日志/质保/缺陷责任期/变更控制，第 49、77、65、90、14、38、86 期）",
+      "examples": [
+        {
+          "en": "Do not start the primer until the shot blasting report shows Sa 2½ and the right anchor profile — DFT measured over mill scale is a warranty claim waiting to happen.",
+          "zh": "抛丸报告没显示 Sa 2½ 和合格锚纹之前别上底漆：在氧化皮上量出来的干膜厚度，等于提前写好一张索赔单。",
+          "audio": "audio/ex/shot-blasting-1.mp3"
+        }
+      ],
+      "mnemonic": "shot（钢丸、一「射」）＋ blasting（喷射、爆破）＝「用钢丸打掉氧化皮，顺手打出锚纹」。一句把红线钉住：「The coating system is only as good as the surface under it.」再记三件事：Sa 2½ 清洁度、anchor profile 锚纹、可溶盐与灰尘三项都要留记录；先脱脂再打砂、露点差 3℃、打完尽快上底漆防返锈；高强螺栓摩擦面与机加工面要遮蔽。正好接第 77 期 surface preparation（77）与第 101 期 dry film thickness（101），给涂装链补上「上漆之前那道量不出来的功夫」。串本期：「Shot blasting decides whether the primer has anything to hold on to, the coordination drawing decides whether the trades have met before the site, the fumigation certificate decides whether the wooden packing clears customs, check-out decides how the delegation leaves, and sign-off decides who owns the decision.」",
+      "issue": 102,
+      "date": "2026-12-27",
+      "theme": "",
+      "gloss": "抛丸除锈/打砂",
+      "category": "钢结构",
+      "audio": "audio/shot-blasting.mp3"
+    },
+    {
+      "word": "coordination drawing",
+      "phonetic": "/kəʊˌɔːdɪˈneɪʃn ˈdrɔːɪŋ/",
+      "meaning": "把结构、建筑、给排水、暖通、电气、消防等各专业的平面与剖面叠在同一张底图上，标清设备、管线、桥架、预留洞与安装标高，用以提前解决空间冲突的综合图纸，中文「综合协调图、管线综合图、综合叠图、管线综合」，也叫 coordinated drawing、composite drawing、CSD（combined services drawing）、clash-free drawing，与 clash detection（80）的碰撞检查动作、shop drawing（21）的单专业加工图分工。红线口诀：「A coordination drawing is where the trades meet on paper before they meet on site.」另一条更实用：「The cheapest clash is the one found before the steel is cut.」为什么建筑设计线要补这一环：往期已有 clash detection（80）、shop drawing（21）、construction documents（98）、typical detail（101）、room schedule（93）、reflected ceiling plan（76）、floor plan（28）、section（11）、title block（94）、revision（79）、mock-up（62）、cutting list（80）、RFI 语境的 change control（86），把「从方案到施工版、从详图到下料」铺满，缺的正是把各专业成果合成一张、并让各方共同签认的那份文件——海外钢结构总包项目里，檩条穿风管、桥架撞吊杆、预留洞漏标，最后都变成现场割焊与 variation order（42）。五个实操点：一是定义与分工，coordination drawing 是「叠合与标高的成果图」，clash detection（80）是「找冲突的过程」，shop drawing（21）是「单专业怎么加工」，三者互相引用不互相替代，红线「A clash report without a coordinated drawing is just a list」；二是输入清单，先收齐结构 general arrangement 与 steel grade（84）构件布置、建筑 floor plan（28）与 reflected ceiling plan（76）、MEP 各层管线与设备基础、grid line（26）与标高基准，版本必须是同一批 construction documents（98）与 revision（79），红线「Overlay only drawings from the same revision」；三是必须标清的四件事，管线与构件的外形尺寸和保温厚度、安装标高与坡度、预留洞与套管位置及 tolerance（1）、检修空间与吊装路径，另附接口清单与净高控制表，红线「No clear height, no coordination」；四是闭环与放行，碰撞点逐条编号、定 owner 与解决期限，改完复核 clash detection（80）并出 CSD 会签版，挂 title block（94）与 drawing register，IFC（98）之后任何调整都走 change control（86）→variation order（42），并同步 cutting list（80）与 mock-up（62），红线「A superseded overlay is worse than no overlay」；五是海外语境，BIM 模型与 2D CSD 的交付口径、RFI 与 submittal 审批流程、业主与分包共同签署的会签页进 as-built drawing（50）与 handover（12）资料袋，日后 claim（13）与 extension of time（44）争议靠「当时会签的是哪一版 CSD」自证。往期连线：clash detection（80）、construction documents（98）、shop drawing（21）、typical detail（101）、title block（94）、revision（79）、reflected ceiling plan（76）、cutting list（80）、mock-up（62）、as-built drawing（50）。",
+      "collocation": "coordination drawing / coordinated drawing / composite drawing / CSD / combined services drawing / overlay / clash-free drawing / coordination meeting（综合协调图/协调图/叠合图/综合管线图/综合机电图/叠图/无碰撞图/协调会）、clash detection / clash report / BIM / model / interference / soft clash / hard clash / clearance（碰撞检查/碰撞报告/建筑信息模型/模型/干涉/软碰撞/硬碰撞/净空，第 80 期）、MEP / HVAC / cable tray / duct / pipe rack / sleeve / opening / clear height / installation level / equipment foundation（机电/暖通/电缆桥架/风管/管架/套管/洞口/净高/安装标高/设备基础）、floor plan / reflected ceiling plan / section / grid line / general arrangement / room schedule / construction documents / IFC（平面图/天花反射图/剖面图/轴线/总图/房间表/施工图文件/施工版，第 28、76、11、26、93、98 期）、title block / revision / drawing register / change control / variation order / cutting list / mock-up / shop drawing / tolerance / as-built drawing（图签/升版/图纸目录/变更控制/变更令/下料清单/样板/加工图/公差/竣工图，第 94、79、86、42、80、62、21、1、50 期）",
+      "examples": [
+        {
+          "en": "Get the coordination drawing signed by all trades before the cutting list is released — a duct through a purlin is cheap to move on paper and very expensive to move on site.",
+          "zh": "下料清单发出之前，先让各专业把综合协调图会签掉：风管穿檩条，在图上改很便宜，到现场改就非常贵。",
+          "audio": "audio/ex/coordination-drawing-1.mp3"
+        }
+      ],
+      "mnemonic": "coordination（协调、协同）＋ drawing（图）＝「把各专业叠到一张图上、逼它们先吵完」。一句把红线钉住：「The cheapest clash is the one found before the steel is cut.」再记三件事：它是成果图，clash detection（80）是过程、shop drawing（21）是单专业加工；只叠同一 revision（79）的图纸，标清尺寸标高、预留洞、净高与检修空间；挂 title block（94）会签，IFC（98）后改就是 change control（86）。正好接第 80 期 clash detection（80）与第 101 期 typical detail（101），给设计链补上「跨专业会签」的一张纸。串本期：「Shot blasting decides whether the primer has anything to hold on to, the coordination drawing decides whether the trades have met before the site, the fumigation certificate decides whether the wooden packing clears customs, check-out decides how the delegation leaves, and sign-off decides who owns the decision.」",
+      "issue": 102,
+      "date": "2026-12-27",
+      "theme": "",
+      "gloss": "综合协调图/管线综合图",
+      "category": "建筑设计",
+      "audio": "audio/coordination-drawing.mp3"
+    },
+    {
+      "word": "fumigation certificate",
+      "phonetic": "/ˌfjuːmɪˈɡeɪʃn səˈtɪfɪkət/",
+      "meaning": "由检疫或授权机构出具、证明出口货物木质包装（托盘、垫木、木箱、dunnage）已按进口国要求做溴甲烷熏蒸或热处理并加施合规标识的单据，中文「熏蒸证书、木质包装熏蒸证明、熏蒸消毒证书」，也叫 fumigation／disinfection certificate、phytosanitary certificate（植物检疫证书，范围更广），常与 ISPM 15 标准、HT（heat treatment 热处理）或 MB（methyl bromide 溴甲烷）标识一起出现。红线口诀：「The stamp on the wood decides whether the container clears.」另一条更实际：「A clean bill of lading says nothing about the pallet underneath.」为什么外贸线要补这一环：往期已有 packing list（12）、dunnage（61）、pallet（72）、customs declaration（97）、customs broker（82）、customs clearance（7）、clean bill of lading（91）、pre-shipment inspection（76）、shipping mark（57）、cargo insurance（77）、export licence（99）、HS code（22），把「装箱、报关、出单、收汇」铺满，缺的正是「装货用的那块木头本身合不合规」——澳洲、北美、欧盟与不少非洲南美国家对中国出口木质包装查 ISPM 15 极严，一个没章的托盘能让整柜滞港，demurrage（34）与 detention（34）按天计费。五个实操点：一是定义与辨别，fumigation certificate 是「处理方法与结果的证明」，ISPM 15 印记是「木料本身合规的标识」，phytosanitary certificate 是「植物检疫官方证书」，CO（26）说产地、CoC（95）说产品符合性、export licence（99）说出口许可，各自管一段，红线「A licence is checked at the border; a stamp is checked at the pallet」；二是合规路径，优先选经 IPPC 标识的 HT 热处理木托盘（免化学药剂、多数国家通用），需 MB 溴甲烷熏蒸的须由授权机构操作并出证，注明处理日期、药剂浓度、温度、时长与有效期，红线「The certificate must match the mark on the wood」；三是单证链一致，packing list（12）与 commercial invoice（64）里写清木质包装种类与件数，证书编号、托盘数量与 shipping mark（57）、booking note（39）口径一致，交 customs broker（82）随 customs declaration（97）与 clean bill of lading（91）一并备查，红线「Three documents, one pallet count」；四是时间与费用，在 stuffing 装柜前完成处理与出证，证书有效期与航程、目的港查验窗口对齐，改单要在 shipping instruction（89）的 SI cut-off 之前，滞港与熏蒸补办的费用归属写进 sales contract（98）与 payment terms（87），红线「Fumigate before stuffing, not at the port」；五是海外语境，各国检疫要求差异大（有的接受 HT 印记即免证书，有的仍要正本熏蒸证），DDP（94）与 customs broker（82）须提前确认，非木质包装（胶合板、塑料托盘、钢架）可规避但不是所有客户都接受，预评估写进 pre-shipment inspection（76）与 landed cost（96）。往期连线：packing list（12）、dunnage（61）、pallet（72）、customs declaration（97）、customs broker（82）、clean bill of lading（91）、pre-shipment inspection（76）、export licence（99）、shipping instruction（89）、landed cost（96）。",
+      "collocation": "fumigation certificate / fumigation／disinfection certificate / phytosanitary certificate / ISPM 15 / IPPC mark / HT / heat treatment / MB / methyl bromide / treatment date（熏蒸证书/熏蒸消毒证书/植物检疫证书/国际木质包装标准/国际植物保护公约标识/热处理/热处理全称/溴甲烷/溴甲烷全称/处理日期）、wood packaging / dunnage / pallet / crate / case / skid / timber / non-wood packaging / plywood（木质包装/垫木/托盘/木箱/木箱/滑木/木材/非木质包装/胶合板，第 61、72 期）、packing list / commercial invoice / shipping mark / booking note / stuffing / container / VGM / manifest / customs declaration（装箱单/商业发票/唛头/订舱单/装柜/集装箱/重量验证/舱单/报关单，第 12、64、57、39、69、73、97 期）、customs broker / customs clearance / demurrage / detention / port of discharge / quarantine inspection / inspection certificate（报关行/清关/滞期费/滞箱费/卸货港/检疫查验/检验证书，第 82、7、34 期）、pre-shipment inspection / certificate of origin / export licence / clean bill of lading / shipping instruction / SI cut-off / sales contract / payment terms / DDP / landed cost（装运前检验/原产地证/出口许可证/清洁提单/装船指示/补料截止/销售合同/付款条件/完税后交货/落地成本，第 76、26、99、91、89、98、87、94、96 期）",
+      "examples": [
+        {
+          "en": "Send the fumigation certificate with the customs declaration and check the IPPC mark on every pallet — one unmarked dunnage board can hold the whole container at the port.",
+          "zh": "把熏蒸证书随报关单一起交，并核对每个托盘上的 IPPC 标识：一块没章的垫木就能让整柜滞港。",
+          "audio": "audio/ex/fumigation-certificate-1.mp3"
+        }
+      ],
+      "mnemonic": "fumigation（熏、烟熏消毒）＋ certificate（证书）＝「证明那块木头被处理过的一张纸」，fumigate 动词，别和 certificate of origin（26）、certificate of conformity（95）混。一句把红线钉住：「The stamp on the wood decides whether the container clears.」再记三件事：优先 HT 热处理托盘加 IPPC 标识，证书内容须与木料上的章、与 packing list（12）的件数对得上；装柜前办妥、在 SI cut-off（89）前改单；目的港要求按 DDP（94）与 customs broker（82）提前确认，滞港费归属写进 sales contract（98）。正好接第 12 期 packing list（12）与第 99 期 export licence（99），给外贸链补上「包装本身也要有证件」的一环。串本期：「Shot blasting decides whether the primer has anything to hold on to, the coordination drawing decides whether the trades have met before the site, the fumigation certificate decides whether the wooden packing clears customs, check-out decides how the delegation leaves, and sign-off decides who owns the decision.」",
+      "issue": 102,
+      "date": "2026-12-27",
+      "theme": "",
+      "gloss": "熏蒸证书",
+      "category": "外贸",
+      "audio": "audio/fumigation-certificate.mp3"
+    },
+    {
+      "word": "check-out",
+      "phonetic": "/ˈtʃek aʊt/",
+      "meaning": "酒店或住宿方在客人离开时办理的结账、归还房卡、核对杂费与开具账单的手续，中文「退房、结账离店、离店手续」，动词写 check out（分开两词），也叫 checkout、departure，名词形容词化可说 check-out time（退房时间）、late check-out（延迟退房）；与 check-in（92）的入住登记、rooming list（91）的分房表、concierge（90）的礼宾服务配套。红线口诀：「Check-in is a name; check-out is a bill.」另一条更贴接待现场：「The last ten minutes are what the delegation remembers.」为什么客户接待线要补这一环：往期已有 check-in（92）、rooming list（91）、concierge（90）、accommodation（10）、itinerary（1）、shuttle bus（101）、airport transfer（88）、farewell（79）、per diem（69）、reimbursement（16）、point of contact（85）、cultural briefing（98）、group photo（99）、thank-you note（77），把「从落地到送别」铺满，缺的正是把房间交回去、把账结清楚的那道收口——代表团来访最怕的不是接机，而是最后一天早餐后房卡没交、迷你吧挂账无人认、发票抬头开错导致整团报销卡住。五个实操点：一是定义与分工，check-in（92）核身份、发房卡、确认房型，check-out 核消费、收房卡、出账单；与 farewell（79）送别致辞、shuttle bus（101）发车、airport transfer（88）送机是同一天的串行动作，红线「A smooth departure is scheduled, not improvised」；二是时间与动线，按 itinerary（1）与返程航班倒排 check-out time、行李寄存、早餐、大堂集合与发车时刻，申请 late check-out 要提前一天由 concierge（90）书面确认，红线「Luggage first, bill second, bus last」；三是账单与抬头，按 rooming list（91）逐间核对房费、迷你吧、洗衣、电话与 damage charge，分清公司付与个人付，发票抬头、税号与 payment terms（87）口径一致，代垫费用留好凭证走 reimbursement（16）与 per diem（69），红线「One wrong invoice title can hold a whole expense report」；四是体验细节，由单一 point of contact（85）统一收房卡与签字，备好行李牌、雨具与车上饮水，把 cultural briefing（98）里的小费与礼节口径复述一遍，临别给 welcome kit（52）里承诺的资料与 group photo（99）的电子版，次日 thank-you note（77）与 follow-up（5）落书面，红线「The delegation should never queue at a front desk」；五是海外与费用，不同国家退房时间与押金释放周期、信用卡预授权解冻、公司付账需提前与酒店签 bill-back 或 master account，超期与杂费争议写进 decision log（89）并复盘进 standard operating procedure（87）的接待模板。往期连线：check-in（92）、rooming list（91）、concierge（90）、itinerary（1）、shuttle bus（101）、airport transfer（88）、farewell（79）、per diem（69）、reimbursement（16）、point of contact（85）、thank-you note（77）、follow-up（5）。",
+      "collocation": "check-out / check out / checkout time / late check-out / express check-out / settle the bill / return the key card / master account / bill-back（退房/退房动词/退房时间/延迟退房/快速退房/结账/归还房卡/主账户/挂账结算）、check-in / rooming list / concierge / accommodation / guest list / guest of honour / hospitality suite / visitor badge（入住登记/分房表/礼宾员/住宿/宾客名单/主宾/贵宾接待室/访客证，第 92、91、90、10、87、96、94、82 期）、itinerary / agenda / shuttle bus / airport transfer / meet and greet / farewell / luggage / deposit / front desk（行程/议程/接驳班车/机场接送/迎接/送别/行李/押金/前台，第 1、4、101、88、72、79 期）、invoice / receipt / expense report / per diem / reimbursement / payment terms / company account / incidentals（发票/收据/报销单/差旅补贴/报销/付款条件/公司账户/杂费，第 69、16、87 期）、group photo / cultural briefing / welcome kit / thank-you note / follow-up / point of contact / decision log / standard operating procedure（合影/跨文化简报/欢迎礼包/感谢信/跟进/对接人/决策日志/标准作业程序，第 99、98、52、77、5、85、89、87 期）",
+      "examples": [
+        {
+          "en": "Ask the concierge to settle the master account at check-out and keep the rooming list beside the bill — whether the minibar is a company cost or a personal one should not be decided in the lobby.",
+          "zh": "退房时请礼宾员把主账户结清，并把分房表放在账单旁边：迷你吧算公司还是算个人，不该在大堂里当场吵。",
+          "audio": "audio/ex/check-out-1.mp3"
+        }
+      ],
+      "mnemonic": "check（核对）＋ out（出去）＝「出去之前把账核一遍」，名词与形容词写 check-out，动词写 check out，正好与第 92 期 check-in（92）成对。一句把红线钉住：「Check-in is a name; check-out is a bill.」再记三件事：按 itinerary（1）倒排退房、行李、发车，late check-out 提前一天书面确认；按 rooming list（91）逐间对账，发票抬头与税号先给酒店；单一 point of contact（85）收口，别让代表团在前台排队。正好接第 92 期 check-in（92）与第 101 期 shuttle bus（101），给接待链补上「怎么把人好好送走」的收尾一环。串本期：「Shot blasting decides whether the primer has anything to hold on to, the coordination drawing decides whether the trades have met before the site, the fumigation certificate decides whether the wooden packing clears customs, check-out decides how the delegation leaves, and sign-off decides who owns the decision.」",
+      "issue": 102,
+      "date": "2026-12-27",
+      "theme": "",
+      "gloss": "退房/结账离店",
+      "category": "客户接待",
+      "audio": "audio/check-out.mp3"
+    },
+    {
+      "word": "sign-off",
+      "phonetic": "/ˈsaɪn ɒf/",
+      "meaning": "由有权限的人对某项成果、检验点或变更作出书面批准、表示「可以进入下一道工序或可以结案」的动作或签认文件，中文「签字放行、批准确认、签核、书面签认」，动词写 sign off on something 或 sign something off，也叫 approval、formal acceptance、sign-off sheet，与 acceptance criteria（验收标准）、hold point（停止点）、handover（12）证书配套。红线口诀：「If nobody signs off, nobody owns the decision.」另一条更硬：「Verbal approval is a memory; sign-off is evidence.」为什么职场线要补这一环：往期已有 ITP（49）、handover（12）、baseline（99）、Gantt chart（98）、decision log（89）、action item（51）、status update（88）、change control（86）、variation order（42）、punch list（22）、as-built drawing（50）、claim（13）、escalation（35）、standard operating procedure（87），把「从计划到汇报、从变更到归档」铺满，缺的正是那一个「谁点头、点了什么、哪一天」的名词——海外跨时区项目里，一句「业主口头同意了」没有签字日期与版本号，三个月后就变成 extension of time（44）与 claim（13）争议里最贵的一句话。五个实操点：一是定义与辨别，sign-off 是「放行的书面动作」，approval 偏「同意这件事」，acceptance 偏「接收成果」，三者常在同一张表上出现；与 decision log（89）的「记下决定」、action item（51）的「派活」、punch list（22）的「尾项清单」分工，红线「A decision logged is not a deliverable signed off」；二是签什么，先写清验收标准与依据（specification（10）、shop drawing（21）、title block（94）上的 revision（79）与 IFC 版本），再签对象（哪版图纸、哪段焊缝、哪批构件、哪次 ITP（49）hold point）、签结论（approved／approved with comments／rejected）与签日期，红线「Sign off a revision, not a title」；三是谁来签，权限矩阵按 RACI 或合同约定的 engineer／client representative／third-party inspector 定，签字人姓名与职务要可辨认，代理签字须有书面授权，红线「Authority to sign is written, not assumed」；四是签完之后，签认页进 inspection report、drawing register 与 handover（12）资料袋，是 warranty（14）与 defects liability period（38）起算、progress payment 与 final account 的依据；之后任何改动都回到 change control（86）→variation order（42）并重签，红线「A signed drawing is a baseline, not a suggestion」；五是海外与远程语境，电子签与扫描件的效力、时区与 lead time（7）对审批窗口的影响、conditional sign-off 的附带条件必须有 owner 与 due date，逾期未签走 escalation（35）并留 status update（88）与 minutes（64）记录，别让「等签字」变成没人认领的 blocker（101）。往期连线：ITP（49）、handover（12）、baseline（99）、decision log（89）、change control（86）、variation order（42）、punch list（22）、as-built drawing（50）、claim（13）、escalation（35）、status update（88）、blocker（101）。",
+      "collocation": "sign-off / sign off on / signed off / formal sign-off / sign-off sheet / conditional sign-off / approved with comments / approval / acceptance（签字放行/签字批准/已签认/正式签认/签认单/有条件放行/有意见批准/批准/验收接收）、acceptance criteria / hold point / ITP / inspection report / witness point / NDT / method statement / specification / revision（验收标准/停止点/检验试验计划/检验报告/见证点/无损检测/施工方案/技术规范/升版，第 49、48、65、10、79 期）、title block / drawing register / shop drawing / construction documents / IFC / as-built drawing / cutting list / baseline（图签/图纸目录/加工图/施工图文件/施工版/竣工图/下料清单/基准计划，第 94、21、98、50、80、99 期）、change control / variation order / punch list / snag list / handover / warranty / defects liability period / claim / extension of time / progress payment（变更控制/变更令/尾项整改清单/缺陷清单/移交/质保/缺陷责任期/索赔/工期延长/进度款，第 86、42、22、37、12、14、38、13、44 期）、decision log / action item / minutes / status update / escalation / blocker / point of contact / standard operating procedure（决策日志/行动项/会议纪要/进展汇报/升级上报/阻塞项/对接人/标准作业程序，第 89、51、64、88、35、101、85、87 期）",
+      "examples": [
+        {
+          "en": "Get the sign-off on the ITP hold point with the revision number and the date — \"the client agreed on the call\" will not survive a claim three months later.",
+          "zh": "检验试验计划停止点的签认要带上版本号和日期：「客户在电话里同意了」这句话，扛不住三个月后的索赔。",
+          "audio": "audio/ex/sign-off-1.mp3"
+        }
+      ],
+      "mnemonic": "sign（签）＋ off（放行、了结）＝「签个字，这一关就算过了、责任也就落下了」，动词 sign off on something，名词 sign-off。一句把红线钉住：「Verbal approval is a memory; sign-off is evidence.」再记三件事：签的是某一版 revision（79）与明确的 acceptance criteria，不是一句「同意」；权限与代理授权要写清，签认页进 handover（12）资料袋；签完之后改就是 change control（86）并重签，别让「等签字」变成没人认领的 blocker（101）。正好接第 99 期 baseline（99）与第 101 期 blocker（101），给职场链补上「谁为这个决定负责」的落笔一环。串本期：「Shot blasting decides whether the primer has anything to hold on to, the coordination drawing decides whether the trades have met before the site, the fumigation certificate decides whether the wooden packing clears customs, check-out decides how the delegation leaves, and sign-off decides who owns the decision.」",
+      "issue": 102,
+      "date": "2026-12-27",
+      "theme": "",
+      "gloss": "签字放行/书面签认",
+      "category": "职场",
+      "audio": "audio/sign-off.mp3"
     }
   ]
 }

@@ -2019,5 +2019,25 @@
   "blocker": {
     "gloss": "阻塞项/卡点",
     "category": "职场"
+  },
+  "shot blasting": {
+    "gloss": "抛丸除锈/打砂",
+    "category": "钢结构"
+  },
+  "coordination drawing": {
+    "gloss": "综合协调图/管线综合图",
+    "category": "建筑设计"
+  },
+  "fumigation certificate": {
+    "gloss": "熏蒸证书",
+    "category": "外贸"
+  },
+  "check-out": {
+    "gloss": "退房/结账离店",
+    "category": "客户接待"
+  },
+  "sign-off": {
+    "gloss": "签字放行/书面签认",
+    "category": "职场"
   }
 }
