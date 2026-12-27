@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "total": 510,
+  "updated": "2026-12-28",
+  "total": 515,
   "words": [
     {
       "word": "truss",
@@ -10301,6 +10301,106 @@
       "gloss": "签字放行/书面签认",
       "category": "职场",
       "audio": "audio/sign-off.mp3"
+    },
+    {
+      "word": "wind load",
+      "phonetic": "/wɪnd ləʊd/",
+      "meaning": "风作用在建筑表面与构件上产生的压力或吸力，是钢结构（尤其门式刚架、屋面、围护板、幕墙）设计的控制性水平荷载，中文「风荷载、风压、风载」，欧标常写 wind action（EN 1991-1-4），美标用 wind load / design wind pressure，与 dead load（28，恒载）、live load（66，活载）、load combination（68，荷载组合）并列为三大类作用。红线口诀：「Gravity fills the member; wind decides the connection.」另一条更扎心：「The roof rarely fails downward — it lifts.」为什么钢结构线要补这一环：往期已有 dead load（28）、live load（66）、load combination（68）、portal frame（8）、purlin（2）、girt（53）、bracing（3）、wind column（54）、cladding（10）、seam（23）、curtain wall（23）、deflection（4）、yield strength（69）、buckling（57）、moment connection（80），把「构件与连接」铺得很满，缺的正是「把这些构件推倒、掀起来的那股力叫什么、怎么取」。海外项目里非洲、中东、南美业主常各按一套规范（ASCE 7 / EN 1991-1-4 / GB 50009）给基本风速，取值口径不一致，往往比构件选型本身更能决定报价与用钢量。五个实操点：一是定义与辨别，basic wind speed（基本风速）是气象输入，wind pressure 是换算后的面压，design wind load 还要再乘体型系数、高度变化系数与风振系数，红线「A wind speed is not a wind load」；二是关键取值，基本风速与重现期（50 年／100 年）、地面粗糙度类别、地形与高度系数、体型系数、阵风与风振系数，屋面角部、檐口、边区的局部负压（uplift）常比主体大得多，红线「Corners and eaves see the highest suction」；三是传力路径，屋面与墙面板 → purlin（2）／girt（53） → 刚架与 bracing（3） → wind column（54）／anchor bolt（6） → foundation（9），抗拔与抗剪连接、屋面锁边缝 seam（23）的抗风揭要单独验，红线「The weakest link is usually a screw, not a beam」；四是规范与交付，按合同约定的规范在 design brief 与计算书里写清取值、组合系数与允许挠度 deflection（4），配合 load combination（68）与 shop drawing（21）出构件与连接节点，换规范即走 change control（86）；五是海外语境，台风／飓风区、沿海与空旷场地要复核，围护系统做抗风揭试验与认证，日后 claim（13）与 warranty（14）争议时靠计算书版本与 mill certificate（67）自证。往期连线：dead load（28）、live load（66）、load combination（68）、portal frame（8）、bracing（3）、wind column（54）、purlin（2）、girt（53）、cladding（10）、anchor bolt（6）、deflection（4）、yield strength（69）。",
+      "collocation": "wind load / wind action / wind pressure / design wind pressure / wind uplift / wind suction / lateral load（风荷载/风作用/风压/设计风压/风吸力/风负压/水平荷载）、basic wind speed / return period / exposure category / terrain category / height factor / shape coefficient / gust factor / wind vibration coefficient（基本风速/重现期/地面粗糙度类别/地形类别/高度变化系数/体型系数/阵风系数/风振系数，第 68 期）、purlin / girt / bracing / wind column / portal frame / moment connection / anchor bolt / foundation / cladding / seam（檩条/墙梁/支撑/抗风柱/门式刚架/刚接节点/地脚螺栓/基础/围护板/锁边缝，第 2、53、3、54、8、80、6、9、10、23 期）、dead load / live load / load combination / deflection / buckling / slenderness ratio / yield strength / steel grade（恒载/活载/荷载组合/挠度/屈曲/长细比/屈服强度/钢材牌号，第 28、66、68、4、57、86、69、84 期）、design brief / calculation sheet / shop drawing / change control / mill certificate / warranty / claim / ASCE 7 / EN 1991-1-4（设计任务书/计算书/加工图/变更控制/材质证明书/质保/索赔/美标风荷载/欧标风荷载，第 21、86、67、14、13 期）",
+      "examples": [
+        {
+          "en": "Before we fix the purlin spacing, confirm the design wind pressure and the uplift at the eaves — a roof that only checks gravity is a roof that leaves in the next storm.",
+          "zh": "定檩条间距之前，先把设计风压和檐口抗拔确认掉：只验重力荷载的屋面，下一场风暴就会自己走。",
+          "audio": "audio/ex/wind-load-1.mp3"
+        }
+      ],
+      "mnemonic": "wind（风）＋ load（荷载）＝「风压在墙上，吸力在屋上」。一句把红线钉住：「Gravity fills the member; wind decides the connection.」再记三件事：wind speed 是气象输入，wind load 才是要算的效应；角部、檐口、边区负压最大；传力路径最后落在 anchor bolt（6）与屋面锁边，最弱的常常是一颗自攻钉而不是一根梁。正好接第 28 期 dead load（28）与第 68 期 load combination（68），给结构链补上「那股想把它掀起来的力」。串本期：「Wind load decides what the frame must resist, BIM decides whether the trades share one model, the LC amendment decides whether the payment terms survive the paperwork, the safety briefing decides whether the delegation may enter the workshop, and the time zone decides when any of this actually gets discussed.」",
+      "issue": 103,
+      "date": "2026-12-28",
+      "theme": "",
+      "gloss": "风荷载/风压",
+      "category": "钢结构",
+      "audio": "audio/wind-load.mp3"
+    },
+    {
+      "word": "BIM",
+      "phonetic": "/ˌbiː aɪ ˈem/",
+      "meaning": "Building Information Modelling 的缩写，指以三维参数化模型为载体、把几何与构件信息（材质、规格、编号、工程量、工序）集成起来，供设计、碰撞检查、算量、施工模拟与运维全过程共用的方法与成果，中文「建筑信息模型、建筑信息模型化、BIM 模型」，名词也写 BIM model / building information model，与 clash detection（80，碰撞检查）、coordination drawing（102，综合协调图）、parametric design（80）、exploded view（85）、construction documents（98）配套。红线口诀：「CAD draws lines; BIM carries information.」另一条更实用：「A model nobody updates is just an expensive 3D picture.」为什么建筑设计线要补这一环：往期已有 parametric design（80）、clash detection（80）、coordination drawing（102）、construction documents（98）、shop drawing（21）、typical detail（101）、title block（94）、revision（79）、cutting list（80）、mock-up（62）、room schedule（93）、reflected ceiling plan（76）、bill of quantities（58）、space planning（79），把「从方案到出图、从算量到下料」铺满，缺的正是承载这一切的那个词本身——海外钢结构总包与模块化产品库项目里，业主要求的 BIM execution plan、LOD 等级、模型交付格式，往往在投标阶段就写进 scope of work（96）与 deliverable（55），做不好直接丢标。五个实操点：一是定义与辨别，BIM 是「带信息的模型与协同方法」，3D model 只是几何，CAD 是线条，clash detection（80）是拿模型做检查的动作，coordination drawing（102）是从模型导出的会签成果，红线「A 3D drawing is not a BIM model」；二是 LOD 与交付口径，LOD 100 概念体量 → 300 施工深化 → 400 加工安装 → 500 竣工 as-built（50），合同里写清各阶段 LOD、软件版本、文件格式（IFC／RVT／IFC4）、坐标系与 grid line（26）基准，红线「Agree the LOD before you agree the fee」；三是模型与算量，构件编号、steel grade（84）、截面与连接信息进属性，才能自动出 bill of quantities（58）、cutting list（80）与 shop drawing（21），属性缺一项就得回车间人工补，红线「No attribute, no quantity take-off」；四是协同与版本，模型与 construction documents（98）、revision（79）必须同源同版，改模走 change control（86）并留 decision log（89），各专业模型合模后跑 clash detection（80）再出 coordination drawing（102），红线「A superseded model is worse than no model」；五是海外语境，BIM execution plan（BEP）、common data environment（CDE）、模型知识产权与交付责任、与 as-built drawing（50）及 handover（12）资料袋的对应关系，都写进 method statement（65）与 scope of work（96）。往期连线：clash detection（80）、coordination drawing（102）、parametric design（80）、construction documents（98）、shop drawing（21）、typical detail（101）、bill of quantities（58）、cutting list（80）、grid line（26）、revision（79）、as-built drawing（50）、change control（86）。",
+      "collocation": "BIM / building information modelling / BIM model / BIM execution plan / BEP / common data environment / CDE / federated model（建筑信息模型/建筑信息模型化/BIM 模型/BIM 执行计划/执行计划缩写/公共数据环境/数据环境缩写/合模模型）、LOD / level of development / LOD 300 / LOD 400 / LOD 500 / IFC / RVT / model version / coordinate system（模型精细度/发展等级/施工深化级/加工级/竣工级/开放格式/原生格式/模型版本/坐标系，第 79、98 期）、clash detection / clash report / coordination drawing / construction documents / shop drawing / reflected ceiling plan / room schedule / typical detail（碰撞检查/碰撞报告/综合协调图/施工图文件/加工图/天花反射图/房间表/典型详图，第 80、102、98、21、76、93、101 期）、bill of quantities / cutting list / quantity take-off / steel grade / component ID / parametric design / exploded view / schedule（工程量清单/下料清单/算量/钢材牌号/构件编号/参数化设计/爆炸图/明细表，第 58、80、84、79、85 期）、change control / revision / decision log / mock-up / as-built drawing / handover / method statement / scope of work / deliverable（变更控制/升版/决策日志/样板/竣工图/移交/施工方案/工作范围/交付成果，第 86、79、89、62、50、12、65、96、55 期）",
+      "examples": [
+        {
+          "en": "The tender asks for LOD 400 with an IFC deliverable, so agree the BIM execution plan and the attribute list before we quote — a pretty 3D model will not produce a cutting list.",
+          "zh": "标书要求 LOD 400 并交付 IFC，报价前先把 BIM 执行计划和构件属性清单谈定：光好看的三维模型出不了下料清单。",
+          "audio": "audio/ex/bim-1.mp3"
+        }
+      ],
+      "mnemonic": "BIM = Building Information Modelling，三个词里最该重读的是中间那个 Information（信息）——「建模」不等于「带信息的模型」。一句把红线钉住：「CAD draws lines; BIM carries information.」再记三件事：合同先定 LOD 等级、文件格式与坐标系；构件属性（steel grade（84）、编号、截面）齐了才算得出 bill of quantities（58）与 cutting list（80）；模型版本必须与 construction documents（98）同源，改模就走 change control（86）。正好接第 80 期 clash detection（80）与第 102 期 coordination drawing（102），给设计链补上「一切成果所依附的那个模型」。串本期：「Wind load decides what the frame must resist, BIM decides whether the trades share one model, the LC amendment decides whether the payment terms survive the paperwork, the safety briefing decides whether the delegation may enter the workshop, and the time zone decides when any of this actually gets discussed.」",
+      "issue": 103,
+      "date": "2026-12-28",
+      "theme": "",
+      "gloss": "建筑信息模型",
+      "category": "建筑设计",
+      "audio": "audio/bim.mp3"
+    },
+    {
+      "word": "LC amendment",
+      "phonetic": "/ˌel ˈsiː əˈmendmənt/",
+      "meaning": "开证行应申请人请求，对已开立的信用证（letter of credit，L/C）条款作出修改并通知受益人的正式书面文件，中文「信用证改证、信用证修改书、L/C 修改件」，也写 amendment to the letter of credit、L/C amendment advice，与 discrepancy（67，不符点）、letter of credit（8）、documents against payment（51）、sales contract（98）配套。红线口诀：「An amendment unaccepted is no amendment at all.」另一条更实际：「Never ship against a term you plan to amend later.」为什么外贸线要补这一环：往期已有 letter of credit（8）、discrepancy（67）、proforma invoice（4）、commercial invoice（64）、bill of lading（9）、clean bill of lading（91）、sea waybill（101）、telex release（84）、shipping instruction（89）、SI cut-off（89）、payment terms（87）、sales contract（98）、partial shipment（63）、transshipment（32）、extension of time（44）、force majeure（18），把「开证、交单、收汇」铺得很满，缺的正是「发现条款不对时怎么合法地改」——海外钢结构项目里交货期长、规格多，最常踩的坑就是客户开来的 L/C 把最晚装运期、分批装运、所需单据写错，业务员口头说「没关系回头改」，结果货装了、单据不符，银行拒付。五个实操点：一是定义与辨别，LC amendment 是「开证行发出的正式修改」，amendment request 是「申请人提出的请求」，beneficiary's acceptance 是「受益人接受」，SWIFT 报文常用 MT707，红线「A phone call does not amend a letter of credit」；二是触发场景，最晚装运期与 lead time（2）不符、禁止 partial shipment（63）／transshipment（32）、单据要求出现无法出具的单证、金额与单价口径、目的港与 consignee（17）写错、beneficiary 名称与 commercial invoice（64）抬头不一致，红线「Check the L/C against the sales contract, line by line」；三是流程与时限，申请人向开证行提交改证申请 → 开证行发 MT707 → 通知行转受益人 → 受益人书面接受（或拒绝）后才生效，改证费与银行费用由谁承担写进 sales contract（98），且必须在最晚装运期与交单期之前完成，红线「Amend before stuffing, not after sailing」；四是单证链一致，改证副本要与原证一并归档，改证号与日期在 commercial invoice（64）、packing list（12）、bill of lading（9）、shipping advice（86）里保持一致，避免 discrepancy（67）与不符点扣费，红线「Three documents must tell one amended story」；五是海外语境，改证在部分国家需外汇额度或进口许可配合，DDP（94）与 customs broker（82）口径要同步，改证延误导致的 demurrage（34）、detention（34）与仓储费归属写进 payment terms（87）与 decision log（89），争议时靠 SWIFT 报文与书面接受留痕。往期连线：letter of credit（8）、discrepancy（67）、sales contract（98）、commercial invoice（64）、packing list（12）、bill of lading（9）、shipping instruction（89）、partial shipment（63）、transshipment（32）、lead time（2）、payment terms（87）、claim（13）。",
+      "collocation": "LC amendment / amendment to the L/C / L/C amendment advice / MT707 / amendment request / beneficiary's acceptance / amendment fee（信用证改证/信用证修改/改证通知书/改证报文格式/改证申请/受益人接受/改证费）、letter of credit / L/C / issuing bank / advising bank / applicant / beneficiary / SWIFT / irrevocable（信用证/信用证缩写/开证行/通知行/开证申请人/受益人/环球银行电讯/不可撤销，第 8、67 期）、discrepancy / documents presentation / discrepancy fee / clean bill of lading / commercial invoice / packing list / shipping advice / bill of lading（不符点/交单/不符点费/清洁提单/商业发票/装箱单/装船通知/提单，第 67、91、64、12、86、9 期）、latest shipment date / expiry date / partial shipment / transshipment / consignee / port of discharge / lead time / SI cut-off（最迟装运期/有效期/分批装运/转运/收货人/卸货港/交货期/补料截止，第 63、32、17、2、89 期）、sales contract / payment terms / demurrage / detention / claim / extension of time / force majeure / decision log（销售合同/付款条件/滞期费/滞箱费/索赔/工期延长/不可抗力/决策日志，第 98、87、34、13、44、18、89 期）",
+      "examples": [
+        {
+          "en": "Do not release the shipment until the LC amendment extending the latest shipment date is accepted in writing — a verbal promise from the buyer is not an amendment the bank will honour.",
+          "zh": "延长最迟装运期的信用证改证被书面接受之前别发货：买方一句口头承诺，不是银行会认的改证。",
+          "audio": "audio/ex/lc-amendment-1.mp3"
+        }
+      ],
+      "mnemonic": "LC（letter of credit（8），信用证）＋ amendment（修改，动词 amend）＝「给信用证打的正式补丁」。一句把红线钉住：「An amendment unaccepted is no amendment at all.」再记三件事：只有开证行发出、受益人书面接受才生效，常见报文 MT707；收到 L/C 先逐条对 sales contract（98），重点看最迟装运期、partial shipment（63）与单据要求；改证要在装运与交单期之前办妥，改证副本与原证一起归档，别让 discrepancy（67）吃掉利润。正好接第 8 期 letter of credit（8）与第 67 期 discrepancy（67），给外贸链补上「条款写错时怎么合法改」的一环。串本期：「Wind load decides what the frame must resist, BIM decides whether the trades share one model, the LC amendment decides whether the payment terms survive the paperwork, the safety briefing decides whether the delegation may enter the workshop, and the time zone decides when any of this actually gets discussed.」",
+      "issue": 103,
+      "date": "2026-12-28",
+      "theme": "",
+      "gloss": "信用证改证/修改书",
+      "category": "外贸",
+      "audio": "audio/lc-amendment.mp3"
+    },
+    {
+      "word": "safety briefing",
+      "phonetic": "/ˈseɪfti ˈbriːfɪŋ/",
+      "meaning": "在客户、代表团或访客进入车间、工地前，由接待方或安全员集中说明现场风险、防护要求、禁行区域与应急动线的简短会议或说明，中文「安全交底、安全须知讲解、进场安全教育、访客安全说明」，也写 safety induction、site safety briefing、toolbox talk（班前会，面向作业人员）、safety orientation，与 personal protective equipment（PPE，78）、hot work permit（94）、hot work permit 语境的 permit to work、factory tour（53）、site visit（8）、factory tour 前的 visitor badge（82）、sign-in sheet（86）配套。红线口诀：「Hospitality starts with a helmet, not a handshake.」另一条更贴现场：「The visitor who signs in is the visitor we are responsible for.」为什么客户接待线要补这一环：往期已有 factory tour（53）、site visit（8）、meet and greet（72）、airport transfer（88）、check-in（92）、visitor badge（82）、sign-in sheet（86）、welcome kit（52）、hospitality suite（94）、itinerary（1）、escort（32）、interpreter（58）、cultural briefing（98）、group photo（99）、personal protective equipment（78），把「从落地到送别、从证件的参观礼仪」铺满，缺的正是「进车间之前那十分钟」——钢结构工厂有行车吊装、抛丸除锈、焊接与切割、构件堆场，客户验厂时一句没交代，最容易出事的恰恰是最想展示的产线。五个实操点：一是定义与辨别，safety briefing 面向访客「讲风险与规矩」，toolbox talk 面向班组「讲当天作业」，method statement（65）是书面施工方案，hot work permit（94）是动火许可，红线「A briefing is spoken; a permit is signed」；二是内容清单，PPE（安全帽、护目镜、防砸鞋、反光背心）、禁行区与吊装警戒区、行车与叉车动线、紧急集合点与疏散路线、动火与噪声区域、拍照与保密规定，红线「No PPE, no floor」；三是流程与留痕，sign-in sheet（86）登记 → 发 visitor badge（82）与 PPE → 集中 briefing → 由 escort（32）全程陪同并限定动线 → 归还装备与签退，人数、日期、讲解人与签到表归档，进 handover（12）或接待资料袋，红线「One escort, one route, one group」；四是体验与语言，用 interpreter（58）或双语看板讲清关键点，控制在十分钟内、先讲再走，把 itinerary（1）里的参观时长据此倒排，配 cultural briefing（98）说明当地安全文化差异，红线「Brief before the photo, not during it」；五是海外与合规，客户方保险与免责声明、访客事故报告流程、部分国家要求入场前完成在线安全培训并持证，未通过者不得进入产线，这部分口径写进 standard operating procedure（87）与 scope of work（96）的验厂条款，争议留进 decision log（89）。往期连线：factory tour（53）、site visit（8）、visitor badge（82）、sign-in sheet（86）、personal protective equipment（78）、escort（32）、itinerary（1）、interpreter（58）、cultural briefing（98）、hot work permit（94）、method statement（65）、welcome kit（52）。",
+      "collocation": "safety briefing / safety induction / site safety briefing / safety orientation / toolbox talk / safety talk / visitor briefing（安全交底/入场安全教育/现场安全说明/安全入门讲解/班前安全会/安全讲话/访客说明）、personal protective equipment / PPE / hard hat / safety glasses / safety shoes / high-vis vest / protective equipment（个人防护用品/防护用品缩写/安全帽/护目镜/防砸鞋/反光背心/防护装备，第 78 期）、exclusion zone / lifting area / overhead crane / forklift route / emergency assembly point / evacuation route / hot work / no-photo area（禁行区/吊装区/行车/叉车动线/紧急集合点/疏散路线/动火作业/禁止拍照区，第 94 期）、sign-in sheet / visitor badge / escort / factory tour / site visit / group photo / itinerary / interpreter / cultural briefing（签到表/访客证/陪同/工厂参观/现场考察/合影/行程/翻译/跨文化简报，第 86、82、32、53、8、99、1、58、98 期）、hot work permit / permit to work / method statement / standard operating procedure / decision log / incident report / insurance / liability waiver（动火许可证/作业许可/施工方案/标准作业程序/决策日志/事故报告/保险/免责声明，第 94、65、87、89 期）",
+      "examples": [
+        {
+          "en": "Give the delegation a ten-minute safety briefing and issue PPE before the factory tour — hospitality on a shop floor starts with a hard hat, not a handshake.",
+          "zh": "工厂参观前先给代表团做十分钟安全交底并发防护装备：车间里的待客之道，从安全帽开始，而不是从握手开始。",
+          "audio": "audio/ex/safety-briefing-1.mp3"
+        }
+      ],
+      "mnemonic": "safety（安全）＋ briefing（简短说明会，来自 brief 简报，第 15 期 briefing（15））＝「进门之前把风险先讲一遍」。一句把红线钉住：「Hospitality starts with a helmet, not a handshake.」再记三件事：它面向访客，toolbox talk 面向班组，hot work permit（94）是要签的作业许可；PPE（78）、禁行区、集合点、动线、拍照规定五件事讲清；sign-in sheet（86）签到 → visitor badge（82）→ briefing → escort（32）全程陪同留痕。正好接第 53 期 factory tour（53）与第 78 期 personal protective equipment（78），给接待链补上「把人带进车间之前」的那十分钟。串本期：「Wind load decides what the frame must resist, BIM decides whether the trades share one model, the LC amendment decides whether the payment terms survive the paperwork, the safety briefing decides whether the delegation may enter the workshop, and the time zone decides when any of this actually gets discussed.」",
+      "issue": 103,
+      "date": "2026-12-28",
+      "theme": "",
+      "gloss": "安全交底/进场安全说明",
+      "category": "客户接待",
+      "audio": "audio/safety-briefing.mp3"
+    },
+    {
+      "word": "time zone",
+      "phonetic": "/ˈtaɪm zəʊn/",
+      "meaning": "按经度划分、采用同一标准时间的区域，中文「时区」，写作 UTC+8、GMT+3、Africa/Accra 等；在外贸与跨时区协作里也常用来指双方的工作时间差（time difference），如「we are seven hours ahead of the client」，与 jet lag（38）、ETA（55）、lead time（2）、calendar invite、async handover、status update（88）、shift handover（84）、out of office（83）配套。红线口诀：「A meeting without a time zone is a meeting nobody joins.」另一条更实际：「Their tomorrow is your today.」为什么职场线要补这一环：往期已有 jet lag（38）、ETA（55）、lead time（2）、daily stand-up（81）、status update（88）、shift handover（84）、out of office（83）、out of office 语境的 async、calendar、deadline（12）、reschedule（66）、agenda（4）、minutes（64）、decision log（89）、blocker（101）、point of contact（85）、standard operating procedure（87），把「开会、汇报、交接、留痕」铺满，缺的正是「跨洋协作最基础的那条坐标」——用户业务覆盖非洲、南美、中东、东南亚，客户、总部、工厂、货代常在四五个时区里，一句「明天上午发你」不写时区，就能让一整天白等。五个实操点：一是定义与辨别，time zone 是「区域与偏移量」，time difference 是「两地差值」，UTC／GMT 是基准，DST（夏令时）会让差值一年变两次，红线「Name the offset, not just the hour」；二是约会议，calendar invite 必须带时区并写清双方本地时间（如 10:00 CST / 05:00 GMT+3），避开对方礼拜五主麻、周日与当地假日，跨大时差时轮流照顾一方，红线「Rotate the inconvenience」；三是交付与承诺，deadline（12）、ETA（55）、lead time（2）、SI cut-off（89）、payment terms（87）里的日期都要注明时区与工作日口径，「by Friday」要写「by Friday 17:00 UTC+8」，红线「A date without a zone is a date without a deadline」；四是协作与留痕，异步沟通把 status update（88）、decision log（89）、action item（51）写成可被对方醒来直接读的书面结论，shift handover（84）与 daily stand-up（81）按重叠窗口排，别让 blocker（101）在夜里挂八小时，红线「Write it down so their morning has an answer」；五是海外语境，客户所在国夏令时切换、宗教节日与周末（中东周五周六、部分国家周日上班）、航班与 jet lag（38）对首日行程的影响，都要在 itinerary（1）与 point of contact（85）口径里说清。往期连线：jet lag（38）、ETA（55）、lead time（2）、deadline（12）、status update（88）、shift handover（84）、out of office（83）、daily stand-up（81）、decision log（89）、action item（51）、agenda（4）、minutes（64）、reschedule（66）。",
+      "collocation": "time zone / time difference / UTC / GMT / UTC offset / GMT+3 / DST / daylight saving time / local time（时区/时差/协调世界时/格林尼治时间/时区偏移/东三区/夏令时/夏令时全称/当地时间）、calendar invite / meeting link / overlap window / working hours / business hours / core hours / reschedule / out of office（日历邀请/会议链接/重叠时段/工作时间/营业时间/核心协作时段/改期/不在办公室，第 66、83 期）、deadline / ETA / lead time / SI cut-off / payment terms / delivery date / cut-off time（截止日期/预计到港/交货期/补料截止/付款条件/交付日/截止时间，第 12、55、2、89、87 期）、async / asynchronous / status update / daily stand-up / shift handover / action item / decision log / minutes / blocker / written update（异步/异步沟通/进展汇报/每日站会/班次交接/行动项/决策日志/会议纪要/阻塞项/书面汇报，第 88、81、84、51、89、64、101 期）、jet lag / itinerary / agenda / point of contact / follow-up / standard operating procedure / time sheet（时差反应/行程/议程/对接人/跟进/标准作业程序/工时表，第 38、1、4、85、5、87 期）",
+      "examples": [
+        {
+          "en": "Put both local times and the UTC offset on the calendar invite, and send a written status update before you sign off — their tomorrow morning should not start with an unanswered blocker.",
+          "zh": "日历邀请上把双方本地时间和 UTC 偏移都写清，下班前留一份书面进展：对方的明天早上，不该从一个没人认领的阻塞项开始。",
+          "audio": "audio/ex/time-zone-1.mp3"
+        }
+      ],
+      "mnemonic": "time（时间）＋ zone（区域）＝「同一时刻，各地各有一个钟」。一句把红线钉住：「A meeting without a time zone is a meeting nobody joins.」再记三件事：写 UTC 偏移而不只写「几点」，留意 DST 让差值一年变两次；deadline（12）、ETA（55）、SI cut-off（89）一律带时区与本地时间；跨大时差就异步留痕，让 status update（88）与 decision log（89）替你在对方醒来时先答一遍。正好接第 38 期 jet lag（38）与第 83 期 out of office（83），给职场链补上「跨洋协作的那条时间坐标」。串本期：「Wind load decides what the frame must resist, BIM decides whether the trades share one model, the LC amendment decides whether the payment terms survive the paperwork, the safety briefing decides whether the delegation may enter the workshop, and the time zone decides when any of this actually gets discussed.」",
+      "issue": 103,
+      "date": "2026-12-28",
+      "theme": "",
+      "gloss": "时区/时差",
+      "category": "职场",
+      "audio": "audio/time-zone.mp3"
     }
   ]
 }

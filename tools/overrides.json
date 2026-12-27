@@ -2039,5 +2039,25 @@
   "sign-off": {
     "gloss": "签字放行/书面签认",
     "category": "职场"
+  },
+  "wind load": {
+    "gloss": "风荷载/风压",
+    "category": "钢结构"
+  },
+  "bim": {
+    "gloss": "建筑信息模型",
+    "category": "建筑设计"
+  },
+  "lc amendment": {
+    "gloss": "信用证改证/修改书",
+    "category": "外贸"
+  },
+  "safety briefing": {
+    "gloss": "安全交底/进场安全说明",
+    "category": "客户接待"
+  },
+  "time zone": {
+    "gloss": "时区/时差",
+    "category": "职场"
   }
 }
