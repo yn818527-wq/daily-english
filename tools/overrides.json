@@ -2059,5 +2059,25 @@
   "time zone": {
     "gloss": "时区/时差",
     "category": "职场"
+  },
+  "slip-critical connection": {
+    "gloss": "抗滑移连接/摩擦型连接",
+    "category": "钢结构"
+  },
+  "feasibility study": {
+    "gloss": "可行性研究/可研报告",
+    "category": "建筑设计"
+  },
+  "documentary collection": {
+    "gloss": "跟单托收",
+    "category": "外贸"
+  },
+  "booth": {
+    "gloss": "展位/展台",
+    "category": "客户接待"
+  },
+  "approval workflow": {
+    "gloss": "审批流程/审批链",
+    "category": "职场"
   }
 }

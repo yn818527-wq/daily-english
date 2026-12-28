@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28",
-  "total": 515,
+  "updated": "2026-12-29",
+  "total": 520,
   "words": [
     {
       "word": "truss",
@@ -10401,6 +10401,106 @@
       "gloss": "时区/时差",
       "category": "职场",
       "audio": "audio/time-zone.mp3"
+    },
+    {
+      "word": "slip-critical connection",
+      "phonetic": "/slɪp ˈkrɪtɪkl kəˈnekʃn/",
+      "meaning": "靠高强度螺栓预拉力把接触面压紧、以界面摩擦力传递剪力、不允许发生相对滑移的连接，中文「抗滑移连接、摩擦型连接、摩擦型高强螺栓连接」，美标写 slip-critical joint 或 friction-type connection，欧标按 slip resistance 验算，与 bearing-type connection（承压型连接）对举，和 high-strength bolt（64）、torque（13）、surface preparation（77）、shot blasting（102）、shear connection（89）、moment connection（80）配套。红线口诀：「A slip-critical joint carries shear by friction, not by bearing.」另一条更贴现场：「You cannot inspect a slip-critical joint by looking at the bolt head.」为什么钢结构线要补这一环：往期已有 high-strength bolt（64）、torque（13）、shear connection（89）、moment connection（80）、bracing（3）、gusset（4）、weld throat（90）、WPS（87）、NDT（48）、ITP（49）、surface preparation（77）、shot blasting（102），把「构件、焊缝、螺栓、表面处理」铺得很满，缺的正是「螺栓拧紧之后，力究竟靠什么传」——海外项目按美标或欧标报审时，抗滑移面处理、滑移系数与预拉力检验是 ITP 上的 hold point，客户监理一句「show me the slip factor test report」就能让一整层构件停在堆场。五个实操点：一是定义与辨别，摩擦型靠预拉力与摩擦面传力、以「不滑移」为极限，承压型允许滑移后由栓杆与孔壁承压传力，前者用于动力荷载、抗震与主受力节点，红线「Slip is not a failure mode here — it is the limit state」；二是关键取值，滑移系数 slip factor 或 μ（与表面处理方式绑定）、螺栓预拉力 pretension、螺栓等级与孔径、连接面数量与抗滑移承载力，取值按合同规范（AISC 360 / EN 1993-1-8 / GB 50017）写进计算书，红线「Agree the slip factor before you agree the steel」；三是施工与检验，摩擦面不得涂装、不得有油污与飞溅，抛丸后按批次做抗滑移系数试验并留 mill certificate（67），螺栓按初拧、复拧、终拧顺序施拧，扭矩或转角法、calibrated wrench 标定与施拧记录进 ITP（49）与 site diary（90），红线「No slip test, no bolt tightening」；四是交付与追溯，节点做法写进 shop drawing（21）与 typical detail（101），表面处理要求、试验批号、施拧记录进 as-built（50）与 handover（12）资料袋，换规范或换涂层走 change control（86），红线「A painted faying surface is a failed faying surface」；五是海外语境，不同规范对摩擦面处理与滑移系数取值差异极大，投标阶段就要在 scope of work（96）与 design brief（84）里锁定规范版本，否则 landed cost（96）与报价用钢量都要重算，争议时靠试验报告与施拧记录自证。往期连线：high-strength bolt（64）、torque（13）、surface preparation（77）、shot blasting（102）、shear connection（89）、moment connection（80）、WPS（87）、ITP（49）、NDT（48）、gusset（4）、bracing（3）、typical detail（101）。",
+      "collocation": "slip-critical connection / slip-critical joint / friction-type connection / slip resistance / faying surface / slip factor / coefficient of friction（抗滑移连接/抗滑移节点/摩擦型连接/抗滑移承载力/摩擦接触面/滑移系数/摩擦系数）、high-strength bolt / bolt pretension / preload / calibrated wrench / turn-of-nut / torque / snug-tight / bolt grade（高强度螺栓/螺栓预拉力/预紧力/标定扳手/转角法/扭矩/初拧贴合/螺栓等级，第 64、13 期）、bearing-type connection / shear connection / moment connection / gusset / bracing / fin plate / bolt group / shear stud（承压型连接/剪切连接/刚接节点/节点板/支撑/连接板/螺栓群/栓钉，第 89、80、4、3、65 期）、surface preparation / shot blasting / anchor profile / dry film thickness / coating / mill certificate / slip test report（表面处理/抛丸除锈/粗糙度锚纹/干膜厚度/涂装/材质证明书/抗滑移试验报告，第 77、102、101、28、67 期）、ITP / hold point / method statement / shop drawing / as-built drawing / change control / AISC 360 / EN 1993-1-8（检验试验计划/停工待检点/施工方案/加工图/竣工图/变更控制/美标钢结构/欧标钢结构，第 49、65、21、50、86 期）",
+      "examples": [
+        {
+          "en": "Before we tighten the bolt group, show me the slip factor test report and confirm the faying surface is still unpainted — a slip-critical connection cannot be inspected by looking at the bolt head.",
+          "zh": "拧紧螺栓群之前，先把抗滑移系数试验报告拿出来，并确认摩擦面还没被刷上漆：抗滑移连接不是看一眼螺栓头就能验的。",
+          "audio": "audio/ex/slip-critical-connection-1.mp3"
+        }
+      ],
+      "mnemonic": "slip（滑移）＋ critical（临界的）＋ connection（连接）＝「以不滑为极限状态的连接」。一句把红线钉住：「A slip-critical joint carries shear by friction, not by bearing.」再记三件事：力靠预拉力压紧摩擦面来传，不是靠栓杆顶孔壁；滑移系数与表面处理绑定，抛丸后要按批次做试验并留报告；摩擦面绝不能涂装，初拧复拧终拧记录要进 ITP（49）。正好接第 64 期 high-strength bolt（64）与第 102 期 shot blasting（102），给结构链补上「力究竟靠哪个面传过去」。串本期：「The slip-critical connection decides where the force goes, the feasibility study decides whether the project is worth doing, the documentary collection decides who moves the paper for the money, the booth decides where the first meeting happens, and the approval workflow decides who is allowed to say yes.」",
+      "issue": 104,
+      "date": "2026-12-29",
+      "theme": "",
+      "gloss": "抗滑移连接/摩擦型连接",
+      "category": "钢结构",
+      "audio": "audio/slip-critical-connection.mp3"
+    },
+    {
+      "word": "feasibility study",
+      "phonetic": "/ˌfiːzəˈbɪləti ˈstʌdi/",
+      "meaning": "在项目立项或投标决策前，对场地条件、法规指标、技术方案、投资估算、工期与回报做系统论证，用来判断「这事能不能做、值不值得做」的书面成果，中文「可行性研究、可研报告、可行性分析」，也写 feasibility report、feasibility analysis、pre-feasibility study（预可研），与设计任务书 design brief（84）、场地分析 site analysis（99）、容积率 FAR（89）、zoning（60）、bill of quantities（58）配套。红线口诀：「A feasibility study is the cheapest place to kill a bad project.」另一条更扎心：「If the numbers only work with a favourable assumption, they do not work.」为什么建筑设计线要补这一环：往期已有 site analysis（99）、design brief（84）、schematic design（96）、space planning（79）、bubble diagram（90）、massing（59）、floor area ratio（89）、site coverage（91）、zoning（60）、setback（35）、master plan（51）、bill of quantities（58）、scope of work（96）、value engineering（100），把「从读地到出图、从算量到优化」铺满，缺的正是「动手画之前那道该不该画的闸」——海外钢结构与标准化安置房项目里，业主常拿一张草图就问「这个方案多少造价、多久能交」，方案工程师若不做可研，后面 FAR 口径、当地规范、清关与税费任何一项翻车，报价与工期都会被整体推翻。五个实操点：一是定义与辨别，feasibility study 回答「能不能做、值不值」，site analysis（99）回答「场地允许什么」，design brief（84）回答「业主要什么」，schematic design（96）才开始画方案，红线「Do not draw the plan to prove the business case」；二是论证清单，场地与地勘、规划指标（FAR（89）、site coverage（91）、setback（35）、height limit）、规范与报建路径、结构体系与用钢量估算、公用工程与物流条件、投资估算与现金流、工期与关键风险，红线「Four questions: legal, technical, financial, schedule」；三是口径与责任，把假设条件、规范版本、单价基准与汇率口径逐条写明，估算等级与误差区间随设计深度收窄，业主提供的输入与顾问的判断分开列，红线「List every assumption in writing」，即所有假设必须白纸黑字列清；四是成果与决策，结论落成 go / no-go / conditional go，附 alternatives 与被否原因，进 decision log（89）与 sales contract（98）附件，条件项挂 action item（51）与 owner，红线「A conditional go without an owner is a no-go in disguise」；五是海外语境，当地外资准入、进口关税与 anti-dumping duty（81）、外汇管制、本地分包与劳工要求、宗教与气候窗口都要进风险清单，与 landed cost（96）、export licence（99）、rules of origin（86）同步复核，可研结论是 tender（27）与 letter of intent（92）之前最值钱的一页纸。往期连线：site analysis（99）、design brief（84）、schematic design（96）、floor area ratio（89）、site coverage（91）、zoning（60）、master plan（51）、bill of quantities（58）、value engineering（100）、decision log（89）、landed cost（96）、tender（27）。",
+      "collocation": "feasibility study / feasibility report / feasibility analysis / pre-feasibility study / go or no-go / business case / investment appraisal / cost-benefit analysis（可行性研究/可研报告/可行性分析/预可研/做不做的判断/商业论证/投资评估/成本效益分析）、site analysis / site survey / geotechnical report / floor area ratio / site coverage / setback / zoning / height limit / master plan（场地分析/场地勘测/地勘报告/容积率/建筑密度/退线/分区规划/限高/总平面，第 99、89、91、35、60、51 期）、design brief / schematic design / space planning / bubble diagram / massing / room schedule / scope of work（设计任务书/方案设计/空间规划/气泡图/体量/房间表/工作范围，第 84、96、79、90、59、93、96 期）、cost estimate / order of magnitude estimate / bill of quantities / gross margin / landed cost / exchange rate / cash flow / payback period（造价估算/量级估算/工程量清单/毛利率/落地成本/汇率/现金流/回收期，第 58、45、96、54 期）、risk register / decision log / action item / tender / letter of intent / sales contract / value engineering（风险登记册/决策日志/行动项/投标/意向书/销售合同/价值工程，第 83、89、51、27、92、98、100 期）",
+      "examples": [
+        {
+          "en": "Run a feasibility study against the local FAR and import duty before we promise a price — the cheapest place to kill a bad project is on paper, not after the letter of intent.",
+          "zh": "报价前先按当地容积率和进口关税做一版可研：否掉一个坏项目最便宜的地方是纸面上，而不是签了意向书之后。",
+          "audio": "audio/ex/feasibility-study-1.mp3"
+        }
+      ],
+      "mnemonic": "feasible（可行的）＋ -ity（名词）＋ study（研究）＝「在画第一根线之前，先问值不值得」。一句把红线钉住：「A feasibility study is the cheapest place to kill a bad project.」再记三件事：它跟 site analysis（99）、design brief（84）分工——可研判「值不值」，场地分析判「允不允许」，任务书说「要什么」；四类论证缺一不可——法规、技术、财务、工期；所有假设要白纸黑字列清，结论写成 go / no-go / conditional go 并进 decision log（89）。正好接第 99 期 site analysis（99）与第 96 期 schematic design（96），给设计链补上「画之前的闸门」。串本期：「The slip-critical connection decides where the force goes, the feasibility study decides whether the project is worth doing, the documentary collection decides who moves the paper for the money, the booth decides where the first meeting happens, and the approval workflow decides who is allowed to say yes.」",
+      "issue": 104,
+      "date": "2026-12-29",
+      "theme": "",
+      "gloss": "可行性研究/可研报告",
+      "category": "建筑设计",
+      "audio": "audio/feasibility-study.mp3"
+    },
+    {
+      "word": "documentary collection",
+      "phonetic": "/ˌdɒkjuˈmentri kəˈlekʃn/",
+      "meaning": "出口方发货后把货运单据连同汇票交给银行，委托银行通过进口方所在地银行向买方提示单据、在买方付款或承兑后才交付单据的结算方式，中文「跟单托收」，按交单条件分 documents against payment（D/P，51，付款交单）与 documents against acceptance（D/A，承兑交单），遵循 ICC 的 URC 522，与 letter of credit（8）、bill of exchange（93）、documents against payment（51）、sales contract（98）配套。红线口诀：「Under a documentary collection, the bank moves paper, not money.」另一条更实际：「A collection is only as safe as the buyer's willingness to pay.」为什么外贸线要补这一环：往期已有 letter of credit（8）、LC amendment（103）、discrepancy（67）、bill of exchange（93）、documents against payment（51）、sales contract（98）、payment terms（87）、clean bill of lading（91）、sea waybill（101）、shipping instruction（89）、commercial invoice（64）、packing list（12）、telex release（79）、cargo insurance（77），把「开证、交单、收汇、放货」铺得很满，缺的正是「不用信用证时那条通道叫什么、风险在哪」——海外钢结构项目里老客户、小额补单、备件发运经常不走 L/C 而走 D/P，业务员以为「银行托收＝银行担保」，结果买方不付款赎单，货已到港、demurrage（34）与 detention（34）天天在涨。五个实操点：一是定义与辨别，documentary collection 是「银行代为传递单据并凭付款或承兑放单」，letter of credit（8）是「开证行承担第一性付款责任」，红线「Credit is a bank undertaking; collection is a service」；二是两种交单条件，D/P（51）见票即付后放单、D/A 承兑汇票后先放单到期再付，D/A 等于给买方账期且货权已失，风险显著更高，红线「D/A is credit you did not price」；三是流程与时限，发货 → 备齐单据 → 向托收行提交 collection instruction（托收指示）→ 代收行向买方提示 → 付款或承兑 → 放单 → 结汇，托收指示里写清交单条件、拒付时的处理、费用与利息、需要时的 protest，红线「The collection instruction is your only instruction to the bank」；四是单证链一致，bill of lading（9）或 sea waybill（101）、commercial invoice（64）、packing list（12）、certificate of origin（26）、insurance policy 的货描、件数、金额、consignee（17）三单一致，凭指示提单与空白背书控制货权，与 shipping instruction（89）、SI cut-off 倒排，红线「If the documents are wrong, the buyer has an excuse to refuse」；五是海外语境，部分国家外汇管制导致付款延迟、拒付后货物滞港与退运成本、需要本地代理或 case-of-need 照应，这些口径写进 payment terms（87）、sales contract（98）与 risk register（83），争议时靠 collection instruction 与往来报文留痕。往期连线：documents against payment（51）、letter of credit（8）、bill of exchange（93）、sales contract（98）、payment terms（87）、commercial invoice（64）、bill of lading（9）、packing list（12）、clean bill of lading（91）、discrepancy（67）、demurrage（34）、detention（34）。",
+      "collocation": "documentary collection / clean collection / collection instruction / remitting bank / collecting bank / presenting bank / case-of-need / URC 522（跟单托收/光票托收/托收指示/托收行/代收行/提示行/需要时的代理/托收统一规则）、documents against payment / D/P / D/P at sight / documents against acceptance / D/A / usance draft / acceptance / maturity date（付款交单/付款交单缩写/即期付款交单/承兑交单/承兑交单缩写/远期汇票/承兑/到期日，第 51、93 期）、bill of exchange / draft / drawer / drawee / payee / sight draft / endorsement / blank endorsed / to order（汇票/汇票别称/出票人/付款人/收款人/即期汇票/背书/空白背书/凭指示，第 93 期）、commercial invoice / packing list / bill of lading / sea waybill / certificate of origin / cargo insurance / shipping advice / consignee（商业发票/装箱单/提单/海运单/原产地证/货运保险/装船通知/收货人，第 64、12、9、101、26、77、86、17 期）、letter of credit / LC amendment / discrepancy / payment terms / sales contract / refusal / protest / demurrage / detention（信用证/信用证改证/不符点/付款条件/销售合同/拒付/拒付证书/滞期费/滞箱费，第 8、103、67、87、98、34 期）",
+      "examples": [
+        {
+          "en": "The buyer wants D/A instead of a letter of credit, so put the exposure in the risk register — under a documentary collection the bank moves the documents, it does not guarantee the payment.",
+          "zh": "买方想用承兑交单代替信用证，那就把敞口写进风险登记册：跟单托收下银行只转单据，并不担保付款。",
+          "audio": "audio/ex/documentary-collection-1.mp3"
+        }
+      ],
+      "mnemonic": "documentary（附单据的）＋ collection（托收、代收）＝「银行替你跑腿交单收钱」。一句把红线钉住：「Under a documentary collection, the bank moves paper, not money.」再记三件事：与 letter of credit（8）的根本区别是银行不承担第一性付款责任；D/P（51）付款才放单、D/A 承兑就放单，后者等于给了没定价的账期；collection instruction 是给银行的唯一指令，单据三单一致才不给买方拒付的借口。正好接第 51 期 documents against payment（51）与第 93 期 bill of exchange（93），给外贸链补上「信用证之外的那条收汇通道」。串本期：「The slip-critical connection decides where the force goes, the feasibility study decides whether the project is worth doing, the documentary collection decides who moves the paper for the money, the booth decides where the first meeting happens, and the approval workflow decides who is allowed to say yes.」",
+      "issue": 104,
+      "date": "2026-12-29",
+      "theme": "",
+      "gloss": "跟单托收",
+      "category": "外贸",
+      "audio": "audio/documentary-collection.mp3"
+    },
+    {
+      "word": "booth",
+      "phonetic": "/buːθ/",
+      "meaning": "展会或交易会中供参展方展示产品、资料并接洽访客的划定空间，中文「展位、展台、展摊、摊位」，也写 exhibition stand、trade show booth、stand，按形式分 shell scheme（标准展位）与 raw space 或 space-only（光地特装），与 trade fair（60）、showroom（49）、brochure（25）、company presentation（97）、business card（66）、elevator pitch（76）配套。红线口诀：「A booth is a meeting you have not booked yet.」另一条更实际：「The booth gets you the lead; the follow-up gets you the order.」为什么客户接待线要补这一环：往期已有 trade fair（60）、showroom（49）、company presentation（97）、elevator pitch（76）、brochure（25）、business card（66）、referral（62）、meet and greet（72）、hospitality suite（94）、welcome address（95）、factory tour（53）、site visit（8）、thank-you note（77），把「来访接待、公司介绍、参观送别」铺满，缺的正是「还没成为来访客户之前、在展馆里第一次碰面」的场景——海外钢结构与模块化房屋企业参加境外建材展时，展位位置、样件与画册、谁来值守、名片怎么归档，往往决定后面半年的询盘量。五个实操点：一是定义与辨别，booth 是「展馆里的那一格空间与接待界面」，showroom（49）是「常设的展厅」，factory tour（53）是「带客进车间」，hospitality suite（94）是「贵宾休息空间」，红线「A booth is rented for three days; a showroom is rented for three years」；二是选位与搭建，按人流主动线、邻近主通道与同类展区定位置，确认 booth number、面积、层高、电力与网络、进馆与撤馆时间、shell scheme 或光地特装的搭建报审与消防规定，红线「Book the power before you book the screen」；三是内容与物料，样件或模块模型、brochure（25）与产品目录、案例展板、报价口径表、二维码与电子名片、名片盒与 lead sheet，所有印刷品按 guest 语种备双语版本，接 company presentation（97）与 elevator pitch（76），红线「One message, one sample, one way to contact you」；四是值守与接待，排班表写清谁在岗、谁能谈技术、谁能报价、何时由 interpreter（58）支援，来访者按 hot lead 或 general visitor 分级登记，当场约下次会面并写清时间与时区，接 business card（66）、point of contact（85）与 time zone（103），红线「Never leave the booth unwatched during peak hours」；五是海外语境，展品进出口与 ATA 单证册、当地搭建商与工会规定、礼品与 cultural briefing（98）的禁忌、撤展后样件处置，都要在 itinerary（1）与预算里提前排，展后 48 小时内 follow-up（5）并把 lead 分派给 owner，红线「A lead without an owner and a date is a souvenir」。往期连线：trade fair（60）、showroom（49）、brochure（25）、company presentation（97）、elevator pitch（76）、business card（66）、interpreter（58）、cultural briefing（98）、time zone（103）、point of contact（85）、follow-up（5）、thank-you note（77）。",
+      "collocation": "booth / exhibition stand / trade show booth / shell scheme / raw space / space-only / corner booth / booth number / booth size（展位/展台/展会摊位/标准展位/光地/光地特装/角位展位/展位号/展位面积）、trade fair / exhibition / expo / exhibitor / organiser / visitor / floor plan / aisle / peak hours / move-in / move-out（展会/展览/博览会/参展商/主办方/观众/展馆平面图/通道/高峰时段/进馆/撤馆，第 60 期）、brochure / catalogue / sample / scale model / display panel / QR code / business card / lead sheet / giveaway（宣传册/产品目录/样品/比例模型/展板/二维码/名片/客户线索登记表/小礼品，第 25、66 期）、company presentation / elevator pitch / product demo / interpreter / point of contact / factory tour / site visit / follow-up（公司介绍/电梯演讲/产品演示/翻译/对接人/工厂参观/现场考察/跟进，第 97、76、58、85、53、8、5 期）、ATA carnet / shipping / customs clearance / freight forwarder / build-up contractor / booth roster / itinerary / budget（ATA 单证册/运输/清关/货代/搭建商/值守排班/行程/预算，第 62、31 期）",
+      "examples": [
+        {
+          "en": "Send the booth number and the duty roster before the trade fair, and log every lead with an owner — the booth gets you the conversation, the follow-up gets you the order.",
+          "zh": "展会前把展位号和值守排班发出来，每条线索都登记到具体负责人：展位带来的是对话，跟进才带来订单。",
+          "audio": "audio/ex/booth-1.mp3"
+        }
+      ],
+      "mnemonic": "booth 一个音节、/buːθ/，别读成 /buːs/，也别和 booth 在餐厅里的「卡座」混。一句把红线钉住：「A booth is a meeting you have not booked yet.」再记三件事：展位是租三天的临时界面，showroom（49）是常设展厅，两者别混；电力、进馆时间与搭建报审比屏幕和展板更早要订；每条 lead 必须带 owner 和日期，48 小时内 follow-up（5）才不浪费展费。正好接第 60 期 trade fair（60）与第 25 期 brochure（25），给接待链补上「客户成为访客之前的那三分钟」。串本期：「The slip-critical connection decides where the force goes, the feasibility study decides whether the project is worth doing, the documentary collection decides who moves the paper for the money, the booth decides where the first meeting happens, and the approval workflow decides who is allowed to say yes.」",
+      "issue": 104,
+      "date": "2026-12-29",
+      "theme": "",
+      "gloss": "展位/展台",
+      "category": "客户接待",
+      "audio": "audio/booth.mp3"
+    },
+    {
+      "word": "approval workflow",
+      "phonetic": "/əˈpruːvl ˈwɜːkfləʊ/",
+      "meaning": "把一项申请从提交、逐级审核到最终放行的步骤、权限、时限与留痕固定下来的结构化路径，中文「审批流程、审批链、审批流、报批流程」，也写 approval chain、approval process、sign-off matrix，与 sign-off（102）、change control（86）、decision log（89）、RACI（37）、escalation（35）、blocker（101）、standard operating procedure（87）配套。红线口诀：「An approval without a named approver is a delay with a polite name.」另一条更狠：「If the workflow has no deadline, the deadline is the project's deadline.」为什么职场线要补这一环：往期已有 sign-off（102）、change control（86）、decision log（89）、RACI（37）、escalation（35）、risk register（83）、blocker（101）、status update（88）、standard operating procedure（87）、action item（51）、point of contact（85）、critical path（94）、Gantt chart（98），把「谁负责、怎么决策、怎么汇报、怎么留痕」铺满，缺的正是「一个决定按什么顺序、经过谁、多久之内被点头」——海外项目里一份深化图、一次变更、一笔付款，往往要跨设计、商务、工厂与总部四个时区，口头说「我发给他们了」但没人知道卡在第几环，blocker（101）就这样在夜里挂一整周。五个实操点：一是定义与辨别，approval workflow 是「路径与规则」，sign-off（102）是「路径末端那一次签名」，decision log（89）记「为什么这么拍板」，RACI（37）定「谁负责谁批准」，红线「The workflow is the road; the sign-off is the gate」；二是四要素，每一步写清 approver 与代理授权、input 与 acceptance criteria、SLA 或时限、超时后的 escalation（35）路径，红线「Name the person, not the department」；三是类型与分级，图纸 revision（79）与 IFC、change control（86）与 variation order（42）、采购与 payment terms（87）、报价折扣与 gross margin（45）、请假与 reimbursement（16）各走不同链，按金额、风险与可逆性分级，红线「Route by risk, not by habit」；四是留痕与版本，申请单号、提交时间、每级意见与时间戳、最终批准版本与生效日进 decision log（89）与 handover（12）资料袋，被否的 alternatives 一并留，改条件要重新走链而不是口头补一句，红线「An approval is for one version, not for the idea」；五是海外语境，跨时区用 time zone（103）写明截止口径、以 async 书面结论代替等人上线，代理授权与公章权限、当地假日与 out of office（83）要排进 SLA，代理缺位时的替补 approver 提前指定，整条链挂进 standard operating procedure（87）与 critical path（94）里，红线「A workflow that stops at one inbox is a single point of failure」。往期连线：sign-off（102）、change control（86）、decision log（89）、RACI（37）、escalation（35）、blocker（101）、status update（88）、standard operating procedure（87）、action item（51）、time zone（103）、out of office（83）、critical path（94）。",
+      "collocation": "approval workflow / approval chain / approval process / sign-off matrix / approval level / approver / delegate approver / approval SLA（审批流程/审批链/审批过程/签认权限表/审批层级/审批人/代理审批人/审批时限）、submit / review / approve / reject / return for revision / resubmit / conditional approval / final approval / stamp / signature（提交/审核/批准/驳回/退回修改/重新提交/有条件批准/最终批准/盖章/签署，第 79、102 期）、RACI / responsible / accountable / consulted / informed / point of contact / escalation / blocker / status update（责任分配矩阵/执行/最终负责/被咨询/被告知/对接人/升级上报/阻塞项/进展汇报，第 37、35、101、88、85 期）、change control / variation order / revision / decision log / action item / acceptance criteria / risk register / critical path（变更控制/变更令/升版/决策日志/行动项/验收标准/风险登记册/关键路径，第 86、42、79、89、51、83、94 期）、standard operating procedure / out of office / time zone / async / written update / handover / audit trail / delegation of authority（标准作业程序/不在办公室/时区/异步/书面汇报/移交/审计留痕/授权权限表，第 87、83、103、12 期）",
+      "examples": [
+        {
+          "en": "Name an approver and a deadline for each step of the approval workflow, with a backup for the overseas team — an approval without a named approver is a delay with a polite name.",
+          "zh": "审批链的每一步都要写明审批人和时限，并给海外团队指定替补：没有具名审批人的审批，只是给延误起了个客气名字。",
+          "audio": "audio/ex/approval-workflow-1.mp3"
+        }
+      ],
+      "mnemonic": "approval（批准）＋ workflow（工作流）＝「一个「是」字要经过哪些人、按什么顺序、多久之内说出」。一句把红线钉住：「An approval without a named approver is a delay with a polite name.」再记三件事：workflow 是路、sign-off（102）是尽头的闸门、decision log（89）记理由，三者分工别混；每一步要有 approver、验收标准、SLA 与 escalation（35）；批准只针对某一版 revision（79），条件变了要重新走链。正好接第 102 期 sign-off（102）与第 89 期 decision log（89），给职场链补上「点头之前的那条路径」。串本期：「The slip-critical connection decides where the force goes, the feasibility study decides whether the project is worth doing, the documentary collection decides who moves the paper for the money, the booth decides where the first meeting happens, and the approval workflow decides who is allowed to say yes.」",
+      "issue": 104,
+      "date": "2026-12-29",
+      "theme": "",
+      "gloss": "审批流程/审批链",
+      "category": "职场",
+      "audio": "audio/approval-workflow.mp3"
     }
   ]
 }
