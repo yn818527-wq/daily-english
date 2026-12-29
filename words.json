@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29",
-  "total": 520,
+  "updated": "2026-12-30",
+  "total": 525,
   "words": [
     {
       "word": "truss",
@@ -10501,6 +10501,106 @@
       "gloss": "审批流程/审批链",
       "category": "职场",
       "audio": "audio/approval-workflow.mp3"
+    },
+    {
+      "word": "steel grating",
+      "phonetic": "/stiːl ˈɡreɪtɪŋ/",
+      "meaning": "由承载扁钢与横杆按一定间距焊接或压锁成网格、再经镀锌处理的开敞式楼面或走道板材，中文「钢格栅板、钢格板、格栅板、钢格栅」，也写 grating、bar grating、steel bar grating，按横杆工艺分 welded grating 与 press-locked grating，与 catwalk（77）、access panel（71）、mezzanine（15）、handrail（25）、toe board 配套。红线口诀：「A grating is specified by span and load, not by thickness.」另一条更贴现场：「The cheapest grating is the one nobody has to replace.」为什么钢结构线要补这一环：往期已有 purlin（2）、girt（53）、catwalk（77）、mezzanine（15）、composite deck（70）、cold-formed steel（96）、handrail（25）、access panel（71）、cutting list（80）、shop drawing（21），把「檩条、楼承板、检修通道、加工图」铺得很满，缺的正是「通道与平台那层板本身怎么选」——海外钢结构厂房与模块化安置房里，钢格栅板几乎出现在每一条检修走道、设备平台、楼梯踏步与排水沟盖上，规格写错就是整批换板。五个实操点：一是定义与辨别，钢格栅是开敞透空、自重轻、通风排水好的板材，composite deck（70）是浇筑混凝土用的压型钢板楼承板，二者不能互换，红线「Grating is a walking surface; deck is a formwork」；二是规格四件套，承载扁钢截面（如 30×3、40×5）、网格间距（常见 30/100、40/100）、支撑跨度 span 与设计荷载（均布/集中、检修还是人行）、表面处理（热浸镀锌 galvanize（2）或涂装 coating（28）），按跨度和荷载查承载表定型号，红线「Never order grating by area alone」；三是排版与构造，按排版图定板号与方向、承载扁钢两端必须落在支撑上、开孔与切边要补包边板、留足安装间隙与固定夹 clamp 数量、临边配 toe board 挡脚板与 handrail（25），红线「The bearing bar carries the load, not the cross bar」；四是交付与检验，型号、板号、数量、镀锌层厚度与安装夹写进 cutting list（80）、shop drawing（21）与 typical detail（101），随货附 mill certificate（67）与镀锌检验记录，进场按 ITP（49）核对跨度与平整度，红线「No plate number, no installation」；五是海外语境，不同规范（BS 4592 / ANSI NAAMM MBG / GB/T 4001.1）型号命名不同，投标时要在 specification（10）与 design brief（84）里锁定标准版本和镀锌层要求，否则 landed cost（96）与补件成本都要重算。往期连线：catwalk（77）、mezzanine（15）、composite deck（70）、handrail（25）、galvanize（2）、coating（28）、cutting list（80）、shop drawing（21）、typical detail（101）、ITP（49）。",
+      "collocation": "steel grating / bar grating / welded grating / press-locked grating / grating panel / bearing bar / cross bar / mesh pitch / galvanized grating（钢格栅板/扁钢格栅/焊接格栅/压锁格栅/格栅板/承载扁钢/横杆/网格间距/热镀锌格栅）、span / uniform load / point load / deflection / load table / bearing length / support / fixing clip / saddle clamp（跨度/均布荷载/集中荷载/挠度/承载表/支承长度/支撑/固定夹/安装夹，第 3、10 期）、catwalk / walkway / platform / mezzanine / stair tread / trench cover / toe board / handrail / access panel（检修走道/通道/平台/夹层/楼梯踏步/沟盖板/挡脚板/扶手/检修口，第 77、15、25、71 期）、hot-dip galvanizing / zinc coating / coating / dry film thickness / mill certificate / surface preparation（热浸镀锌/镀锌层/涂装/干膜厚度/材质证明书/表面处理，第 2、28、101、67、77 期）、cutting list / shop drawing / typical detail / ITP / specification / BS 4592 / NAAMM MBG（下料清单/加工图/标准节点详图/检验试验计划/技术规范/英标格栅/美标格栅，第 80、21、101、49、10 期）",
+      "examples": [
+        {
+          "en": "Do not order the grating by square metres only — give me the bearing bar size, the mesh pitch, the span and the design load, then number every panel on the shop drawing.",
+          "zh": "别只按平方米订钢格栅板：把承载扁钢规格、网格间距、跨度和设计荷载给我，再在加工图上给每块板编号。",
+          "audio": "audio/ex/steel-grating-1.mp3"
+        }
+      ],
+      "mnemonic": "steel（钢）＋ grating（格栅，来自 grate 格栅、擦碎）＝「扁钢与横杆焊成网格的走道板」。一句把红线钉住：「A grating is specified by span and load, not by thickness.」再记三件事：承载的是扁钢不是横杆，扁钢两端必须搭在支撑上；规格四件套是扁钢截面、网格间距、跨度与设计荷载，缺一项就等着整批换板；热浸镀锌与板号、安装夹要写进加工图和下料清单。正好接第 77 期 catwalk（77）与第 15 期 mezzanine（15），给钢结构链补上「走道那层板本身」。串本期：「The steel grating decides what the walkway can carry, the fire compartment decides where a fire stops, the price adjustment clause decides who absorbs the steel price, the receiving line decides who greets whom first, and the notice period decides how a handover gets finished.」",
+      "issue": 105,
+      "date": "2026-12-30",
+      "theme": "",
+      "gloss": "钢格栅板/钢格板",
+      "category": "钢结构",
+      "audio": "audio/steel-grating.mp3"
+    },
+    {
+      "word": "fire compartment",
+      "phonetic": "/ˈfaɪə kəmˈpɑːtmənt/",
+      "meaning": "用防火墙、耐火楼板、防火门、防火卷帘与缝隙封堵把建筑划成若干独立单元，使火灾与烟气在规定时间内不蔓延到相邻区域的被动防火设计手段，中文「防火分区、防火分隔单元、防火单元」，也称 fire compartmentation（防火分隔，指做法体系）、compartment（分区），与 fire rating（27）、fireproofing（71）、egress（69）、building envelope（82）配套。红线口诀：「A fire rating protects the member; a fire compartment protects the people.」另一条更狠：「A compartment is only as good as its worst penetration.」为什么建筑设计线要补这一环：往期已有 fire rating（27）、fireproofing（71）、egress（69）、insulation（11）、partition（19）、curtain wall（23）、building envelope（82）、egress（69），把「材料耐火、疏散出口、围护界面」都铺到了，缺的正是「把整栋楼切成几块、每块多大」的规划层动作——海外厂房、仓储与标准化安置房报建时，防火分区面积、防火墙位置与疏散距离是消防报审第一道被卡的指标，方案阶段没划好，后面改平面、改幕墙、改机电全是 variation order（42）。五个实操点：一是定义与辨别，fire compartment 是「空间上的防火单元」，fire rating（27）是「构件或材料的耐火时间」，fireproofing（71）是「给钢构件做防火保护的施工做法」，三者层级不同，红线「A two-hour wall in a plan with no compartments is just an expensive wall」；二是划分依据，按使用功能与火灾危险性、耐火等级、允许最大分区面积与层数、是否设自动灭火系统（可翻倍）、防火墙与防火门等级、疏散距离与 egress（69）出口数量逐项核对当地规范，红线「The code fixes the area, not the architect」；三是边界构造，防火墙须到顶到板底、防火门带闭门器与顺序器、管线穿墙处做 fire stopping 封堵、幕墙与楼板间做防火封堵、缝用 sealant（20）与防火材料，红线「Every penetration is a door you did not design」；四是成果与协同，分区界线、面积表、防火墙与门编号、耐火极限表画进 floor plan（28）、construction documents（98）与 coordination drawing（102），机电与幕墙的穿墙点由 clash detection（80）过一遍，报审意见进 change control（86），红线「A dashed line without a rating is not a compartment」；五是海外语境，NFPA、EN 1991-1-2 与当地消防规范的分区面积和疏散口径差异极大，投标阶段就要在 design brief（84）与 specification（10）里锁定规范版本并请当地消防顾问复核，否则 shop drawing（21）与报建图整体返工。往期连线：fire rating（27）、fireproofing（71）、egress（69）、partition（19）、sealant（20）、curtain wall（23）、floor plan（28）、construction documents（98）、coordination drawing（102）、clash detection（80）、change control（86）。",
+      "collocation": "fire compartment / fire compartmentation / compartment wall / separating wall / fire barrier / compartment floor / maximum compartment area / fire compartment boundary（防火分区/防火分隔/防火墙/分隔墙/防火隔断/防火楼板/最大允许分区面积/分区边界）、fire rating / fire resistance / fireproofing / intumescent coating / passive fire protection / rated assembly / fire door / fire damper / fire stopping（耐火等级/耐火性能/防火保护/膨胀型防火涂料/被动防火/耐火构件/防火门/防火阀/防火封堵，第 27、71 期）、egress / escape route / travel distance / exit / occupancy / sprinkler system / smoke control / evacuation（疏散/疏散路线/疏散距离/安全出口/使用类别/自动喷淋/排烟/疏散，第 69 期）、floor plan / construction documents / coordination drawing / title block / revision / change control / variation order（平面图/施工图文件/综合协调图/图签/版次/变更控制/变更令，第 28、98、102、94、79、86、42 期）、building code / fire code / NFPA / authority having jurisdiction / fire consultant / permit / site analysis（建筑规范/消防规范/美国消防协会/主管部门/消防顾问/报建许可/场地分析，第 99 期）",
+      "examples": [
+        {
+          "en": "Mark every compartment boundary with its fire rating before the IFC set — the code fixes the maximum area, and every pipe through that wall needs a rated fire stop.",
+          "zh": "施工版出图前，把每条防火分区界线连同耐火等级标清楚：规范定死了最大允许面积，而穿墙的每根管线都要做相应耐火等级的封堵。",
+          "audio": "audio/ex/fire-compartment-1.mp3"
+        }
+      ],
+      "mnemonic": "fire（火）＋ compartment（隔间、分隔舱，与船舱同源）＝「把楼切成互不串火的舱室」。一句把红线钉住：「A fire rating protects the member; a fire compartment protects the people.」再记三件事：它和 fire rating（27）是「空间划分」与「构件耐火时间」的区别，别混；分区面积与疏散距离由规范给定，不是方案师随手画的虚线；所有管线穿墙、幕墙层间封堵才是分区最容易漏的地方。正好接第 27 期 fire rating（27）与第 69 期 egress（69），给设计链补上「平面被切成几块」。串本期：「The steel grating decides what the walkway can carry, the fire compartment decides where a fire stops, the price adjustment clause decides who absorbs the steel price, the receiving line decides who greets whom first, and the notice period decides how a handover gets finished.」",
+      "issue": 105,
+      "date": "2026-12-30",
+      "theme": "",
+      "gloss": "防火分区/防火分隔单元",
+      "category": "建筑设计",
+      "audio": "audio/fire-compartment.mp3"
+    },
+    {
+      "word": "price adjustment clause",
+      "phonetic": "/praɪs əˈdʒʌstmənt klɔːz/",
+      "meaning": "在长期供货或工程合同中约定，当钢材、汇率、运费或人工等约定指数超过触发阈值时，按事先写明的公式调整合同价的条款，中文「价格调整条款、调价条款、价格联动条款、价差调整条款」，也写 price escalation clause、price variation clause、escalation clause，与 sales contract（98）、quotation（1）、lead time（2）、steel grade（84）、forward contract（100）、variation order（42）配套。红线口诀：「A fixed price is a bet on the steel market; a price adjustment clause is how you stop betting.」另一条更实用：「No index, no base date, no clause.」为什么外贸线要补这一环：往期已有 quotation（1）、proforma invoice（4）、sales contract（98）、payment terms（87）、forward contract（100）、exchange rate（54）、landed cost（96）、gross margin（45）、variation order（42）、force majeure（18），把「报价、签约、锁汇、算落地成本」铺齐了，缺的正是「签约到交货这几个月里钢价涨了算谁的」——钢结构出口项目从 L/C（8）开立到 shipment（6）常跨三四个月，若合同写死固定总价，一次钢价跳涨就把 gross margin（45）吃光，客户却认为报价已含一切。五个实操点：一是定义与辨别，price adjustment clause 针对「外部指数波动」自动或按公式调价，variation order（42）针对「范围、数量、设计变更」重新计价，两者触发条件与审批路径完全不同，红线「An index move is not a variation order」；二是条款四要素，基准指数与来源（如国内钢价指数、LME、官方公布价）、基准日期 base date 与基值、触发阈值与调价公式（含调价上限 cap 与下限 floor）、适用工程量与不调价部分，缺一项就无法执行，红线「If you cannot compute it, you cannot claim it」；三是签约与口径，把条款写进 sales contract（98）与 payment terms（87），与 Incoterms（25）口径一致（CIF（23）下运费涨由谁承担要写明），明确调价是改合同单价还是开票时单列价差，以及 L/C（8）金额不足时是否要先改证（LC amendment（103）），红线「A clause the L/C cannot pay is a clause you cannot use」；四是执行与留痕，每次调价按公式出具计算表、附官方指数截图与日期、走 approval workflow（104）书面批准并进 decision log（89），同步更新 commercial invoice（64）与 final account（49），红线「Index screenshots are evidence, not paperwork」；五是海外语境，部分业主与国企招标文件禁止调价或只给极窄上限，投标时要在 tender（27）澄清会上用 clarification（7）问清口径，把风险计入 contingency（75）与 forward contract（100）锁汇安排，别把调价条款当利润来源，红线「Hedging protects a signed margin; a clause protects an unsigned one」。往期连线：sales contract（98）、quotation（1）、lead time（2）、steel grade（84）、exchange rate（54）、forward contract（100）、landed cost（96）、gross margin（45）、variation order（42）、LC amendment（103）、decision log（89）、force majeure（18）。",
+      "collocation": "price adjustment clause / price escalation clause / price variation clause / escalation formula / base date / base index / trigger threshold / price cap and floor / index-linked pricing（价格调整条款/调价条款/价格变更条款/调价公式/基准日期/基准指数/触发阈值/调价上下限/指数联动定价）、steel price index / raw material surcharge / exchange rate / freight rate / labour index / official gazette / published price（钢材价格指数/原材料附加费/汇率/运价/人工指数/官方公报/公布价，第 54、31 期）、sales contract / payment terms / commercial invoice / final account / LC amendment / letter of credit / Incoterms / CIF / FOB（销售合同/付款条件/商业发票/最终结算/信用证改证/信用证/贸易术语/到岸价/离岸价，第 98、87、64、49、103、8、25、23、21 期）、quotation / tender / clarification / counteroffer / variation order / change control / contingency / gross margin（报价/投标/澄清/还盘/变更令/变更控制/预备费/毛利率，第 1、27、7、10、42、86、75、45 期）、forward contract / hedging / approval workflow / decision log / force majeure / risk register（远期外汇合约/套期保值/审批流程/决策日志/不可抗力/风险登记册，第 100、104、89、18、83 期）",
+      "examples": [
+        {
+          "en": "Add a price adjustment clause with a named steel index, a base date and a cap before we sign — a fixed price for a four-month lead time is a bet on the market, not a quotation.",
+          "zh": "签约前加一条写明钢材指数、基准日和调价上限的调价条款：四个月交货期还报固定总价，那是在赌行情，不是报价。",
+          "audio": "audio/ex/price-adjustment-clause-1.mp3"
+        }
+      ],
+      "mnemonic": "price（价）＋ adjustment（调整）＋ clause（条款）＝「事先约好怎么随行情改价的那一条」。一句把红线钉住：「A fixed price is a bet on the steel market; a price adjustment clause is how you stop betting.」再记三件事：四要素缺一不可——指数来源、基准日期与基值、触发阈值与公式、调价上下限；它跟 variation order（42）的区别是「指数波动」与「范围变更」，别拿变更令去报钢价上涨；公式算出来的调价要留官方指数截图、走审批并确认 L/C（8）金额够付。正好接第 98 期 sales contract（98）与第 100 期 forward contract（100），给外贸链补上「签约到交货之间那段行情谁扛」。串本期：「The steel grating decides what the walkway can carry, the fire compartment decides where a fire stops, the price adjustment clause decides who absorbs the steel price, the receiving line decides who greets whom first, and the notice period decides how a handover gets finished.」",
+      "issue": 105,
+      "date": "2026-12-30",
+      "theme": "",
+      "gloss": "价格调整条款/调价条款",
+      "category": "外贸",
+      "audio": "audio/price-adjustment-clause.mp3"
+    },
+    {
+      "word": "receiving line",
+      "phonetic": "/rɪˈsiːvɪŋ laɪn/",
+      "meaning": "正式接待或开幕场合中，主人一方按礼宾顺序排成一列，由主持人或礼宾官逐一介绍并引导来宾握手致意的形式化迎宾安排，中文「迎宾列队、迎宾队列、接待行列、列队迎宾」，也写 formal receiving line、greeting line，与 guest of honour（96）、protocol（16）、welcome address（95）、guest list（87）、name badge（68）配套。红线口诀：「A receiving line is protocol you can stand in.」另一条更实用：「The line is only as smooth as the introduction in front of it.」为什么客户接待线要补这一环：往期已有 protocol（16）、etiquette（22）、courtesy call（81）、meet and greet（72）、guest of honour（96）、guest list（87）、welcome address（95）、opening remarks（83）、signing ceremony（80）、group photo（99）、cultural briefing（98），把「礼宾规则、名单、致辞、合影」铺满，缺的正是「代表团进门最初那两分钟，谁站哪、谁先伸手、谁报名字」——海外业主代表团来访或签约仪式上，迎宾顺序排错、主宾被晾在队尾，是 cultural briefing（98）最想避免却最容易现场翻车的一环。五个实操点：一是定义与辨别，receiving line 是「主人列队、客人依次通过」的正式迎宾形式，meet and greet（72）是「自由寒暄、走动交流」的轻松场合，hospitality suite（94）是「贵宾落座休息的空间」，三者不可混用，红线「A line has an order; a mixer does not」；二是站位与顺序，按礼宾级别从主位向外排，guest of honour（96）由最高级别主人接待，通常配一名 announcer 或礼宾官报姓名与职务，队列长度控制在四到六人以免拖慢动线，红线「Rank decides the order, not enthusiasm」；三是信息与物料，姓名拼写、职务与头衔按 guest list（87）与 invitation letter（93）逐字核对，名牌 name badge（68）与 place card（73）口径一致，提前把难念姓名给 announcer 注音，红线「A mispronounced name is the first thing they remember」；四是流程衔接，列队时长按 itinerary（1）与 agenda（4）倒排，结束后接 welcome address（95）、group photo（99）或 hospitality suite（94）茶歇，由单一 point of contact（85）引导动线并安排 interpreter（58）或 simultaneous interpretation（89）支援，红线「The line ends where the agenda begins」；五是海外语境，握手、贴面礼、鞠躬与性别、宗教禁忌按 cultural briefing（98）与 etiquette（22）提前对齐，随行摄影与 gift exchange 时机也要写进 protocol（16），正式场合的站位与介绍词最好提前彩排一遍，红线「Rehearse the line, not the handshake」。往期连线：guest of honour（96）、protocol（16）、etiquette（22）、guest list（87）、welcome address（95）、meet and greet（72）、cultural briefing（98）、group photo（99）、name badge（68）、place card（73）、point of contact（85）、interpreter（58）、itinerary（1）、agenda（4）。",
+      "collocation": "receiving line / formal receiving line / greeting line / stand in a receiving line / host line / announcer / master of ceremonies / protocol officer / precedence（迎宾列队/正式迎宾列队/致意队列/列队迎宾/主人队列/唱名人/司仪/礼宾官/礼宾次序）、guest of honour / guest list / invitation letter / name badge / place card / delegation / head of delegation / courtesy call（主宾/来宾名单/邀请函/名牌/席卡/代表团/代表团团长/礼节性拜访，第 96、87、93、68、73、29、81 期）、protocol / etiquette / cultural briefing / handshake / introduction / title and affiliation / dress code / corporate gift（礼宾规程/礼仪/跨文化简报/握手/介绍/职务与单位/着装要求/商务礼品，第 16、22、98、54、74 期）、welcome address / opening remarks / signing ceremony / hospitality suite / group photo / refreshment / seating arrangement（欢迎致辞/开场致辞/签约仪式/贵宾接待室/合影/茶点/座次安排，第 95、83、80、94、99、69、67 期）、itinerary / agenda / point of contact / interpreter / simultaneous interpretation / escort / visitor badge（行程/议程/对接人/翻译/同声传译/陪同/访客证，第 1、4、85、58、89、30、82 期）",
+      "examples": [
+        {
+          "en": "Send the final receiving line order with the correct titles and pronunciations to the announcer — rank decides who stands where, and the line ends where the welcome address begins.",
+          "zh": "把最终迎宾列队顺序连同准确头衔和姓名读音交给唱名人：礼宾级别决定谁站哪，而列队结束处正是欢迎致辞开始处。",
+          "audio": "audio/ex/receiving-line-1.mp3"
+        }
+      ],
+      "mnemonic": "receiving（接待）＋ line（队列）＝「把礼宾次序站成一排让人看见」。一句把红线钉住：「A receiving line is protocol you can stand in.」再记三件事：站位按礼宾级别排，不是按谁热情；姓名、职务、头衔要与 guest list（87）、invitation letter（93）逐字一致，难念的名字提前给唱名人注音；列队时长按 itinerary（1）倒排，后面紧接 welcome address（95）或合影。正好接第 96 期 guest of honour（96）与第 98 期 cultural briefing（98），给接待链补上「进门最初两分钟」。串本期：「The steel grating decides what the walkway can carry, the fire compartment decides where a fire stops, the price adjustment clause decides who absorbs the steel price, the receiving line decides who greets whom first, and the notice period decides how a handover gets finished.」",
+      "issue": 105,
+      "date": "2026-12-30",
+      "theme": "",
+      "gloss": "迎宾列队/接待行列",
+      "category": "客户接待",
+      "audio": "audio/receiving-line.mp3"
+    },
+    {
+      "word": "notice period",
+      "phonetic": "/ˈnəʊtɪs ˈpɪəriəd/",
+      "meaning": "合同或法律要求一方在终止雇佣、租约或合同前必须提前书面告知对方的法定或约定时间段，中文「提前通知期、离职通知期、通知期限、解约通知期」，职场里特指辞职后仍需在职交接的那段时间，也写 notice、period of notice、notice of termination（解约通知），与 offboarding（82）、exit interview（91）、severance（47）、probation（32）、shift handover（78）配套。红线口诀：「A notice period is not a countdown; it is a handover window.」另一条更实际：「If the handover does not fit in the notice, the notice was too short.」为什么职场线要补这一环：往期已有 probation（32）、onboarding（30）、offboarding（82）、exit interview（91）、severance（47）、attrition（43）、succession plan（46）、shift handover（78）、handover（12）、standard operating procedure（87）、decision log（89），把「入职、离职、面谈、交接、沉淀」铺得很满，缺的正是「从提出离开到真正离开之间那段被合同写死的时间」——海外项目组里一个方案工程师离职，若 notice period 只有两周而手上是三张未会签的 shop drawing（21）与一串 decision log（89）口头背景，交接就会变成留下一堆没人看得懂的文件。五个实操点：一是定义与辨别，notice period 是「提前书面通知到解除关系之间的时间段」，severance（47）是「解除时给的补偿」，offboarding（82）是「收东西与收权限的动作」，exit interview（91）是「收信息的面谈」，红线「Notice is time; severance is money」；二是口径与合规，按劳动合同、当地劳动法与工会规定确定最短天数（常见一个月、按工龄递增），试用期 probation（32）内通常更短，写明以日历日还是工作日计、是否可用代通知金 payment in lieu of notice 买断、未休年假如何折算，红线「Check the local labour law before you check the calendar」；三是交接清单，把在途任务、未闭环 action item（51）、decision log（89）里只有本人知道的上下文、客户与 point of contact（85）名单、账号与文件权限、资料袋位置写成一份带 owner 与日期的清单，红线「A handover without an owner is a folder」；四是节奏与留痕，按 notice 天数倒排交接会、权限移交、客户通知与 thank-you note（77），每完成一项由接手人签字确认，进度进 status update（88）与 offboarding（82）清单，红线「Nothing leaves with the person that the team cannot find」；五是海外语境，不同国家法定通知期、竞业与签证绑定差异很大，外派与本地雇员口径可能不同，涉及 time zone（103）的远程协作要写清最后工作日与 async 交接方式，红线「The last working day is a date, not a feeling」。往期连线：offboarding（82）、exit interview（91）、severance（47）、probation（32）、onboarding（30）、shift handover（78）、handover（12）、decision log（89）、action item（51）、standard operating procedure（87）、status update（88）、succession plan（46）。",
+      "collocation": "notice period / give notice / hand in one's notice / written notice / notice of termination / period of notice / payment in lieu of notice / garden leave / last working day（提前通知期/提出辞职/递交辞呈/书面通知/解约通知/通知期限/代通知金/带薪离职休假/最后工作日）、employment contract / labour law / probation / statutory minimum / calendar days / working days / accrued leave / severance（劳动合同/劳动法/试用期/法定最短期限/日历日/工作日/累计未休年假/离职补偿，第 32、47 期）、handover / handover notes / shift handover / status update / decision log / action item / standard operating procedure / lessons learned（交接/交接说明/班次交接/状态更新/决策日志/行动项/标准作业程序/经验教训，第 12、78、88、89、51、87、85 期）、offboarding / exit interview / access revocation / account transfer / asset return / succession plan / attrition（离职手续/离职面谈/权限撤销/账号移交/资产归还/继任计划/人员流失，第 82、91、46、43 期）、point of contact / client notification / thank-you note / time zone / remote handover / escalation（对接人/客户通知/感谢信/时区/远程交接/升级上报，第 85、77、103、35 期）",
+      "examples": [
+        {
+          "en": "Two weeks is not enough to hand over three unsigned drawings and a decision log nobody else has read — a notice period is a handover window, not a countdown.",
+          "zh": "两周不够交接三张未会签的图纸和一份别人没读过的决策日志：通知期是交接窗口，不是倒计时。",
+          "audio": "audio/ex/notice-period-1.mp3"
+        }
+      ],
+      "mnemonic": "notice（通知）＋ period（期间）＝「从说出要走到真的走，中间被合同写死的那段日子」。一句把红线钉住：「A notice period is not a countdown; it is a handover window.」再记三件事：它是时间，severance（47）是钱，offboarding（82）是动作，别混；天数按合同与当地劳动法核对，问清日历日还是工作日、能否用代通知金买断；按天数倒排带 owner 与日期的交接清单，每完成一项由接手人签字确认。正好接第 82 期 offboarding（82）与第 91 期 exit interview（91），给职场链补上「离场前的那段窗口」。串本期：「The steel grating decides what the walkway can carry, the fire compartment decides where a fire stops, the price adjustment clause decides who absorbs the steel price, the receiving line decides who greets whom first, and the notice period decides how a handover gets finished.」",
+      "issue": 105,
+      "date": "2026-12-30",
+      "theme": "",
+      "gloss": "提前通知期/离职通知期",
+      "category": "职场",
+      "audio": "audio/notice-period.mp3"
     }
   ]
 }

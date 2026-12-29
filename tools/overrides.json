@@ -2079,5 +2079,25 @@
   "approval workflow": {
     "gloss": "审批流程/审批链",
     "category": "职场"
+  },
+  "steel grating": {
+    "gloss": "钢格栅板/钢格板",
+    "category": "钢结构"
+  },
+  "fire compartment": {
+    "gloss": "防火分区/防火分隔单元",
+    "category": "建筑设计"
+  },
+  "price adjustment clause": {
+    "gloss": "价格调整条款/调价条款",
+    "category": "外贸"
+  },
+  "receiving line": {
+    "gloss": "迎宾列队/接待行列",
+    "category": "客户接待"
+  },
+  "notice period": {
+    "gloss": "提前通知期/离职通知期",
+    "category": "职场"
   }
 }
