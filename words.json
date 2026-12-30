@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "total": 525,
+  "updated": "2026-12-31",
+  "total": 530,
   "words": [
     {
       "word": "truss",
@@ -10601,6 +10601,106 @@
       "gloss": "提前通知期/离职通知期",
       "category": "职场",
       "audio": "audio/notice-period.mp3"
+    },
+    {
+      "word": "section modulus",
+      "phonetic": "/ˈsekʃn ˈmɒdjʊləs/",
+      "meaning": "截面惯性矩 I 除以最外缘到中性轴的距离 y 所得的几何量 W＝I/ymax，用来把弯矩 M 直接换算成截面最大弯曲应力 σ＝M/W，中文「截面模量、截面抵抗矩、抗弯截面模量」，常写 W、S（美标 section modulus）、elastic section modulus（弹性截面模量），与 plastic section modulus（塑性截面模量 Z）相对，单位 mm³ 或 cm³，是型钢选型表里与截面面积、惯性矩并列的一列。红线口诀：「Loads give you the moment; the section modulus tells you whether the steel can take it.」另一条现场味更足：「Never pick a beam by depth alone.」为什么钢结构线要补这一环：往期已有 dead load（28）、live load（66）、wind load（103）、load combination（68）、yield strength（69）、buckling（57）、deflection（4）、camber（18）、steel grade（84）、mill certificate（67）、cold-formed steel（96），把「荷载怎么组合、钢号怎么定、变形怎么验」铺得很满，缺的正是「算出弯矩之后，凭哪一个数去型钢表里挑截面」——海外门式刚架与平台梁报价阶段，方案工程师常常只按跨度拍一个梁高，等施工图校核才发现应力超标，整张 cutting list（80）跟着改。五个实操点：一是定义与公式，W 是纯几何量，只由截面形状与尺寸决定，与钢号无关；弯曲应力 σ＝M/W，验算时把 σ 与 yield strength（69）除以分项系数后的设计强度比，红线「W is geometry; yield strength is material」；二是与 moment of inertia 的分工，I 管刚度、决定 deflection（4）挠度，W 管强度、决定会不会屈服，同一根梁加大翼缘对两者都有利但敏感度不同，红线「A stiff beam is not automatically a strong one」；三是强轴弱轴与净截面，H 型钢绕强轴 x-x 与弱轴 y-y 的 W 差好几倍，侧向支撑不足时还要按 buckling（57）折减；螺栓孔削弱后的净截面模量要单独复核，接 high-strength bolt（64）与 slip-critical connection（104），红线「Always check the axis you are actually bending about」；四是选截面与代换，按最大弯矩查型钢表选 W 不小于需求值的最轻截面，同时验 shear（15）、deflection（4）与局部稳定；海外常见的 UB/UC（英标）、W/S 型（美标）、IPE/HEA（欧标）、H 型（国标）截面系列不能按梁高直接互换，等价代换要按 steel grade（84）与 mill certificate（67）书面批准并走 change control（86），红线「A 400 mm beam is not a 400 mm beam in every code」；五是薄壁与冷弯情形，cold-formed steel（96）与 steel grating（105）要用 effective width 后的有效截面模量，不能拿毛截面算，红线「Thin sections lose width before they lose steel」。往期连线：load combination（68）、wind load（103）、yield strength（69）、buckling（57）、deflection（4）、steel grade（84）、mill certificate（67）、cold-formed steel（96）、cutting list（80）、shop drawing（21）。",
+      "collocation": "section modulus / elastic section modulus / plastic section modulus / W = I / y / section modulus about the major axis / net section modulus / effective section modulus（截面模量/弹性截面模量/塑性截面模量/惯性矩除以最外缘距离/绕强轴截面模量/净截面模量/有效截面模量）、bending moment / bending stress / design strength / yield strength / moment of inertia / radius of gyration / neutral axis（弯矩/弯曲应力/设计强度/屈服强度/截面惯性矩/回转半径/中性轴，第 69、57 期）、deflection / stiffness / serviceability / camber / buckling / lateral restraint / shear（挠度/刚度/正常使用极限/预起拱/屈曲/侧向约束/剪力，第 4、18、57、15 期）、load combination / dead load / live load / wind load / load case / span（荷载组合/恒载/活载/风荷载/工况/跨度，第 68、28、66、103、8 期）、steel section table / UB / UC / W-shape / IPE / H-section / steel grade / mill certificate / cutting list / shop drawing（型钢表/英标工字钢/英标H柱/美标W型/欧标工字钢/国标H型钢/钢号/材质证明书/下料清单/加工图，第 84、67、80、21 期）",
+      "examples": [
+        {
+          "en": "Do not pick the beam by depth — give me the design bending moment, the required section modulus about the major axis, and the deflection check before you release the cutting list.",
+          "zh": "别按梁高挑型钢：下料清单放行前，把设计弯矩、绕强轴所需截面模量和挠度验算一起给我。",
+          "audio": "audio/ex/section-modulus-1.mp3"
+        }
+      ],
+      "mnemonic": "section（截面）＋ modulus（模量、系数）＝「把截面形状和尺寸折算成一个能直接除以弯矩的数」。一句把红线钉住：「Loads give you the moment; the section modulus tells you whether the steel can take it.」再记三件事：W 是几何量、yield strength（69）是材料量，别混；I 管挠度、W 管应力，刚度够不等于强度够；查型钢表时要说清绕哪根轴、是不是净截面或有效截面。正好接第 68 期 load combination（68）与第 69 期 yield strength（69），给钢结构链补上「从荷载到选截面」的那一步。串本期：「The section modulus decides whether the beam can take the moment, the transmittal decides which revision reached whom, the bonded zone decides when the duty is actually owed, the visit debrief decides whether a visit becomes a lead, and the year-end review decides what the year is allowed to teach us.」",
+      "issue": 106,
+      "date": "2026-12-31",
+      "theme": "",
+      "gloss": "截面模量/截面抵抗矩",
+      "category": "钢结构",
+      "audio": "audio/section-modulus.mp3"
+    },
+    {
+      "word": "transmittal",
+      "phonetic": "/trænzˈmɪtl/",
+      "meaning": "随图纸、技术文件、样品或单据一并发出、逐项列明文件号、版次、份数、发送事由、收件人与要求回复日期的书面凭据，中文「传送单、发文单、发图单、交单函、文件传送函」，工程与外贸里常写 transmittal letter、document transmittal、drawing transmittal，动词 transmit、名词 transmission，与 drawing register（图纸台账）、title block（94）、revision（79）、construction documents（98）、sign-off（102）配套。红线口诀：「A drawing without a transmittal is just a file.」另一条更贴责任：「The transmittal is the receipt for a decision.」为什么设计文档线要补这一环：往期已有 title block（94）、revision（79）、drawing register 与 transmittal 在搭配里出现、construction documents（98）、shop drawing（21）、coordination drawing（102）、change control（86）、sign-off（102）、approval workflow（104）、decision log（89）、baseline（99），把「图怎么编号、怎么升版、怎么审批、怎么冻结」铺满，缺的正是「哪一版、在哪一天、发给了谁」这条可追溯的发送记录——海外项目里业主、监理、当地设计院、加工厂同时收图，若只靠邮件附件，半年后争议「现场按的是 Rev. B 还是 Rev. C」时谁也拿不出证据。五个实操点：一是定义与辨别，transmittal 是「单次发送的凭据」，drawing register 是「累计所有版次与发送记录的台账」，title block（94）是「图内那一栏元数据」，三者层级不同，红线「The register is the history; the transmittal is the event」；二是必填字段，项目编号、发件与收件单位、传送单编号与日期、逐行文件号／图名／revision（79）／份数／介质、发送事由（for approval / for information / for construction / for review）、要求回复日期与签署栏，缺一项就追溯不动，红线「No revision number, no transmittal」；三是状态口径，FOR APPROVAL 与 FOR CONSTRUCTION 是最容易混的两种，只有书面 sign-off（102）与批准版 status 才能用于下料与现场施工，收到新版本要同时声明旧版作废，红线「Never build from a superseded revision」；四是流程衔接，发图前走 approval workflow（104）与 sign-off（102），发出后登记进 drawing register 与 decision log（89），收件方回执与审阅意见进 change control（86）并触发 revision（79）升版，IFC 版与 baseline（99）同日冻结，红线「A comment is not a change until it goes through change control」；五是外贸与海外语境，交单函也用于把 commercial invoice（64）、packing list（12）、bill of lading（9）、certificate of origin（26）等单据成组递给银行或客户，同样逐份列版本号与份数，与 LC amendment（103）后的补单、discrepancy（67）核对直接相关，红线「Under an L/C, the transmittal is part of the presentation」。往期连线：title block（94）、revision（79）、construction documents（98）、shop drawing（21）、coordination drawing（102）、change control（86）、sign-off（102）、approval workflow（104）、decision log（89）、baseline（99）。",
+      "collocation": "transmittal / transmittal letter / drawing transmittal / document transmittal / transmittal number / transmittal date / issue slip / dispatch note（传送单/传送函/发图单/文件传送单/传送单编号/发送日期/发文单/发运通知）、drawing register / document register / drawing number / revision / status / superseded / for approval / for information / for construction / IFC（图纸台账/文件台账/图号/版次/状态/已作废/供审批/供参考/供施工/施工版，第 94、79、98 期）、sign-off / approval workflow / change control / variation order / decision log / action item / baseline（签字放行/审批流程/变更控制/变更令/决策日志/行动项/基准，第 102、104、86、42、89、51、99 期）、title block / construction documents / shop drawing / coordination drawing / specification / method statement / clipping list / cutting list（图签/施工图文件/加工图/综合协调图/技术规范/施工方案/下料清单，第 94、98、21、102、10、65、80 期）、acknowledgement of receipt / return comments / review period / document controller / commercial invoice / packing list / bill of lading / letter of credit（回执/审阅意见回传/审阅期/文控员/商业发票/装箱单/提单/信用证，第 64、12、9、8 期）",
+      "examples": [
+        {
+          "en": "Send the Rev. C set with a signed transmittal listing every drawing number and status, and mark Rev. B superseded — the register is the history, but the transmittal is the receipt for what we issued today.",
+          "zh": "Rev. C 这套图要附一份签署的传送单，逐张列明图号与状态，并注明 Rev. B 作废：台账记录的是历史，而传送单是今天发了什么的收据。",
+          "audio": "audio/ex/transmittal-1.mp3"
+        }
+      ],
+      "mnemonic": "transmit（传送、递交）＋ -al（名词后缀）＝「把『发了什么』一次记清的那张单子」。一句把红线钉住：「A drawing without a transmittal is just a file.」再记三件事：它是单次事件，drawing register 是累计台账，title block（94）是图内元数据；逐行必须写图号、revision（79）、份数与状态，FOR CONSTRUCTION 才有资格进车间；收件回执和意见要走 change control（86）才算变更。正好接第 94 期 title block（94）与第 102 期 sign-off（102），把往期搭配里闪过的这个词升成正式一环。串本期：「The section modulus decides whether the beam can take the moment, the transmittal decides which revision reached whom, the bonded zone decides when the duty is actually owed, the visit debrief decides whether a visit becomes a lead, and the year-end review decides what the year is allowed to teach us.」",
+      "issue": 106,
+      "date": "2026-12-31",
+      "theme": "",
+      "gloss": "传送单/发文单/交单函",
+      "category": "建筑设计",
+      "audio": "audio/transmittal.mp3"
+    },
+    {
+      "word": "bonded zone",
+      "phonetic": "/ˈbɒndɪd zəʊn/",
+      "meaning": "经海关批准设立、由海关实施特殊监管的特定区域或场所，货物运入后暂不缴纳进口关税与进口环节税、暂不办结正式进口手续，可在区内仓储、分拨、加工、拼箱或转口，待实际进入国内市场时才报关缴税，复出口则不再征收，中文「保税区、保税监管区域、保税区域、海关特殊监管区域」，常见 bonded warehouse（保税仓库）、bonded area、free trade zone（自由贸易区，口径更宽）、export processing zone（出口加工区）、bonded logistics park（保税物流园区），形容词 bonded 意为「由海关担保封存、税款暂缓」。红线口诀：「Goods in a bonded zone have not entered the country yet.」另一条更实用：「Bonded is a status, not a place to hide cargo.」为什么外贸线要补这一环：往期已有 customs clearance（7）、customs declaration（97）、export licence（99）、HS code（22）、tariff（24）、duty drawback（已学）、consolidation（33）、FCL（38）、LCL（37）、CFS（37）、landed cost（96）、DDP（94）、DAP（56）、customs broker（82）、fumigation certificate（102），把「报关、税则、拼箱、术语、放行单据」铺齐，缺的正是「货已经到港但还没算进口」的那段中间状态——钢结构出口常把构件先入保税仓做分拨与拼箱，再按项目批次报关；把它当成「已进口」或「已出口」，landed cost（96）与税款测算会全盘算错。五个实操点：一是定义与辨别，bonded zone 是「海关监管下的暂缓纳税状态」，free trade zone 侧重贸易与投资便利化政策，customs clearance（7）是「办结申报缴税放行」的动作，duty drawback 是「进口料件加工复出口后退还已缴税款」，红线「Bonded defers the duty; drawback returns it」；二是能做什么与不能做什么，区内可保税仓储、分拣、贴标、拼箱 consolidation（33）、简单加工与转口，未办结进口手续不得在境内自由销售或使用，货物始终受海关账册与库存核查约束，红线「You may store it, not sell it」；三是单据与口径，入区出区都要报关或备案，账册、库存与 customs declaration（97）逐票对应，HS code（22）、原产地 certificate of origin（26）、packing list（12）件重一致，转口与复出口的提单 bill of lading（9）和 manifest（73）口径要对齐，红线「Every pallet in the zone must reconcile with the customs books」；四是成本与术语，保税不等于免税，仓储费、堆存与资金占用仍计入 landed cost（96）；Incoterms 下若采用 DDP（94），卖方须完成进口清关并缴税，货在保税区时尚未达成 DDP 交货点，采用 DAP（56）则买方自行清关，红线「A bonded warehouse is not a delivered destination」；五是海外语境，各国有保税仓、自由港、免税区等不同名称与最长存储期，涉及 export licence（99）、anti-dumping duty（81）与配额的货物即使入区也不豁免许可证要求，投标报价前要用 clarification（7）向当地 customs broker（82）问清监管口径与滞期风险，接 demurrage（30）、detention（34）。往期连线：customs clearance（7）、customs declaration（97）、export licence（99）、HS code（22）、tariff（24）、consolidation（33）、FCL（38）、LCL（37）、CFS（37）、landed cost（96）、DDP（94）、DAP（56）、customs broker（82）、duty drawback、bill of lading（9）。",
+      "collocation": "bonded zone / bonded area / bonded warehouse / bonded logistics park / free trade zone / export processing zone / customs supervised area / bonded status（保税区/保税区域/保税仓库/保税物流园区/自由贸易区/出口加工区/海关监管区域/保税状态）、customs bond / duty deferment / suspended duty / customs declaration / customs clearance / HS code / tariff / anti-dumping duty（海关担保/税款暂缓/暂缓缴纳关税/报关单/清关/海关编码/关税/反倾销税，第 97、7、22、24、81 期）、bonded storage / inventory ledger / stock reconciliation / re-export / transshipment / consolidation / stuffing / CFS（保税仓储/库存账册/库存核对/复出口/转运/拼箱/装柜/集装箱货运站，第 32、33、37 期）、duty drawback / export licence / certificate of origin / packing list / bill of lading / manifest / shipping mark（关税退税/出口许可证/原产地证/装箱单/提单/舱单/唛头，第 99、26、12、9、73、57 期）、landed cost / DDP / DAP / customs broker / demurrage / detention / free storage period（落地成本/完税后交货/目的地交货/报关行/滞期费/滞箱费/免费堆存期，第 96、94、56、82、30、34 期）",
+      "examples": [
+        {
+          "en": "Keep the first two shipments in the bonded zone for consolidation — the duty is only owed when they clear into the country, so do not price them as delivered under DDP yet.",
+          "zh": "前两批货先放保税区做拼箱：只有报关进入国内市场时才产生关税，别现在就按 DDP 完税交货口径报价。",
+          "audio": "audio/ex/bonded-zone-1.mp3"
+        }
+      ],
+      "mnemonic": "bond（担保、封存）＋ -ed ＋ zone（区域）＝「向海关担保、税款先挂着的那块地」。一句把红线钉住：「Goods in a bonded zone have not entered the country yet.」再记三件事：保税是「暂缓缴税」，不是免税，duty drawback 是「先缴后退」，方向正好相反；区内可存可分拨不可自由销售，账册要与 customs declaration（97）逐票对得上；DDP（94）的交货点在清关之后，货还躺在保税仓时不能算已交付。正好接第 96 期 landed cost（96）与第 94 期 DDP（94），给外贸链补上「到港与清关之间那段状态」。串本期：「The section modulus decides whether the beam can take the moment, the transmittal decides which revision reached whom, the bonded zone decides when the duty is actually owed, the visit debrief decides whether a visit becomes a lead, and the year-end review decides what the year is allowed to teach us.」",
+      "issue": 106,
+      "date": "2026-12-31",
+      "theme": "",
+      "gloss": "保税区/保税监管区域",
+      "category": "外贸",
+      "audio": "audio/bonded-zone.mp3"
+    },
+    {
+      "word": "visit debrief",
+      "phonetic": "/ˈvɪzɪt ˌdiːˈbriːf/",
+      "meaning": "客户、代表团、验厂团队或展会访客离场后，接待方在短时间内召集销售、技术、方案与接待人员，逐条核对来访目标是否达成、对方真实关注点、承诺过什么、谁负责跟进与何时反馈，并落到书面记录的内部会议或纪要，中文「来访复盘会、接待复盘、访后总结会、客户来访小结」，也写 debrief / debriefing / post-visit review / visit wrap-up，动词 debrief sb on sth，与 follow-up（5）、thank-you note（77）、action item（51）、decision log（89）、CRM 线索登记配套。红线口诀：「A visit is not over until the debrief is written.」另一条更扎心：「The best intelligence from a visit leaves with the delegation unless you write it down that day.」为什么客户接待线要补这一环：往期已有 itinerary（1）、agenda（4）、protocol（16）、reception（14）、meet and greet（72）、factory tour（53）、site visit（8）、cultural briefing（98）、receiving line（105）、group photo（99）、booth（104）、check-out（102）、farewell、thank-you note（77）、follow-up（5），把「从接机到送机的动线」铺到最后一米，缺的正是「客人走了以后内部那半小时」——海外业主代表团来访时，技术负责人在车间随口问的焊缝标准、采购在茶歇提的付款条件，往往比正式会议纪要更接近真实决策，不当天记下来，第二天就散在各人记忆里。五个实操点：一是定义与辨别，visit debrief 是「对外来访的信息回收」，project closeout（100）是「对项目交付的收尾销项」，lessons learned 是「可复用条目沉淀」，year-end review 是「对整年工作的回顾」，四者颗粒度不同，红线「A debrief collects facts; a review judges them」；二是时机与参与人，离场当天或次日上午开，控制在 30 到 45 分钟，主持人、陪同人、翻译 interpreter（58）、技术对接人与销售必须到场，缺席者书面补交，红线「Do it while the small talk is still fresh」；三是必答清单，原定目标与 agenda（4）逐项打勾、对方关键人与决策链、明确提出的与暗示的需求、报价与技术口径的疑问、承诺过的事项（谁、什么、何时）、下一步跟进动作与 owner，红线「Every promise made at the factory gate needs an owner」；四是成果与留痕，形成一页纸纪要：线索与商机分级进 CRM、逐条 action item（51）带 owner 与日期、技术澄清进 clarification（7）、口径变化进 decision log（89）、24 小时内发 thank-you note（77）并附 follow-up（5）时间表，红线「A debrief without owners is just a pleasant chat」；五是海外语境，跨时区团队按 time zone（103）排异步书面补充，涉及 cultural briefing（98）里的禁忌与误会要如实记录以免下次重复，代表团成员姓名职务按 guest list（87）核对后再录入系统，红线「Write the names correctly or lose the thread」。往期连线：itinerary（1）、agenda（4）、factory tour（53）、site visit（8）、cultural briefing（98）、receiving line（105）、check-out（102）、thank-you note（77）、follow-up（5）、action item（51）、decision log（89）、clarification（7）、time zone（103）、guest list（87）、interpreter（58）。",
+      "collocation": "visit debrief / debriefing / post-visit review / visit wrap-up / debrief the team / debrief note / debrief meeting / after-action review（来访复盘/复盘会/访后回顾/来访小结/向团队了解情况/复盘纪要/复盘会议/行动后复盘）、agenda / objective / key takeaway / decision maker / buying signal / requirement / concern / objection / open question（议程/目标/关键收获/决策人/购买信号/需求/顾虑/异议/待澄清问题，第 4、7 期）、action item / owner / due date / follow-up / status update / decision log / clarification（行动项/责任人/截止日/跟进/状态更新/决策日志/澄清，第 51、5、88、89、7 期）、thank-you note / CRM / lead qualification / quotation / proforma invoice / sales pipeline（感谢信/客户关系管理/线索分级/报价/形式发票/销售漏斗，第 77、1、4 期）、guest list / delegation / interpreter / cultural briefing / time zone / escalation / point of contact（来宾名单/代表团/翻译/跨文化简报/时区/升级上报/对接人，第 87、29、58、98、103、35、85 期）",
+      "examples": [
+        {
+          "en": "Hold the visit debrief this afternoon while the details are fresh — every promise made on the factory tour needs an owner and a date before we send the thank-you note.",
+          "zh": "今天下午趁细节还新鲜就把来访复盘会开了：验厂路上答应过的每件事，都要在发感谢信前定下责任人和日期。",
+          "audio": "audio/ex/visit-debrief-1.mp3"
+        }
+      ],
+      "mnemonic": "de-（去除、彻底）＋ brief（简报）＝「把大家脑子里的现场信息『卸』下来变成简报」，军队里原指任务归来后的汇报。一句把红线钉住：「A visit is not over until the debrief is written.」再记三件事：它收的是事实与线索，year-end review 评判的是一年的成绩，两者颗粒度不同；离场当天开、陪同人与翻译必须到场，晚一天细节就散了；产出必须是一页纸纪要加带 owner 与日期的 action item（51），再接 24 小时内的 thank-you note（77）与 follow-up（5）。正好接第 105 期 receiving line（105）与第 102 期 check-out（102），把接待动线补到「客人走后」。串本期：「The section modulus decides whether the beam can take the moment, the transmittal decides which revision reached whom, the bonded zone decides when the duty is actually owed, the visit debrief decides whether a visit becomes a lead, and the year-end review decides what the year is allowed to teach us.」",
+      "issue": 106,
+      "date": "2026-12-31",
+      "theme": "",
+      "gloss": "来访复盘会/接待复盘",
+      "category": "客户接待",
+      "audio": "audio/visit-debrief.mp3"
+    },
+    {
+      "word": "year-end review",
+      "phonetic": "/ˌjɪər end rɪˈvjuː/",
+      "meaning": "在日历年末对个人、团队或项目一整年的目标达成、关键数据、偏差原因与来年计划做一次系统回顾并形成书面结论的管理动作，中文「年终复盘、年度总结、年终考评、年度回顾」，常见 annual review、year-end appraisal、performance review、annual retrospective、year-in-review（偏回顾性报告），与 appraisal（25）、KPI（56）、baseline（99）、lessons learned、project closeout（100）、status update（88）配套。红线口诀：「A year-end review is about the work, not the person.」另一条更实际：「If it is not measured against a baseline, it is a story.」为什么职场线要补这一环：往期已有 appraisal（25）、KPI（56）、feedback（27）、mentorship（49）、one-on-one（50）、status update（88）、decision log（89）、lessons learned、project closeout（100）、baseline（99）、Gantt chart（98）、notice period（105）、offboarding（82），把「日常反馈、绩效面谈、项目收尾、进度基准」铺满，缺的正是「站在 12 月 31 日把一整年拢成一份可对照的账」——海外项目组常年跨时区并行多个报价与深化任务，没有年度口径的复盘，个人说不清成长、团队说不清哪类项目赚钱，来年预算和 headcount（44）只能拍脑袋。五个实操点：一是定义与辨别，year-end review 是「对一年工作与结果的系统回顾」，appraisal（25）是「对个人的绩效评定与等级」，lessons learned 是「可复用条目」，project closeout（100）是「单个项目的收尾」，红线「Closeout ends a project; the review ends a year」；二是输入与证据，对照年初目标与 baseline（99）、KPI（56）实际值、Gantt chart（98）里程碑达成率、报价命中率与 gross margin（45）、decision log（89）里的关键决定、status update（88）与 lessons learned 条目，用数据说话而不是靠印象，红线「Bring numbers, not adjectives」；三是结构与诚实归因，按「目标—结果—偏差—原因—可复用做法—来年目标」逐项写，区分外部因素（exchange rate（54）、force majeure（18）、steel price）与内部因素（capacity planning、审批链 approval workflow（104）），红线「Name the cause without naming a culprit」；四是产出与闭环，形成一页结论：来年目标与 KPI（56）、需要补的能力与培训、流程改动写进 standard operating procedure（87）与 change control（86）、未闭环事项转成带 owner 与日期的 action item（51），并与 appraisal（25）、薪酬或晋升谈话分开安排，红线「A review that changes nothing is a report」；五是海外语境，跨国团队按 time zone（103）安排异步书面输入，注意各地财年与日历年的口径差异、当地劳动法对绩效文书与留档的要求，述职材料与 portfolio（作品集）同步更新，红线「Align the calendar before you compare the numbers」。往期连线：appraisal（25）、KPI（56）、feedback（27）、mentorship（49）、one-on-one（50）、status update（88）、decision log（89）、lessons learned、project closeout（100）、baseline（99）、Gantt chart（98）、standard operating procedure（87）、change control（86）、action item（51）、time zone（103）。",
+      "collocation": "year-end review / annual review / year-end appraisal / performance review / annual retrospective / year-in-review / self-assessment / review cycle（年终复盘/年度回顾/年终考评/绩效评估/年度回顾会/年度回顾报告/自评/复盘周期）、KPI / target / baseline / milestone / achievement rate / gross margin / quotation hit rate / headcount（关键绩效指标/目标/基准/里程碑/达成率/毛利率/报价命中率/人员编制，第 56、99、113、45、44 期）、deviation / root cause / external factor / force majeure / exchange rate / lessons learned / best practice（偏差/根因/外部因素/不可抗力/汇率/经验教训/最佳实践，第 54、18 期）、action item / owner / due date / status update / decision log / change control / standard operating procedure（行动项/责任人/截止日/状态更新/决策日志/变更控制/标准作业程序，第 51、88、89、86、87 期）、appraisal / feedback / one-on-one / mentorship / succession plan / capacity planning / time zone / asynchronous input（绩效评估/反馈/一对一/导师制/继任计划/产能规划/时区/异步输入，第 25、27、50、49、46、103 期）",
+      "examples": [
+        {
+          "en": "Bring the baseline and the KPI numbers to the year-end review — we will name the causes, agree next year's targets, and turn every open point into an action item with an owner.",
+          "zh": "年终复盘请把年初基准和 KPI 实际值带来：我们只归因、不追责，商定明年目标，把每个未闭环点变成带责任人的行动项。",
+          "audio": "audio/ex/year-end-review-1.mp3"
+        }
+      ],
+      "mnemonic": "year-end（年末）＋ review（复核、回顾）＝「站在 12 月 31 日把一年拢成一份可对照的账」。一句把红线钉住：「A year-end review is about the work, not the person.」再记三件事：它评的是一年的工作，appraisal（25）评的是个人等级，project closeout（100）收的是单个项目，别混；对照年初 baseline（99）与 KPI（56）拿数据说话，归因对事不对人；结论必须落到带 owner 与日期的 action item（51）与流程改动，否则只是一份报告。正好接第 99 期 baseline（99）与第 100 期 project closeout（100），给职场链补上「一年怎么收口」，也为 2026 年这 106 期、530 词收个尾。串本期：「The section modulus decides whether the beam can take the moment, the transmittal decides which revision reached whom, the bonded zone decides when the duty is actually owed, the visit debrief decides whether a visit becomes a lead, and the year-end review decides what the year is allowed to teach us.」",
+      "issue": 106,
+      "date": "2026-12-31",
+      "theme": "",
+      "gloss": "年终复盘/年度总结与考评",
+      "category": "职场",
+      "audio": "audio/year-end-review.mp3"
     }
   ]
 }

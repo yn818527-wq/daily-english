@@ -2099,5 +2099,25 @@
   "notice period": {
     "gloss": "提前通知期/离职通知期",
     "category": "职场"
+  },
+  "section modulus": {
+    "gloss": "截面模量/截面抵抗矩",
+    "category": "钢结构"
+  },
+  "transmittal": {
+    "gloss": "传送单/发文单/交单函",
+    "category": "建筑设计"
+  },
+  "bonded zone": {
+    "gloss": "保税区/保税监管区域",
+    "category": "外贸"
+  },
+  "visit debrief": {
+    "gloss": "来访复盘会/接待复盘",
+    "category": "客户接待"
+  },
+  "year-end review": {
+    "gloss": "年终复盘/年度总结与考评",
+    "category": "职场"
   }
 }
