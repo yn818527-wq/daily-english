@@ -2119,5 +2119,25 @@
   "year-end review": {
     "gloss": "年终复盘/年度总结与考评",
     "category": "职场"
+  },
+  "edge distance": {
+    "gloss": "边距/端距（孔中心至板边）",
+    "category": "钢结构"
+  },
+  "building code": {
+    "gloss": "建筑规范/建筑法规",
+    "category": "建筑设计"
+  },
+  "quotation validity": {
+    "gloss": "报价有效期/报价有效期限",
+    "category": "外贸"
+  },
+  "room setup": {
+    "gloss": "会场布置/会议室摆台形式",
+    "category": "客户接待"
+  },
+  "annual leave": {
+    "gloss": "年假/年度带薪休假",
+    "category": "职场"
   }
 }

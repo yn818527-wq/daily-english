@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31",
-  "total": 530,
+  "updated": "2027-01-01",
+  "total": 535,
   "words": [
     {
       "word": "truss",
@@ -10701,6 +10701,106 @@
       "gloss": "年终复盘/年度总结与考评",
       "category": "职场",
       "audio": "audio/year-end-review.mp3"
+    },
+    {
+      "word": "edge distance",
+      "phonetic": "/edʒ ˈdɪstəns/",
+      "meaning": "钢结构螺栓连接与预埋件设计里，从螺栓孔（或锚栓）中心到板件、型钢或混凝土构件边缘的距离，中文「边距、端距、边缘距离、孔边距」，沿受力方向的常专称 end distance（端距），垂直受力方向的称 edge distance（边距），图纸上常写 e、e1、e2，与 bolt pitch（孔距/间距）、gauge（排距）、embedment depth（埋深）配套，规范口径一般从孔中心起算并按孔径 d0 的倍数给出最小值。红线口诀：「A bolt is only as good as the steel around it.」另一条更贴验收：「Tear-out is not a bolt failure; it is an edge distance failure.」为什么钢结构线要补这一环：往期已有 anchor bolt（6）、base plate（22）、high-strength bolt（64）、slip-critical connection（104）、torque（13）、cleat（76）、shear stud（65）、embedded part（90）、fit-up（95）、shop drawing（21）、cutting list（80）、tolerance（1）、welding procedure specification（87），把「螺栓怎么选、怎么拧、怎么验摩擦面」铺得很满，缺的正是「孔离板边到底多远」这个下料前最基础的几何量——embedded part（90）的常用搭配里已经出现过 edge distance 却没升为词条。海外项目按 EN 1993-1-8 或 AISC 360 出图，边距不足时最轻的整改是加宽连接板，最重的是现场返厂重做 galvanize（2）镀层，整张 cutting list（80）跟着改。五个实操点：一是定义与分工，edge distance 垂直于受力方向、end distance 沿受力方向，两者最小限值不同；pitch 是沿受力方向的孔间距，gauge 是横向排距，红线「Measure from the hole centre, not the hole edge」；二是失效模式，边距太小会发生板件 tear-out（撕裂）或 block shear（块状拉剪破坏），混凝土里则是 concrete breakout（锥体破坏），与螺栓本身的剪切、承压验算是并列的不同项，红线「More bolts will not fix a short edge distance」；三是上下限，除最小边距还要控制最大边距，防止板边翘曲与缝隙积水引发 corrosion（13），规范按轧制边/切割边、受力方向分别给值，红线「A maximum edge distance is also a rule」；四是出图与加工，边距、孔径、pitch、gauge 一起写进 shop drawing（21）与 cutting list（80），数控钻孔或等离子切割后按 tolerance（1）抽检，现场严禁气割扩孔或 forced fit-up（95），改孔必须走 change control（86）与 sign-off（102），红线「Never torch a hole bigger on site」；五是预埋与混凝土语境，embedded part（90）与 anchor bolt（6）的边距受保护层 cover、rebar（24）拥挤与锥体破坏控制，要与埋深、间距一起复核，接 grout（16）、shim（19），红线「In concrete, the edge belongs to the cover, not just the plate」。往期连线：anchor bolt（6）、base plate（22）、high-strength bolt（64）、slip-critical connection（104）、torque（13）、cleat（76）、embedded part（90）、fit-up（95）、shop drawing（21）、cutting list（80）、tolerance（1）、galvanize（2）。",
+      "collocation": "edge distance / end distance / minimum edge distance / maximum edge distance / from the hole centre / edge clearance（边距/端距/最小边距/最大边距/自孔中心起算/边缘净距）、bolt pitch / gauge / bolt spacing / hole diameter / standard hole / oversized hole / slotted hole（螺栓间距/排距/孔距/孔径/标准孔/大圆孔/长圆孔）、tear-out / block shear / bearing / shear / tension / concrete breakout / pull-out（撕裂破坏/块状拉剪/承压/剪切/拉伸/混凝土锥体破坏/拔出，第 64、90 期）、anchor bolt / base plate / cleat / embedded part / cover / rebar / grout / shim（地脚螺栓/柱底板/檩托板/预埋件/保护层/钢筋/灌浆/垫片，第 6、22、76、90、24、16、19 期）、shop drawing / cutting list / tolerance / change control / sign-off / fit-up / galvanize / corrosion（加工图/下料清单/公差/变更控制/签字放行/组对/镀锌/腐蚀，第 21、80、1、86、102、95、2、13 期）",
+      "examples": [
+        {
+          "en": "Check the minimum edge distance on every cleat before you release the cutting list — if the plate tears out, more bolts and more torque will not save the connection.",
+          "zh": "下料清单放行前逐块檩托板复核最小边距：一旦板件被撕裂，加螺栓、加扭矩都救不了这个节点。",
+          "audio": "audio/ex/edge-distance-1.mp3"
+        }
+      ],
+      "mnemonic": "edge（边缘）＋ distance（距离）＝「孔中心到板边那一段」，图纸上常写 e。一句把红线钉住：「A bolt is only as good as the steel around it.」再记三件事：从孔中心量，端距沿受力方向、边距垂直受力方向，两者限值不同；边距不足是板件 tear-out，不是螺栓坏了，加螺栓没用；它与孔径、pitch、gauge 一起写进 shop drawing（21），现场不许气割扩孔。正好接第 90 期 embedded part（90）与第 104 期 slip-critical connection（104），给螺栓连接链补上「钻孔之前先定边界」那一步。串本期：「The edge distance decides whether the bolt ever gets to carry load, the building code decides what may be drawn at all, the quotation validity decides how long the price is ours to hold, the room setup decides how the first meeting reads, and the annual leave decides who is actually at the desk when it all starts.」",
+      "issue": 107,
+      "date": "2027-01-01",
+      "theme": "",
+      "gloss": "边距/端距（孔中心至板边）",
+      "category": "钢结构",
+      "audio": "audio/edge-distance.mp3"
+    },
+    {
+      "word": "building code",
+      "phonetic": "/ˈbɪldɪŋ kəʊd/",
+      "meaning": "由政府或授权机构颁布、对建筑的结构安全、防火、疏散、无障碍、节能与卫生等作出强制性规定的法规体系及其条文，中文「建筑规范、建筑法规、营建法规」，英式常说 building regulations，美式以 IBC（International Building Code）为范本，欧标体系以 Eurocode 加各国 national annex 落地，条文常通过引用 standard（如 AISC 360、EN 1993、AS/NZS）给出具体算法，中文也泛称「规范、法规、强制性标准」，形容词 code-compliant，动词 comply with / meet the code。红线口诀：「The code is not a suggestion; it is the brief you did not write.」另一条更贴方案：「Compliance is the floor, not the design.」为什么设计线要补这一环：往期已有 design brief（84）、feasibility study（104）、site analysis（99）、schematic design（96）、design development（97）、construction documents（98）、floor area ratio（89）、site coverage（91）、setback（35）、fire rating（27）、fire compartment（105）、egress（69）、accessibility（82）、universal design（95）、approval workflow（104）、coordination drawing（102），把设计流程与各项指标铺满，缺的正是「这些指标从哪来」的源头——balustrade（73）、floor area ratio（89）、universal design（95）、fire compartment（105）的词义里都提过 building code 却没立词条。海外项目最贵的返工往往不是算错，而是把国内规范习惯带进另一套规范体系，等到报建阶段才发现疏散宽度或耐火做法不合规。五个实操点：一是定义与层级，code 是强制性法规，standard 是被它引用的技术标准，specification（10）是项目合同文件，三者效力不同，红线「The code is law; the standard is the method; the specification is the promise」；二是版本与属地，按项目所在地、合同签署时的 adopted edition 加 local amendments 执行，地方修订常比国家范本更严，投标阶段用 clarification（7）向业主确认适用版本与 authority having jurisdiction（审批主管部门），红线「Always name the edition and the jurisdiction」；三是量化输出，把条文翻成能画进图的数：FAR（89）/site coverage（91）/setback（35）、fire compartment（105）面积与 fire rating（27）、egress（69）疏散宽度与距离、accessibility（82）/universal design（95）、wind load（103）/load combination（68）、steel grade（84）与 fireproofing（72），汇成一页 code compliance matrix 挂进 design brief（84），红线「A code review is a table of numbers, not a paragraph」；四是审批与放行，合规是报建与 construction documents（98）送审的门槛，配合 approval workflow（104）、sign-off（102）、building permit 与 ITP（49）验收检查，IFC 冻结后任何改动走 change control（86），红线「No permit, no mobilisation」呼应 mobilization（77）；五是跨体系与海外语境，等价钢号按 mill certificate（67）与 steel grade（84）书面批准，不同体系的荷载组合、抗震构造与防火做法不能按经验互换，请当地设计院或 code consultant 做 code review 并留 decision log（89），红线「Equivalent is a documented decision, not an opinion」。往期连线：design brief（84）、feasibility study（104）、site analysis（99）、schematic design（96）、design development（97）、construction documents（98）、floor area ratio（89）、site coverage（91）、setback（35）、fire compartment（105）、egress（69）、universal design（95）、approval workflow（104）、change control（86）。",
+      "collocation": "building code / building regulations / IBC / Eurocode / national annex / local amendment / adopted edition / code compliance / code review（建筑规范/建筑条例/国际建筑规范/欧洲规范/国家附录/地方修订/采用版本/合规性/规范审查）、authority having jurisdiction / building permit / plan check / approval workflow / sign-off / inspection / occupancy permit（审批主管部门/施工许可/图纸审查/审批流程/签字放行/验收检查/使用许可，第 104、102 期）、floor area ratio / site coverage / setback / fire rating / fire compartment / egress / accessibility / universal design（容积率/建筑密度/退线/耐火等级/防火分区/疏散/无障碍/通用设计，第 89、91、35、27、105、69、82、95 期）、design brief / feasibility study / site analysis / schematic design / design development / construction documents / change control（设计任务书/可行性研究/场地分析/方案设计/扩初设计/施工图文件/变更控制，第 84、104、99、96、97、98、86 期）、compliance matrix / code consultant / local architect / clarification / decision log / steel grade / mill certificate / load combination（合规对照表/规范顾问/当地设计院/澄清/决策日志/钢号/材质证明/荷载组合，第 84、67、68 期）",
+      "examples": [
+        {
+          "en": "Before we start the schematic design, put every building code limit into a compliance matrix — FAR, setback, fire compartment and egress numbers, with the adopted edition named.",
+          "zh": "方案设计启动前，把建筑规范的每条限值列成合规对照表：容积率、退线、防火分区与疏散数值，并写明采用的规范版本。",
+          "audio": "audio/ex/building-code-1.mp3"
+        }
+      ],
+      "mnemonic": "building（建筑）＋ code（法典、规范）＝「那本你没写、却必须遵守的任务书」。一句把红线钉住：「The code is not a suggestion; it is the brief you did not write.」再记三件事：code 是法规、standard 是方法、specification（10）是合同承诺，三者别混；必须写明版本与属地，地方修订常更严；把条文翻成一页带数字的 compliance matrix，才是从 design brief（84）到 construction documents（98）能用的东西。正好接第 104 期 feasibility study 与第 99 期 site analysis，给设计线补上「指标从哪来」。串本期：「The edge distance decides whether the bolt ever gets to carry load, the building code decides what may be drawn at all, the quotation validity decides how long the price is ours to hold, the room setup decides how the first meeting reads, and the annual leave decides who is actually at the desk when it all starts.」",
+      "issue": 107,
+      "date": "2027-01-01",
+      "theme": "",
+      "gloss": "建筑规范/建筑法规",
+      "category": "建筑设计",
+      "audio": "audio/building-code.mp3"
+    },
+    {
+      "word": "quotation validity",
+      "phonetic": "/kwəʊˈteɪʃn vəˈlɪdəti/",
+      "meaning": "报价单可被买方在既定条件与期限内无条件接受、从而成立的时段及其书面声明，中文「报价有效期、报价有效期限、报价时效」，常见表述 \"valid until 31 January 2027\"、\"valid for 30 days from the date of issue\"、\"subject to prior sale\"、\"subject to change without notice\"，动词 expire / lapse / extend the validity，名词 validity period、expiry date，与 quotation（1）、proforma invoice（4）、purchase order（76）、sales contract（98）配套。红线口诀：「A price without a validity date is an option you gave away for free.」另一条更贴风控：「A validity date protects the seller; a price adjustment clause protects the deal.」为什么外贸线要补这一环：quotation（1）的常用搭配里早有 quotation validity 却没升为词条；往期 proforma invoice（4）、counteroffer（10）、negotiation（11）、sales contract（98）、payment terms（87）、exchange rate（54）、forward contract（100）、price adjustment clause（105）、lead time（2）、clarification（7）、variation order（42）都在讲价格怎么谈、怎么锁，缺的正是「这个价到哪天为止」——开年第一周汇率、钢价、运价齐动，若报价没写有效期，客户三个月后拿着旧价来下单，差价只能自己吞。五个实操点：一是定义与表述，validity 指卖方的要约在多长时间内保持可承诺状态，写明确切截止日而非只写天数，必要时注明 subject to prior sale（以先售为准），红线「State the date, not the number of days only」；二是起算与口径，写清起算日是 issue date 还是 receipt date、截止日的 time zone（103）与营业时点、是否含节假日，接受以书面 purchase order（76）或签署 sales contract（98）为准，口头接受不算，红线「Acceptance must land in writing before the clock runs out」；三是驱动因素，期限长短取决于 exchange rate（54）、steel price、freight（5）运价与 surcharge（31）、lead time（2），波动大时给 7 到 15 天并附 price adjustment clause（105）或按 forward contract（100）锁汇，红线「A short validity is not rude; it is honest about the market」；四是到期与延期，过期报价自动失效，需重新核价并出 revision（79）版报价或书面的 extension of validity，同步更新 proforma invoice（4）、payment terms（87）、landed cost（96），避免与 commercial invoice（64）、LC amendment（103）、discrepancy（67）金额不一致，红线「An expired quotation is not a price — reissue it」；五是谈判与接待语境，展位 booth（104）与 factory tour（53）现场口头让价后必须回到书面 quotation 重发，counteroffer（10）会让有效期重新起算，答应的事项进 visit debrief（106）与 decision log（89），红线「Every concession restarts the validity clock」。往期连线：quotation（1）、proforma invoice（4）、counteroffer（10）、sales contract（98）、purchase order（76）、exchange rate（54）、forward contract（100）、price adjustment clause（105）、lead time（2）、time zone（103）、LC amendment（103）、decision log（89）、visit debrief（106）。",
+      "collocation": "quotation validity / validity period / valid until / valid for 30 days / subject to prior sale / expire / lapse / extend the validity（报价有效期/有效期限/有效期至/30 天内有效/以先售为准/到期/失效/延长有效期）、quotation / proforma invoice / counteroffer / negotiation / sales contract / purchase order / commercial invoice（报价/形式发票/还盘/谈判/销售合同/采购订单/商业发票，第 1、4、10、11、98、76、64 期）、exchange rate / forward contract / price adjustment clause / landed cost / freight / surcharge / tariff（汇率/远期合约/价格调整条款/落地成本/运费/附加费/关税，第 54、100、105、96、5、31、24 期）、lead time / payment terms / letter of credit / LC amendment / discrepancy / variation order（交货期/付款条件/信用证/信用证改证/不符点/变更令，第 2、87、8、103、67、42 期）、issue date / expiry date / time zone / clarification / revision / decision log / visit debrief（签发日/截止日/时区/澄清/版次/决策日志/来访复盘，第 103、7、79、89、106 期）",
+      "examples": [
+        {
+          "en": "Set the quotation validity at fifteen days and name the expiry date — the steel price and the exchange rate moved twice this week, and an undated price is an option we are giving away.",
+          "zh": "报价有效期就定 15 天，并把截止日写清楚：本周钢价和汇率已经动了两轮，不写日期的价格等于白送对方一个选择权。",
+          "audio": "audio/ex/quotation-validity-1.mp3"
+        }
+      ],
+      "mnemonic": "quotation（报价，第 1 期）＋ validity（有效性、效力）＝「这张报价单还有多少天命」。一句把红线钉住：「A price without a validity date is an option you gave away for free.」再记三件事：写明确切日期与 time zone（103），别只写「30 天内有效」；接受以书面 purchase order（76）为准，counteroffer（10）会让时钟归零；波动大就配 price adjustment clause（105）与 forward contract（100），到期必须重发而不是默认沿用。正好接第 1 期 quotation 与第 105 期 price adjustment clause，开年第一张报价先把日期钉上。串本期：「The edge distance decides whether the bolt ever gets to carry load, the building code decides what may be drawn at all, the quotation validity decides how long the price is ours to hold, the room setup decides how the first meeting reads, and the annual leave decides who is actually at the desk when it all starts.」",
+      "issue": 107,
+      "date": "2027-01-01",
+      "theme": "",
+      "gloss": "报价有效期/报价有效期限",
+      "category": "外贸",
+      "audio": "audio/quotation-validity.mp3"
+    },
+    {
+      "word": "room setup",
+      "phonetic": "/ruːm ˈsetʌp/",
+      "meaning": "按会议性质把桌椅、主讲位、投影与同传设备、名牌、资料与茶点按特定形态排布的动作与最终样式，中文「会场布置、会议室摆台、会场形式、桌型布置」，常见 boardroom（董事会式长桌对坐）、U-shape（U 型）、classroom（教室式）、theatre（剧院式）、banquet（宴会圆桌）、cabaret、standing reception（站立酒会）等，也写 meeting room setup、setup style、room layout、seating layout，动词 set up the room / flip the room（翻台），与 agenda（4）、floor plan（28）、setup checklist 配套。红线口诀：「The room setup is the agenda you can see.」另一条更贴礼宾：「Protocol decides who sits where; the setup decides whether they can see each other.」为什么客户接待线要补这一环：往期已有 itinerary（1）、agenda（4）、reception（14）、meet and greet（72）、welcome address（95）、guest of honour（96）、receiving line（105）、seating arrangement（67）、place card（73）、cultural briefing（98）、booth（104）、hospitality suite（94）、visit debrief（106），把「从接机到送机」的动线铺得很满，缺的正是「会谈那天房间怎么摆」——seating arrangement（67）讲宴请席次，room setup 讲会场形态与设备，两者分工不同。海外代表团来访，董事会式、剧院式、U 型摆错，再好的欢迎辞也救不回一场没法对视的会谈。五个实操点：一是定义与选型，谈判与对等会谈用 boardroom、演示加讨论用 U-shape、培训与 safety briefing（103）用 classroom、company presentation（95）与 welcome address（95）用 theatre、business dinner（100）用 banquet、hospitality suite（94）用 standing reception，红线「Pick the setup from the agenda, not from the room's default」；二是礼宾与视线，按 guest of honour（96）与 guest list（87）定主位、双方对等人数、name badge（68）与 place card（73），翻译 interpreter（58）或 simultaneous interpretation（88）的座位、投影屏与主讲人动线一并排，红线「The interpreter needs a seat with a sightline」呼应 cultural briefing（98）；三是设备与物料，投影/麦克风/同传、Wi-Fi 与电源、brochure（25）与 welcome kit（52）、refreshment（69）与 catering（27）点位、group photo（99）背景板站位，逐项列成 setup checklist 并提前一天试摆，红线「Test the room before the delegation, not in front of them」；四是排程与责任，按 itinerary（1）与 agenda（4）倒排布场、翻台与撤场时间，指定单一 point of contact（85）与酒店/行政对接，跨时区确认按 time zone（103），临时变更走 approval workflow（104）并留 decision log（89），红线「A setup change at 8 a.m. is a schedule failure, not a furniture problem」；五是特殊与海外语境，site visit（8）后的会议室要能摊开 shop drawing（21）与 mock-up（62）样品，注意当地消防对 egress（69）通道与人数上限的要求、饮食禁忌按 dietary requirement（60），会后收进 visit debrief（106），红线「Never block an exit for a better photo」。往期连线：agenda（4）、itinerary（1）、seating arrangement（67）、place card（73）、guest of honour（96）、guest list（87）、cultural briefing（98）、welcome address（95）、hospitality suite（94）、booth（104）、group photo（99）、visit debrief（106）、point of contact（85）、time zone（103）。",
+      "collocation": "room setup / meeting room setup / setup style / boardroom setup / U-shape / classroom / theatre / banquet / cabaret / standing reception（会场布置/会议室布置/摆台形式/董事会式/U 型/教室式/剧院式/宴会圆桌/卡巴莱式/站立酒会）、seating arrangement / place card / name badge / guest of honour / guest list / receiving line / protocol（席次安排/席卡/名牌/主宾/来宾名单/迎宾列队/礼宾，第 67、73、68、96、87、105、16 期）、projector / screen / microphone / simultaneous interpretation / interpreter / Wi-Fi / power outlet / brochure / welcome kit（投影/屏幕/麦克风/同传/翻译/无线网/电源/宣传册/欢迎资料袋，第 88、58、25、52 期）、setup checklist / floor plan / walkthrough / rehearsal / point of contact / time zone / approval workflow（布场清单/平面布置/走场/彩排/对接人/时区/审批流程，第 28、104、103、85 期）、catering / refreshment / dietary requirement / company presentation / welcome address / group photo / visit debrief（餐饮/茶点/饮食禁忌/公司介绍/欢迎致辞/合影/来访复盘，第 27、69、60、95、99、106 期）",
+      "examples": [
+        {
+          "en": "Use a U-shape room setup for the delegation meeting, not the default boardroom — we need the screen, the interpreter's sightline and the guest of honour's place card all facing the same way.",
+          "zh": "代表团会谈用 U 型会场，别用默认的董事会式：屏幕、翻译的视线和主宾席卡要朝同一个方向。",
+          "audio": "audio/ex/room-setup-1.mp3"
+        }
+      ],
+      "mnemonic": "room（房间）＋ setup（布置、摆设）＝「把 agenda（4）摆成客人一进门就能看懂的样子」。一句把红线钉住：「The room setup is the agenda you can see.」再记三件事：形态从议程倒推（谈判用 boardroom、演示用 theatre/U-shape、培训用 classroom），seating arrangement（67）管的是宴请席次；主位、名牌与 interpreter（58）的视线一起排；提前一天试摆并留一份 setup checklist，别让早上八点的翻台变成事故。正好接第 105 期 receiving line（105）与第 106 期 visit debrief（106），把接待动线补到「客人坐下之前」。串本期：「The edge distance decides whether the bolt ever gets to carry load, the building code decides what may be drawn at all, the quotation validity decides how long the price is ours to hold, the room setup decides how the first meeting reads, and the annual leave decides who is actually at the desk when it all starts.」",
+      "issue": 107,
+      "date": "2027-01-01",
+      "theme": "",
+      "gloss": "会场布置/会议室摆台形式",
+      "category": "客户接待",
+      "audio": "audio/room-setup.mp3"
+    },
+    {
+      "word": "annual leave",
+      "phonetic": "/ˈænjuəl liːv/",
+      "meaning": "雇员按法律或劳动合同在一个年度内享有、照常计薪的休假额度与休假安排，中文「年假、年度带薪休假、带薪年休假」，美式常写 vacation 或 PTO（paid time off），英式与海外合同多用 annual leave，动词 take / book / apply for / approve annual leave，名词 leave entitlement（额度）、leave balance（余额）、accrual（累积）、carry-over（结转）、leave calendar（休假日历），与 public holiday（法定节假日）、sick leave（病假）、unpaid leave（无薪假）、out of office（77）配套。红线口诀：「Annual leave is a plan, not a favour.」另一条更扎心：「If nobody covers the deadline, the leave was never approved.」为什么职场线要补这一环：out of office（77）的常用搭配里已列 annual leave 却没升为词条；往期 workload（3）、overtime（6）、shift（71）、shift handover（76）、headcount（44）、resource levelling（95）、deadline（12）、approval workflow（104）、time zone（103）、handover（12）、notice period（105）、offboarding（82）、work-life balance（76）都在讲人怎么排、活怎么交，缺的正是「一年里那段法定的不在岗」——开年第一周定排班与休假计划，海外项目组跨时区并行多个报价，若没有覆盖人，一个长假就能让 signing ceremony（77）或 LC amendment（103）卡在无人签字。五个实操点：一是定义与辨别，annual leave 是法定/约定的带薪年假，区别于 public holiday、sick leave、unpaid leave 与 out of office（77）这个「不在岗状态与自动回复」，额度按工龄与当地劳动法累积、可能跨年结转或作废，红线「PTO is a bucket; annual leave is a right」；二是计划与审批，按年提交 leave calendar，避开 milestone（23）、Gantt chart（98）关键节点与 baseline（99）上的关键窗口，走 approval workflow（104）并写进 status update（88）与 decision log（89），红线「Book it against the programme, not around it」；三是交接待办，签批前指定 stand-in / who covers，按 handover（12）与 shift handover（76）写成带责任人与日期的清单，设置 OOO 自动回复给出 return date、time zone（103）与 escalation（35）紧急联系人，红线「An approved leave without a named stand-in is an unowned risk」；四是额度与合规，核对当地劳动法对最低天数、结转上限、代通知与未休假折算的规定，注意财年/日历年口径、probation（32）试用期内是否累积，离职时与 notice period（105）、severance（47）一并结算，红线「Accrual is local law, not company habit」；五是海外与团队语境，跨时区团队按 time zone（103）安排异步输入，与 resource levelling（95）、headcount（44）、work-life balance（76）、burnout（19）一起看产能，休假期间 delegate（14）的授权边界与 sign-off（102）权限要提前书面明确，红线「Delegation has an expiry date too」。往期连线：out of office（77）、handover（12）、shift handover（76）、approval workflow（104）、decision log（89）、status update（88）、resource levelling（95）、headcount（44）、Gantt chart（98）、baseline（99）、time zone（103）、notice period（105）、work-life balance（76）、burnout（19）、sign-off（102）。",
+      "collocation": "annual leave / paid annual leave / vacation / PTO / leave entitlement / accrual / carry-over / leave calendar / leave balance（年假/带薪年假/休假/带薪休假/休假额度/累积/结转/休假日历/剩余额度）、public holiday / sick leave / unpaid leave / compassionate leave / parental leave / out of office / OOO reply（法定节假日/病假/无薪假/事假/育儿假/不在岗/自动回复，第 77 期）、apply for leave / approve leave / book time off / take leave / be back on / return date / time zone（申请休假/批准休假/预约休假/休假/返岗/返岗日/时区，第 103 期）、stand-in / who covers / deputy / handover / shift handover / delegation / escalation / urgent contact（代管人/由谁代管/副手/交接/交接班/授权分派/升级上报/紧急联系人，第 12、76、14、35 期）、approval workflow / decision log / status update / resource levelling / headcount / Gantt chart / baseline / milestone / work-life balance / burnout / notice period（审批流程/决策日志/状态更新/资源平衡/人员编制/甘特图/基准/里程碑/工作生活平衡/职业倦怠/提前通知期，第 104、89、88、95、44、98、99、23、76、19、105 期）",
+      "examples": [
+        {
+          "en": "Put the annual leave calendar against the Gantt chart before approving anything — name a stand-in, set the OOO with a return date, and make sure someone can still sign the LC amendment.",
+          "zh": "批年假前先把休假日历和甘特图对一遍：指定代管人、在自动回复里写明返岗日，并确认信用证改证还有人能签。",
+          "audio": "audio/ex/annual-leave-1.mp3"
+        }
+      ],
+      "mnemonic": "annual（年度的）＋ leave（休假、离开）＝「一年里那段理直气壮的不在岗」。一句把红线钉住：「Annual leave is a plan, not a favour.」再记三件事：它是法定权利，out of office（77）只是状态，PTO 只是额度口径；批假要对着 Gantt chart（98）与 baseline（99）的关键窗口看，别撞上 milestone（23）；签批前必须有 stand-in、书面 handover（12）和 escalation（35）联系人，否则那份批准等于把风险挂空。正好接第 77 期 out of office 与第 105 期 notice period，给职场链补上「一年里谁在岗」的那本账，也是 2027 开年最该先排的一件事。串本期：「The edge distance decides whether the bolt ever gets to carry load, the building code decides what may be drawn at all, the quotation validity decides how long the price is ours to hold, the room setup decides how the first meeting reads, and the annual leave decides who is actually at the desk when it all starts.」",
+      "issue": 107,
+      "date": "2027-01-01",
+      "theme": "",
+      "gloss": "年假/年度带薪休假",
+      "category": "职场",
+      "audio": "audio/annual-leave.mp3"
     }
   ]
 }
