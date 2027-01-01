@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01",
-  "total": 535,
+  "updated": "2027-01-02",
+  "total": 540,
   "words": [
     {
       "word": "truss",
@@ -10801,6 +10801,106 @@
       "gloss": "年假/年度带薪休假",
       "category": "职场",
       "audio": "audio/annual-leave.mp3"
+    },
+    {
+      "word": "lift plan",
+      "phonetic": "/lɪft plæn/",
+      "meaning": "针对单次或一组起重吊装作业编制的书面方案，明确吊物重量与重心、吊点位置、起重机选型与站位、索具配置、回转半径与起重量表、作业半径内的隔离区、指挥与信号、气象限值与应急处置，中文「吊装方案、吊装计划、起重作业方案、吊运方案」，常写 lifting plan、lift study、critical lift plan（关键吊装方案），动词 prepare / review / approve / brief the lift plan，与 method statement（65）、rigging（83）、crane（12）、ITP（49）、safety briefing（103）、permit to work 配套。红线口诀：「Every lift is a plan before it is a motion.」另一条更贴现场：「The load does not read the drawing; the rigging does.」为什么钢结构线要补这一环：往期已有 crane（12）、crane beam（59）、rigging（83）、erection（6）、trial assembly（79）、method statement（65）、ITP（49）、shot blasting（102）、cutting list（80）、shop drawing（21）、embedded part（90）、anchor bolt（6），把「构件怎么做、索具怎么配」铺得很满，缺的正是「这次到底怎么吊、谁来签字」这一纸方案——海外项目里最贵的事故往往不是算错承载力，而是没写下来：吊车站位压在未回填的基坑边、回转半径算错、指挥信号各说各话。五个实操点：一是定义与分级，常规吊装用 standard lift plan，超重、双机抬吊、跨越运营区或临近高压线的列为 critical lift，需更高级别审批与到场见证，红线「A critical lift needs a second signature, not a louder voice」；二是输入数据，吊物重量按 shop drawing（21）与 cutting list（80）实算并计入索具自重，重心与吊点按 lifting lug 位置复核，钢构件长度大时考虑挠度与空中姿态，红线「Weigh the rigging too, not just the beam」；三是设备与场地，按 load chart 在给定半径下查额定起重量、留足安全系数，核算地基承载力与支腿垫板，避开 excavation（32）、backfill（33）与地下管线，与 mobilization（80）、site plan（58）一起排进场顺序，红线「The crane fails at the ground, not at the hook」；四是人与程序，指定单一 signal person / banksman、统一手势或对讲频道，设隔离区与 tag line，作业前做 toolbox talk 按 safety briefing（103）交底，风速超限值即停吊，与 hot work permit（94）、permit to work 的作业票制度同源，红线「One voice gives the signal; everyone else keeps hands off」；五是记录与收口，吊装完成后把实际站位、索具、天气与异常记进 site diary（90），配合 ITP（49）hold point 与 sign-off（102），偏差走 nonconformance 与 change control（86），红线「An unrecorded lift is a lesson nobody will learn」。往期连线：crane（12）、rigging（83）、erection（6）、method statement（65）、trial assembly（79）、ITP（49）、safety briefing（103）、shop drawing（21）、cutting list（80）、sign-off（102）。",
+      "collocation": "lift plan / lifting plan / critical lift plan / lift study / lift supervisor / signal person / banksman（吊装方案/起重方案/关键吊装方案/吊装计算书/吊装负责人/信号工/指挥员）、load chart / rated capacity / working radius / outrigger / ground bearing pressure / mat / centre of gravity / lifting lug / shackle / sling / spreader beam / tag line（起重性能表/额定起重量/作业半径/支腿/地基承载力/垫板/重心/吊耳/卸扣/吊索/平衡梁/溜绳，第 83 期）、method statement / ITP / hold point / permit to work / toolbox talk / safety briefing / risk assessment / PPE / exclusion zone（施工方案/检验试验计划/停止点/作业许可证/班前安全会/安全交底/风险评估/个人防护用品/隔离区，第 65、49、103、84 期）、crane / mobile crane / tower crane / erection / trial assembly / mobilization / site diary / sign-off / change control（吊车/汽车吊/塔吊/安装/预拼装/进场动员/施工日志/签字放行/变更控制，第 12、6、79、80、90、102、86 期）",
+      "examples": [
+        {
+          "en": "Approve the critical lift plan before the crane rolls in — we need the load chart, the outrigger mats, one signal person and a signed exclusion zone, not a quick chat at the gate.",
+          "zh": "吊车进场前先把关键吊装方案批下来：起重性能表、支腿垫板、唯一信号工和签过字的隔离区，缺一不可，别在门口口头说两句就算数。",
+          "audio": "audio/ex/lift-plan-1.mp3"
+        }
+      ],
+      "mnemonic": "lift（吊起）＋ plan（方案）＝「吊之前先写在纸上的那一次」。一句把红线钉住：「Every lift is a plan before it is a motion.」再记三件事：荷载要连索具自重一起算，按给定半径查 load chart，不能只看额定吨位；事故多出在地基与支腿，不是吊钩；全场只有一个 signal person 发令，风速超限立即停吊，结果记进 site diary（90）。正好接第 83 期 rigging 与第 65 期 method statement，给「索具怎么配」补上「这次怎么吊、谁签字」。串本期：「The gate pass gets the delegation through the door, the glare decides whether they can see the screen, the lift plan gets the first beam into the air, the stowage gets it onto the ship, and the reminder makes sure none of it stops there.」",
+      "issue": 108,
+      "date": "2027-01-02",
+      "theme": "",
+      "gloss": "吊装方案/吊装计划(起重作业书面方案)",
+      "category": "钢结构",
+      "audio": "audio/lift-plan.mp3"
+    },
+    {
+      "word": "glare",
+      "phonetic": "/ɡleə(r)/",
+      "meaning": "视野内亮度分布不当或亮度过高造成的视觉不适与辨识力下降，中文「眩光、刺眼光、耀光、晃眼」，建筑与照明设计里分 disability glare（失能眩光，看不清）与 discomfort glare（不舒适眩光，看着累），也常指屏幕或玻璃幕墙的反射炫光 veiling reflection，动词 glare（怒目而视 / 强光照射），形容词 glaring（刺眼的；显眼的，如 a glaring error 明显错误），与 daylighting（56）、glazing（22）、shading device（87）、window-to-wall ratio（49）、orientation（32）、skylight（13）、clerestory（47）、reflected ceiling plan（77）配套。红线口诀：「Daylight is free; glare is the bill.」另一条更贴汇报：「A bright room is not a lit room if nobody can see the screen.」为什么设计线要补这一环：往期已有 daylighting（56）、skylight（13）、clerestory（47）、atrium（20）、glazing（22）、curtain wall（23）、fenestration（48）、shading device（87）、window-to-wall ratio（49）、orientation（32）、building envelope（82）、thermal bridge（81）、space planning（88）、room setup（107），把「怎么把光引进来」讲得很透，缺的正是「光进来之后怎么不晃眼」——海外方案评审里，一张漂亮的效果图常因西晒玻璃幕墙让会议室屏幕一片白，最后是加遮阳、换玻璃或改桌型，都是已经施工后才发现的返工。五个实操点：一是定义与分类，失能眩光降低对比度、直接影响读图与看屏，不舒适眩光让人疲劳但未必看不清，两者评价指标不同，红线「Comfort is not the same as visibility」；二是来源与方位，直射日光、天空亮斑、玻璃与抛光面反射、室内灯具直露都会造成眩光，方案阶段按 orientation（32）与 sun path 查西晒与低角度光，用 shading device（87）、louver（17）、overhang（74）与 glazing（22）的可见光透射比控制，红线「Fix the orientation before you buy the blinds」；三是量化与出图，把 UGR（统一眩光值）、窗地比与 window-to-wall ratio（49）、玻璃反射率、灯具遮光角写进 design brief（84）与 compliance matrix，配合 daylighting（56）模拟和 reflected ceiling plan（77）布灯，红线「A glare criterion is a number, not a feeling」；四是与使用功能绑定，会议室投影与屏幕、车间检验台、图纸审阅区对眩光最敏感，按 room setup（107）摆位时让屏幕背窗或侧窗，避免主宾正对亮窗，与 simultaneous interpretation（89）的视线一并考虑，红线「Lay out the room around the screen, not around the window」；五是海外与既有建筑语境，热带与低纬项目西晒强烈，改造项目可用 film、blind、fritted glass 与外遮阳补救但成本高于方案阶段选型，验收时按实际使用时点走场，问题记进 punch list（22）与 snag list（37），红线「Test the room at the hour they will actually sit in it」。往期连线：daylighting（56）、skylight（13）、clerestory（47）、shading device（87）、glazing（22）、window-to-wall ratio（49）、orientation（32）、overhang（74）、reflected ceiling plan（77）、room setup（107）、punch list（22）。",
+      "collocation": "glare / disability glare / discomfort glare / veiling reflection / direct glare / reflected glare / UGR / glare index / glare control（眩光/失能眩光/不舒适眩光/光幕反射/直接眩光/反射眩光/统一眩光值/眩光指数/眩光控制）、sun path / orientation / west-facing / low-angle sun / solar heat gain / daylighting / skylight / clerestory / atrium（日照轨迹/朝向/西向/低角度日光/太阳得热/天然采光/天窗/高侧窗/中庭，第 32、56、13、47、20 期）、shading device / louver / overhang / blind / fritted glass / low-e glass / visible transmittance / reflectance（遮阳构件/百叶/挑檐/窗帘/彩釉玻璃/低辐射玻璃/可见光透射比/反射率，第 87、17、74 期）、screen / projector / contrast / sightline / room setup / reflected ceiling plan / workstation / inspection table（屏幕/投影/对比度/视线/会场布置/天花反射平面/工位/检验台，第 107、77 期）、glare at / glare off / squint / a glaring error / glaring omission（怒视/反射强光/眯眼/明显错误/明显疏漏）",
+      "examples": [
+        {
+          "en": "The west-facing curtain wall throws glare across the screen at four, so add an external shading device and set the U-shape room setup with the screen side-on to the windows.",
+          "zh": "西向幕墙下午四点会把眩光打到屏幕上，得加外遮阳，并把 U 型会场摆成屏幕侧对窗。",
+          "audio": "audio/ex/glare-1.mp3"
+        }
+      ],
+      "mnemonic": "glare 与 glass、glow 同族，都是「亮得晃眼」那一类词；名词是眩光，动词是怒视，形容词 glaring 还能说「明显的错误」，一词三用。一句把红线钉住：「Daylight is free; glare is the bill.」再记三件事：失能眩光看不清、不舒适眩光只是累，别混；方案阶段先按 orientation（32）与 sun path 定遮阳，比后期贴膜便宜得多；摆会议室时让屏幕背窗或侧窗，主宾别正对亮窗，正好接第 107 期 room setup。串本期：「The gate pass gets the delegation through the door, the glare decides whether they can see the screen, the lift plan gets the first beam into the air, the stowage gets it onto the ship, and the reminder makes sure none of it stops there.」",
+      "issue": 108,
+      "date": "2027-01-02",
+      "theme": "",
+      "gloss": "眩光/刺眼的光(亦作怒视)",
+      "category": "建筑设计",
+      "audio": "audio/glare.mp3"
+    },
+    {
+      "word": "stowage",
+      "phonetic": "/ˈstəʊɪdʒ/",
+      "meaning": "按货物尺寸、重量、重心、耐压性与目的地，把件货、钢构件或集装箱在船舱、甲板、集装箱内合理摆放与固定的安排及其结果，中文「积载、配载、装载安排、堆装、舱位安排」，动词 stow（装载、堆放），名词 stowage plan / cargo plan（配载图、积载图）、stowage factor（积载因数，单位重量所占容积）、broken stowage（亏舱、空隙损失），与 dunnage（61）、lashing、FCL（38）、LCL（75）、CFS（37）、flat rack（85）、VGM（69）、shipping mark（57）、booking note（39）、manifest（73）、cargo insurance（77）配套。红线口诀：「Stowage is the cargo's floor plan.」另一条更贴风控：「The bill of lading says what you shipped; the stowage plan says whether it arrives.」为什么外贸线要补这一环：往期已有 FCL（38）、LCL（75）、CFS（37）、consolidation（33）、flat rack（85）、dunnage（61）、VGM（69）、shipping mark（57）、booking note（39）、manifest（73）、bill of lading（9）、packing list（12）、cargo insurance（77）、pre-shipment inspection（76）、shipping advice（83）、shipping instruction（89），把「单证与订舱」链条铺满，缺的正是「货在箱里到底怎么摆」——钢结构构件超长、重心偏、怕压怕刮，装柜时重件压轻件、镀锌面直接蹭钢索、重心偏出箱体中心线，到了目的港就是变形、锈蚀、理赔与被拒收。五个实操点：一是定义与产出，stowage 指实物摆放，stowage plan 是那张带位置与层数的图，按航次、箱号、目的港编制，与 loading plan、cutting list（80）、packing list（12）三者一一对应，红线「No stowage plan, no loading」；二是配重与几何，重件在下、轻件在上，重心尽量落在箱体中心并略偏底盘，超长构件用 flat rack（85）或 open top，核算箱内净空与门框尺寸，红线「Centre of gravity is a stowage decision, not a crane problem」呼应 lift plan（本期）；三是衬垫与固定，按 dunnage（61）垫木、防滑垫、护角与绑扎带 lashing 分离镀锌面，防 galvanize（2）/coating（28）刮伤与 corrosion（13），空隙用 filler 填实避免途中窜动，必要时按 fumigation certificate（102）处理木质包装，红线「Scratched galvanizing is a claim waiting to be filed」呼应 claim（13）；四是单证与合规，实装件数、重量与 VGM（69）、packing list（12）、shipping mark（57）、manifest（73）、bill of lading（9）一致，拼箱按 LCL（75）/CFS（37）与 consolidation（33）标注分票，危险品、超尺寸货需单独申报与舱位确认，红线「The plan, the mark and the manifest must tell the same story」呼应 discrepancy（67）；五是责任与交接，装柜前后按 pre-shipment inspection（76）拍照留证、记录 seal number 与箱况，装船后出 shipping advice（83）并投保 cargo insurance（77），异常走 nonconformance 与 claim（13），红线「Photograph the stowage before the door closes」。往期连线：dunnage（61）、FCL（38）、LCL（75）、CFS（37）、flat rack（85）、VGM（69）、shipping mark（57）、booking note（39）、manifest（73）、bill of lading（9）、packing list（12）、cargo insurance（77）、pre-shipment inspection（76）。",
+      "collocation": "stowage / stow / stowage plan / cargo plan / stowage factor / broken stowage / overstow / on-deck stowage / under-deck stowage / loading plan（积载/装载/积载图/配载图/积载因数/亏舱/倒箱压舱/甲板积载/舱内积载/装载计划）、centre of gravity / heavy item below / weight distribution / net clearance / door opening / out-of-gauge / flat rack / open top container（重心/重件在下/重量分布/净空/门框尺寸/超尺寸/框架箱/开顶箱，第 85 期）、dunnage / lashing / blocking / bracing / dunnage wood / anti-slip mat / corner protector / filler / galvanized surface / coating（垫木/绑扎/止挡/支撑/垫木/防滑垫/护角/填充/镀锌面/涂层，第 61、2、28 期）、VGM / packing list / shipping mark / manifest / bill of lading / booking note / seal number / container number / fumigation certificate（核实总重/装箱单/唛头/舱单/提单/订舱单/封条号/箱号/熏蒸证书，第 69、12、57、73、9、39、102 期）、pre-shipment inspection / shipping advice / cargo insurance / discrepancy / nonconformance / claim / customs declaration（装前检验/装船通知/货运险/不符点/不符合项/索赔/报关单，第 76、83、77、67、97 期）",
+      "examples": [
+        {
+          "en": "Send the stowage plan with the packing list — put the heavy beams on the bottom, keep dunnage between the galvanized faces, and make sure the VGM matches the manifest.",
+          "zh": "配载图和装箱单一起发过来：重梁放底层，镀锌面之间加垫木，核实总重要和舱单对得上。",
+          "audio": "audio/ex/stowage-1.mp3"
+        }
+      ],
+      "mnemonic": "stow（把东西收进、塞进某处）＋ -age（名词后缀）＝「货物在箱里舱里那一套摆法」，同族记 storage（储存）、steward（保管人）。一句把红线钉住：「Stowage is the cargo's floor plan.」——正好把第 28 期 floor plan 借到船上，好记又准确。再记三件事：重件在下、居中，重心是配载决定的；镀锌面必须靠 dunnage（61）隔开，刮伤就是 corrosion（13）与 claim（13）；配载图、shipping mark（57）、VGM（69）与 manifest（73）四份必须说同一件事。串本期：「The gate pass gets the delegation through the door, the glare decides whether they can see the screen, the lift plan gets the first beam into the air, the stowage gets it onto the ship, and the reminder makes sure none of it stops there.」",
+      "issue": 108,
+      "date": "2027-01-02",
+      "theme": "",
+      "gloss": "积载/配载/装载安排",
+      "category": "外贸",
+      "audio": "audio/stowage.mp3"
+    },
+    {
+      "word": "gate pass",
+      "phonetic": "/ɡeɪt pɑːs/",
+      "meaning": "由业主、总包或厂方签发、允许人员、车辆或物料在指定时段与区域内进出受控厂区、工地或码头的书面凭证，中文「厂区通行证、访客通行单、门禁放行单、出入证」，也叫 site pass、visitor pass、entry permit、gate release，动词 issue / collect / surrender a gate pass，与 visitor badge（82）、sign-in sheet（86）、personal protective equipment（84）、safety briefing（103）、escort（30）、site visit（8）、factory tour（53）配套。注意同形异义：海关语境里 gate pass 也可指「海关放行单/卡口放行凭证」，与 customs clearance（7）、customs declaration（97）、delivery order（71）相关，来访接待语境则专指进厂凭证，用词时靠上下文区分。红线口诀：「A gate pass is hospitality with a signature.」另一条更贴接待：「Welcome them at the gate, not only at the meeting room.」为什么客户接待线要补这一环：往期已有 itinerary（1）、pick-up（4）、meet and greet（72）、escort（30）、visitor badge（82）、sign-in sheet（86）、personal protective equipment（84）、safety briefing（103）、site visit（8）、factory tour（53）、showroom（48）、reception（14）、hospitality suite（94）、room setup（107）、visit debrief（106），把「从接机到会谈」的动线铺得很满，缺的正是「进厂门那一道手续」——海外代表团来访，车到门口却因名单没报、PPE 没备、没做安全交底被挡在门外，前一周的行程与会场布置全白费；反过来，一张提前办好的通行证 + 一套备好的安全装备，是客户对这家供应商管理水平的第一印象。五个实操点：一是定义与类型，区分 visitor pass（临时访客）、contractor pass（分包/施工人员）、vehicle pass（车辆）、material gate pass（物料出厂放行），有效期与可进入区域写在证上，红线「Name the date, the zone and the escort on the pass」；二是申请与前置，按 guest list（87）与 itinerary（1）提前若干工作日提交姓名、护照/证件号、公司与车牌，涉及外籍来宾按 visa（31）与 invitation letter（93）核对，走 approval workflow（104）并留 decision log（89），红线「A delegation list submitted at the gate is already late」；三是到场与安全，门岗核对证件后发 visitor badge（82）、签 sign-in sheet（86）、配 personal protective equipment（84）、做 safety briefing（103）与 induction（33），全程由 escort（30）或 point of contact（85）陪同，进入吊装隔离区还须遵守本期 lift plan 的 exclusion zone，红线「No PPE, no pass; no escort, no movement」；四是物料与海关义项，构件、样品与展品的进出要开 material gate pass 并与 packing list（12）、shipping mark（57）对应，出口卡口放行则接 customs declaration（97）、customs clearance（7）与 delivery order（71），避免把「访客证」和「放行单」混成一张，红线「One pass lets a person in; another lets the goods out」；五是收口与体验，离厂时收回通行证、登记归还 PPE，异常与迟到记进 site diary（90）与 visit debrief（106），会后 thank-you note（77）里顺带确认下次来访的通行证可沿用，红线「The last five minutes at the gate are part of the visit」。往期连线：visitor badge（82）、sign-in sheet（86）、personal protective equipment（84）、safety briefing（103）、escort（30）、guest list（87）、itinerary（1）、site visit（8）、factory tour（53）、visit debrief（106）、point of contact（85）、approval workflow（104）。",
+      "collocation": "gate pass / site pass / visitor pass / contractor pass / vehicle pass / material gate pass / gate release / entry permit / access control / gatehouse（厂区通行证/工地通行证/访客证/施工证/车辆通行证/物料放行单/门口放行/进入许可/门禁管理/门卫室）、issue / collect / surrender / expire / renew a pass / valid until / authorised zone / escort / accompanied access（签发/领取/交回/过期/续期通行证/有效期至/授权区域/陪同人员/陪同进入，第 30 期）、visitor badge / sign-in sheet / guest list / personal protective equipment / safety briefing / induction / toolbox talk / exclusion zone（访客证/签到表/来宾名单/个人防护用品/安全交底/入场教育/班前安全会/隔离区，第 82、86、87、84、103、33 期）、itinerary / pick-up / meet and greet / reception / factory tour / site visit / point of contact / approval workflow / decision log / visit debrief（行程/接机/迎候/接待/工厂参观/现场考察/对接人/审批流程/决策日志/来访复盘，第 1、4、72、14、53、8、85、104、89、106 期）、customs clearance / customs declaration / delivery order / packing list / shipping mark / visa / invitation letter（清关/报关单/提货单/装箱单/唛头/签证/邀请函，第 7、97、71、12、57、31、93 期）",
+      "examples": [
+        {
+          "en": "Issue the gate passes a day ahead from the guest list, with PPE and a safety briefing at the gatehouse — the delegation should be signing in, not waiting in the car.",
+          "zh": "按来宾名单提前一天办好厂区通行证，门卫室备好防护用品并做安全交底：代表团该是在签到，而不是坐在车里等。",
+          "audio": "audio/ex/gate-pass-1.mp3"
+        }
+      ],
+      "mnemonic": "gate（大门）＋ pass（通行证）＝「让客人跨过厂门的那张纸」。一句把红线钉住：「A gate pass is hospitality with a signature.」再记三件事：证上要写清日期、可进区域和陪同人 escort（30）；名单要在到访前提交，别等车到门口；它和 visitor badge（82）、sign-in sheet（86）、PPE（84）、safety briefing（103）是一整套，且海关语境里的 gate pass 指货物卡口放行，别混。正好接第 82 期 visitor badge 与第 106 期 visit debrief，把接待动线补到「客人下车之前」。串本期：「The gate pass gets the delegation through the door, the glare decides whether they can see the screen, the lift plan gets the first beam into the air, the stowage gets it onto the ship, and the reminder makes sure none of it stops there.」",
+      "issue": 108,
+      "date": "2027-01-02",
+      "theme": "",
+      "gloss": "厂区通行证/访客通行单",
+      "category": "客户接待",
+      "audio": "audio/gate-pass.mp3"
+    },
+    {
+      "word": "reminder",
+      "phonetic": "/rɪˈmaɪndə(r)/",
+      "meaning": "为促使某人记住或在期限内完成某事而发出的通知、邮件、日程提示或实物便签，中文「提醒、催办、提示、备忘通知」，动词 remind sb of sth / remind sb to do sth，常见 gentle reminder（委婉提醒）、friendly reminder、calendar reminder、payment reminder、automatic reminder，与 follow-up（5）、deadline（12）、action item（51）、minutes（64）、status update（88）、escalation（35）、out of office（79）、annual leave（107）配套。红线口诀：「A reminder is a deadline with manners.」另一条更贴管理：「A reminder without an owner and a date is just noise.」为什么职场线要补这一环：往期已有 follow-up（5）、deadline（12）、action item（51）、minutes（64）、agenda（4）、status update（88）、escalation（35）、approval workflow（104）、decision log（89）、out of office（79）、shift handover（78）、handover（12）、Gantt chart（98）、baseline（99）、milestone（23）、annual leave（107），把「事情怎么记、怎么交、怎么升级」铺得很满，缺的正是「到点前那一声轻轻的催」——跨时区海外项目里，一个没发出的提醒常变成过期的 quotation validity（107）、没人签的 LC amendment（103）或错过 closing date 的订舱；而提醒发得太频、不带责任人和日期，又会被当成噪音直接忽略。五个实操点：一是定义与分工，reminder 是「期限将至」的提示，follow-up（5）是「事情已发生之后」的跟进追问，escalation（35）是「逾期未动」的升级上报，三者按时间线排开，红线「Remind before, follow up after, escalate last」；二是三要素，一条有效提醒必须带 what（事项）、who（owner）、when（due date 与 time zone（103）），最好附原邮件或 action item（51）编号，红线「Name the owner, name the date, or do not send it」；三是语气与礼仪，gentle / friendly reminder 用于平级与客户，涉及催款用 payment reminder 并附 invoice 与 payment terms（87），对客户避免指责式措辞、给对方留一个可回复的选项，接 courtesy（2）与 etiquette（22），红线「Polite is not vague; firm is not rude」；四是节奏与工具，按 milestone（23）与 Gantt chart（98）设置提前量与二次提醒，用 calendar reminder、task 工具或 SOP（87）里的固定节奏，避免连发刷屏，长假与 annual leave（107）期间按 out of office（79）自动回复里的 stand-in 改发送对象，红线「Automate the timing, personalise the wording」；五是留痕与收口，催办结果进 status update（88）、decision log（89）与 minutes（64），逾期未闭环才走 escalation（35）与 approval workflow（104），事项完成后及时关闭提醒，红线「Close the reminder when the item closes」。往期连线：follow-up（5）、deadline（12）、action item（51）、minutes（64）、status update（88）、escalation（35）、out of office（79）、annual leave（107）、time zone（103）、Gantt chart（98）、milestone（23）、decision log（89）。",
+      "collocation": "reminder / gentle reminder / friendly reminder / payment reminder / calendar reminder / automatic reminder / reminder email / send a reminder / set a reminder（提醒/委婉提醒/友情提醒/催款提醒/日历提醒/自动提醒/提醒邮件/发提醒/设提醒）、remind sb of / remind sb to do / prompt / nudge / heads-up / cue / memo / to-do（使某人想起/提醒某人做/提示/轻推/预先告知/提示物/备忘录/待办，第 68 期）、follow-up / chase / escalation / ping / check in / status update / action item / minutes / owner / due date（跟进/催办/升级上报/发消息/确认进度/状态更新/行动项/会议纪要/责任人/截止日，第 5、35、88、51、64 期）、deadline / milestone / Gantt chart / baseline / closing date / quotation validity / LC amendment / payment terms / invoice（截止日期/里程碑/甘特图/基准/截关日/报价有效期/信用证改证/付款条件/发票，第 12、23、98、99、107、103、87 期）、out of office / annual leave / stand-in / handover / time zone / approval workflow / decision log / standard operating procedure（不在岗/年假/代管人/交接/时区/审批流程/决策日志/标准作业程序，第 79、107、12、103、104、89、87 期）",
+      "examples": [
+        {
+          "en": "Send one gentle reminder two days before the quotation validity expires, with the owner, the due date and the time zone — then close it once the purchase order is signed.",
+          "zh": "报价有效期到期前两天发一条委婉提醒，写明责任人、截止日和时区；采购订单签回来就把它关掉。",
+          "audio": "audio/ex/reminder-1.mp3"
+        }
+      ],
+      "mnemonic": "re-（再）＋ mind（想起、留意）＋ -er ＝「让脑子再想一次的那个东西」，同族记 mind、remind、mindful。一句把红线钉住：「A reminder is a deadline with manners.」再记三件事：它是期限前的提示，follow-up（5）是事后的跟进，escalation（35）是逾期的升级，别用错时机；必须带责任人、日期和 time zone（103），否则就是噪音；语气可以 gentle，内容不能含糊，正好接第 107 期 quotation validity 与第 79 期 out of office。串本期：「The gate pass gets the delegation through the door, the glare decides whether they can see the screen, the lift plan gets the first beam into the air, the stowage gets it onto the ship, and the reminder makes sure none of it stops there.」",
+      "issue": 108,
+      "date": "2027-01-02",
+      "theme": "",
+      "gloss": "提醒/催办通知/提示物",
+      "category": "职场",
+      "audio": "audio/reminder.mp3"
     }
   ]
 }

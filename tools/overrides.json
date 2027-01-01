@@ -2139,5 +2139,25 @@
   "annual leave": {
     "gloss": "年假/年度带薪休假",
     "category": "职场"
+  },
+  "lift plan": {
+    "gloss": "吊装方案/吊装计划(起重作业书面方案)",
+    "category": "钢结构"
+  },
+  "glare": {
+    "gloss": "眩光/刺眼的光(亦作怒视)",
+    "category": "建筑设计"
+  },
+  "stowage": {
+    "gloss": "积载/配载/装载安排",
+    "category": "外贸"
+  },
+  "gate pass": {
+    "gloss": "厂区通行证/访客通行单",
+    "category": "客户接待"
+  },
+  "reminder": {
+    "gloss": "提醒/催办通知/提示物",
+    "category": "职场"
   }
 }
